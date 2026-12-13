@@ -1,4 +1,4 @@
-# RT-950 Pro Ferrite code plug for United Kingdom operators
+# Ferrite HT code plug for United Kingdom operators
 
 ![Radio](https://img.shields.io/badge/radio-Radtel%20RT--950%20Pro-24572f)
 ![Firmware](https://img.shields.io/badge/firmware-Ferrite-a33a22)
