@@ -18,9 +18,13 @@ HF 60m,17,no,no,no,,,opens HF mode; no scan
 HF Ham,35,no,no,no,,,opens HF mode; no scan
 HF Aero,32,no,no,no,,,opens HF mode; no scan
 HF Oddities,16,no,no,no,,,opens HF mode; no scan
-Decoders,11,no,no,no,,,tune one for the matching decoder
+Decoders,10,no,no,no,,,tune one for the matching decoder
+Paging,24,no,no,no,,,tune one for the POCSAG decoder; data never stops
+BR Simple UK,19,no,no,yes,,,"events, farms, venues"
+BR Suppliers,54,no,no,yes,,,dealer demo and hire radios
+Licence Exempt,26,no,no,yes,,,receive only
 Marine VHF,57,no,no,yes,Ch16 Distress,Ch67 Small Craft,distress and UK small craft safety as priorities
-Search Rescue,27,no,no,yes,MR Ch1 86.3125,,
+Search Rescue,25,no,no,yes,MR Ch1 86.3125,,
 FRS GMRS,22,no,no,yes,,,receive only
 SRD 868,14,no,no,yes,LoRa RX2 869.525,,receive only; bursts of data
 CB,42,no,no,yes,CB UK 19,,

@@ -18,6 +18,10 @@ HF Ham
 HF Aero
 HF Oddities
 Decoders
+Paging
+BR Simple UK
+BR Suppliers
+Licence Exempt
 Marine VHF
 Search Rescue
 FRS GMRS
