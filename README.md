@@ -1,4 +1,4 @@
-# Ferrite HT code plug for United Kingdom operators
+# Radtel RT-950 Pro Ferrite code plug: UK repeaters and scanner frequencies
 
 ![Radio](https://img.shields.io/badge/radio-Radtel%20RT--950%20Pro-24572f)
 ![Firmware](https://img.shields.io/badge/firmware-Ferrite-a33a22)
@@ -8,12 +8,24 @@
 ![Format](https://img.shields.io/badge/format-CHIRP%20CSV-c9c7b8)
 ![Licence](https://img.shields.io/badge/licence-MIT-c9c7b8)
 
-A channel set for the Radtel RT-950 Pro running [Ferrite](https://ferritefw.dev/)
-firmware, covering the whole UK. It comes as CHIRP CSV files that Ferrite
-Console imports directly, plus the SOTA summits of the UK, the Isle of Man and
-the Channel Islands as a waypoints file.
+This is a UK code plug (codeplug) for the Radtel RT-950 Pro handheld running
+[Ferrite](https://ferritefw.dev/) firmware. It has every analogue FM repeater
+and gateway in the UK on 2 m and 70 cm, plus simplex, APRS and satellite
+channels. It's also a UK scanner frequency list, with airband, military air,
+marine VHF, PMR446, CB, business radio, paging and search and rescue.
+
+The channels come as CHIRP CSV files. Ferrite Console imports them directly,
+and [CHIRP](https://chirpmyradio.com/) can open them to program other radios.
+A waypoints file holds the SOTA summits of the UK, the Isle of Man and the
+Channel Islands. With it, the radio's GPS points you to the nearest summit
+without a phone signal.
 
 ## What's in it
+
+The repeater zones carry each repeater's position, so Ferrite can sort them by
+distance wherever you are in the UK.
+
+### Amateur radio zones
 
 | Zone | Channels | What it is |
 | --- | ---: | --- |
@@ -29,15 +41,21 @@ the Channel Islands as a waypoints file.
 | Satellites | 10 | FM satellites and the ISS, with the Region 1 crew voice uplink |
 | 10m 6m 4m FM | 32 | Calling, simplex and repeater channels, and the 4 m channel grid |
 | 23cm FM RX | 27 | Repeater outputs and simplex, receive only |
+| HF Beacons | 11 | The international beacon network and UK 10 m beacons |
+| HF 60m | 17 | The UK 5 MHz channels |
+| HF Ham | 35 | QRP, slow Morse, SSTV, emergency and GB2RS frequencies |
+| EU 70cm Rpt | 137 | IARU Region 1 70 cm repeater channels: 1.6 MHz, 7.6 MHz and the French system |
+
+### UK scanner frequencies
+
+| Zone | Channels | What it is |
+| --- | ---: | --- |
 | PMR446 | 16 | Receive only |
 | LPD433 | 69 | Receive only |
 | CB | 80 | The 40 UK and 40 CEPT channels, receive only |
 | Air Common | 24 | Emergency, VOLMET, London Information, gliding and other sporting channels |
 | Mil Air Common | 6 | Guard, NATO common and refuelling frequencies |
-| HF Beacons | 11 | The international beacon network and UK 10 m beacons |
 | HF Time Volmet | 15 | Time signals and VOLMET |
-| HF 60m | 17 | The UK 5 MHz channels |
-| HF Ham | 35 | QRP, slow Morse, SSTV, emergency and GB2RS frequencies |
 | HF Aero | 32 | Shanwick, search and rescue, military HF |
 | HF Oddities | 15 | The Buzzer and friends, coastguard broadcasts, German maritime weather |
 | Shortwave B26 | 21 | English broadcasts to Europe, winter 2026-27 |
@@ -54,7 +72,6 @@ the Channel Islands as a waypoints file.
 | National ATC | 104 | Every London Control, Scottish Control and Information, Western Radar and Shanwick frequency |
 | FRS GMRS | 22 | US Family Radio Service channels, receive only |
 | EU Licence Free | 106 | Licence-free channels in Germany, Sweden, Norway and Finland, receive only |
-| EU 70cm Rpt | 137 | IARU Region 1 70 cm repeater channels: 1.6 MHz, 7.6 MHz and the French system |
 | SRD 868 | 14 | LoRaWAN, Meshtastic, Sigfox, Z-Wave and smart meter channels, receive only |
 
 ## Files
@@ -103,6 +120,17 @@ created lands in a zone called CHIRP.
 - Tick the APRS option on the `APRS 144.800` channel if you want decode there.
 - Load satellites from Console's Satellites page to get Doppler correction.
 - Add your own local airfields and broadcast stations from Console's library.
+
+## Using the files with CHIRP and other radios
+
+Each file in `zones/` is a standard CHIRP CSV. You can open it in CHIRP and
+copy the channels to another radio, such as a Baofeng, Quansheng, Yaesu or
+Icom handheld. CHIRP refuses any channel your radio can't store. On a 2 m and
+70 cm handheld, that means HF, airband and military UHF.
+
+Channel names are up to 16 characters, and many radios show fewer. Radios
+that can't receive AM will play airband channels badly or not at all. Repeater
+positions and the waypoints file are for Ferrite only.
 
 ## Summit waypoints
 
