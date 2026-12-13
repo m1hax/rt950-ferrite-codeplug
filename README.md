@@ -2,8 +2,8 @@
 
 ![Radio](https://img.shields.io/badge/radio-Radtel%20RT--950%20Pro-24572f)
 ![Firmware](https://img.shields.io/badge/firmware-Ferrite-a33a22)
-![Channels](https://img.shields.io/badge/channels-1751-1f1f1c)
-![Zones](https://img.shields.io/badge/zones-37-1f1f1c)
+![Channels](https://img.shields.io/badge/channels-1877-1f1f1c)
+![Zones](https://img.shields.io/badge/zones-40-1f1f1c)
 ![SOTA waypoints](https://img.shields.io/badge/SOTA%20waypoints-1624-24572f)
 ![Format](https://img.shields.io/badge/format-CHIRP%20CSV-c9c7b8)
 ![Licence](https://img.shields.io/badge/licence-MIT-c9c7b8)
@@ -49,6 +49,9 @@ the Channel Islands as a waypoints file.
 | Licence Exempt | 26 | Baby monitors and toys, push to talk, telemetry, VHF radio mics, social alarms |
 | Marine VHF | 57 | The international maritime VHF plan plus the UK M1 and M2 channels, Ch16 first |
 | Search Rescue | 25 | Mountain rescue, coastguard land teams, Scottish land SAR, RNLI shore and air SAR |
+| Fireground | 8 | The national fire service incident-ground channels, receive only |
+| Swanwick Mil | 14 | Military radar service outside controlled airspace, every sector on VHF and UHF |
+| National ATC | 104 | Every London Control, Scottish Control and Information, Western Radar and Shanwick frequency |
 | FRS GMRS | 22 | US Family Radio Service channels, receive only |
 | EU Licence Free | 106 | Licence-free channels in Germany, Sweden, Norway and Finland, receive only |
 | EU 70cm Rpt | 137 | IARU Region 1 70 cm repeater channels: 1.6 MHz, 7.6 MHz and the French system |
@@ -108,12 +111,17 @@ summit name as fits in 16 characters.
 - **10 m and 6 m repeaters are listen only.** Ferrite refuses a repeater shift
   on any channel below 64 MHz, so they are stored on the output frequency with
   the input in the notes.
-- **Receive only:** PMR446, LPD433, CB, FRS, EU licence-free, 868 MHz, paging, licence-exempt devices, airband, 4 m, 23 cm and all HF rows.
+- **Receive only:** PMR446, LPD433, CB, FRS, EU licence-free, 868 MHz, paging, licence-exempt devices, fireground, airband, military air, 4 m, 23 cm and all HF rows.
 - **868 MHz devices send data.** LoRa and the rest are heard as bursts and
   chirps; the radio does not decode them.
 - **UHF radio mics are a band scan.** The 863-865 MHz and channel 38
   (606-614 MHz) mics have no fixed channels, so they are in `range_presets.csv`.
 - **Suppliers Light repeaters** receive the base and transmit on the mobile side.
+- **Fireground channels are often quiet.** They are the analogue handheld
+  channels of the national fire service plan; brigades use them on scene, if
+  at all.
+- **National ATC is named by channel.** The AIP lists the area control
+  frequencies without sector names, so each is named by its channel.
 - **Some mountain rescue channels may be silent.** Teams in Scotland moved to
   DMR in 2019, and others may have done the same.
 - **Marine channels follow the international plan.** Duplex channels receive

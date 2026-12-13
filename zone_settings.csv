@@ -26,6 +26,9 @@ BR Suppliers,54,no,no,yes,,,dealer demo and hire radios
 Licence Exempt,26,no,no,yes,,,receive only
 Marine VHF,57,no,no,yes,Ch16 Distress,Ch67 Small Craft,distress and UK small craft safety as priorities
 Search Rescue,25,no,no,yes,MR Ch1 86.3125,,
+Fireground,8,no,no,yes,Fire 1 Incident,,receive only; mostly quiet
+Swanwick Mil,14,no,no,yes,,,military radar outside controlled airspace
+National ATC,104,no,no,yes,,,"London, Scottish and Western area control"
 FRS GMRS,22,no,no,yes,,,receive only
 SRD 868,14,no,no,yes,LoRa RX2 869.525,,receive only; bursts of data
 CB,80,no,no,yes,CB UK 19,,

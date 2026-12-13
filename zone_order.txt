@@ -25,6 +25,9 @@ BR Suppliers
 Licence Exempt
 Marine VHF
 Search Rescue
+Fireground
+Swanwick Mil
+National ATC
 FRS GMRS
 SRD 868
 CB

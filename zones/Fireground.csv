@@ -1,0 +1,9 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE,Latitude,Longitude
+1,Fire 1 Incident,457.03750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
+2,Fire 2 Relay,457.08750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
+3,Fire 2 Relay Hi,462.58750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
+4,Fire 3 BA,457.48750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
+5,Fire 4 Command,457.18750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
+6,Fire 5 Base,457.13750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
+7,Fire 5 Base Hi,462.63750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
+8,Fire 6 BA,457.23750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Fireground,,,,,,
