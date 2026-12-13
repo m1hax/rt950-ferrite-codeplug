@@ -1,4 +1,5 @@
-Ham Simplex
+2m Simplex
+70cm Simplex
 APRS
 Satellites
 Emcomm
@@ -17,6 +18,14 @@ HF Ham
 HF Aero
 HF Oddities
 Decoders
+Paging
+BR Simple UK
+BR Suppliers
+Licence Exempt
+Marine VHF
+Search Rescue
+FRS GMRS
+SRD 868
 CB
 UK 2m Rptrs
 UK 70cm Rptrs 1

@@ -2,8 +2,8 @@
 
 ![Radio](https://img.shields.io/badge/radio-Radtel%20RT--950%20Pro-24572f)
 ![Firmware](https://img.shields.io/badge/firmware-Ferrite-a33a22)
-![Channels](https://img.shields.io/badge/channels-1177-1f1f1c)
-![Zones](https://img.shields.io/badge/zones-25-1f1f1c)
+![Channels](https://img.shields.io/badge/channels-1418-1f1f1c)
+![Zones](https://img.shields.io/badge/zones-34-1f1f1c)
 ![SOTA waypoints](https://img.shields.io/badge/SOTA%20waypoints-1616-24572f)
 ![Format](https://img.shields.io/badge/format-CHIRP%20CSV-c9c7b8)
 ![Licence](https://img.shields.io/badge/licence-MIT-c9c7b8)
@@ -20,7 +20,8 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | UK 70cm Rptrs 1 and 2 | 151 + 151 | The same for 70 cm (a zone holds 256 at most) |
 | UK Gateways | 224 | Simplex internet gateways on 2 m and 70 cm |
 | UK 10m 6m 4m | 59 | Repeaters and gateways on the low bands, to listen to |
-| Ham Simplex | 39 | 2 m V16 to V45 and the 70 cm simplex channels, with the old S names |
+| 2m Simplex | 30 | V16 to V45, with the old S names; V40 calling first |
+| 70cm Simplex | 9 | The 25 kHz U channels with the old SU names; U280 calling first |
 | Emcomm | 22 | Emergency comms and community event channels |
 | Ham Activity | 10 | SSTV, ATV talkback, packet and ad-hoc repeater channels |
 | APRS | 4 | 144.800, 433.800 and the two ISS frequencies |
@@ -40,6 +41,14 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | HF Oddities | 16 | The Buzzer and friends, coastguard broadcasts, German maritime weather |
 | Shortwave B26 | 21 | English broadcasts to Europe, winter 2026-27 |
 | Decoders | 10 | Channels for the POCSAG, AIS, DSC and ACARS decoders |
+| Paging | 24 | National and hospital pager frequencies, for the POCSAG decoder |
+| BR Simple UK | 19 | The Business Radio Simple UK channels used at events, farms and venues |
+| BR Suppliers | 54 | Business Radio Suppliers Light: dealer and hire repeater pairs and single frequencies |
+| Licence Exempt | 26 | Baby monitors and toys, push to talk, telemetry, VHF radio mics, social alarms |
+| Marine VHF | 57 | The international maritime VHF plan plus the UK M1 and M2 channels, Ch16 first |
+| Search Rescue | 25 | Mountain rescue, coastguard land teams, Scottish land SAR, RNLI shore and air SAR |
+| FRS GMRS | 22 | US Family Radio Service channels, receive only |
+| SRD 868 | 14 | LoRaWAN, Meshtastic, Sigfox, Z-Wave and smart meter channels, receive only |
 
 ## Files
 
@@ -95,7 +104,17 @@ summit name as fits in 16 characters.
 - **10 m and 6 m repeaters are listen only.** Ferrite refuses a repeater shift
   on any channel below 64 MHz, so they are stored on the output frequency with
   the input in the notes.
-- **Receive only:** PMR446, LPD433, CB, airband, 4 m, 23 cm and all HF rows.
+- **Receive only:** PMR446, LPD433, CB, FRS, 868 MHz, paging, licence-exempt devices, airband, 4 m, 23 cm and all HF rows.
+- **868 MHz devices send data.** LoRa and the rest are heard as bursts and
+  chirps; the radio does not decode them.
+- **UHF radio mics are a band scan.** The 863-865 MHz and channel 38
+  (606-614 MHz) mics have no fixed channels, so they are in `range_presets.csv`.
+- **Suppliers Light repeaters** receive the base and transmit on the mobile side.
+- **Some mountain rescue channels may be silent.** Teams in Scotland moved to
+  DMR in 2019, and others may have done the same.
+- **Marine channels follow the international plan.** Duplex channels receive
+  the coast station and transmit on the ship side, 4.6 MHz lower. Ch70 (DSC)
+  and 75/76 (long-range AIS) carry no voice, so they are left out.
 - **The Shortwave B26 zone expires** on 27 March 2027.
 - **Repeater details change.** Check one before relying on it.
 
