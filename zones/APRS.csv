@@ -1,5 +1,6 @@
 Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE,Latitude,Longitude
 1,APRS 144.800,144.80000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,APRS,,,,,,
 2,APRS 433.800,433.80000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,APRS,,,,,,
-3,ISS APRS 437.825,437.82500,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,5,,High,APRS,,,,,,
-4,ISS APRS 145.825,145.82500,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,5,,High,APRS,,,,,,
+3,APRS 432.500,432.50000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,APRS,,,,,,
+4,ISS APRS 437.825,437.82500,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,5,,High,APRS,,,,,,
+5,ISS APRS 145.825,145.82500,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,5,,High,APRS,,,,,,

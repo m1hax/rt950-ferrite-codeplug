@@ -2,15 +2,16 @@
 
 ![Radio](https://img.shields.io/badge/radio-Radtel%20RT--950%20Pro-24572f)
 ![Firmware](https://img.shields.io/badge/firmware-Ferrite-a33a22)
-![Channels](https://img.shields.io/badge/channels-1418-1f1f1c)
-![Zones](https://img.shields.io/badge/zones-34-1f1f1c)
-![SOTA waypoints](https://img.shields.io/badge/SOTA%20waypoints-1616-24572f)
+![Channels](https://img.shields.io/badge/channels-1751-1f1f1c)
+![Zones](https://img.shields.io/badge/zones-37-1f1f1c)
+![SOTA waypoints](https://img.shields.io/badge/SOTA%20waypoints-1624-24572f)
 ![Format](https://img.shields.io/badge/format-CHIRP%20CSV-c9c7b8)
 ![Licence](https://img.shields.io/badge/licence-MIT-c9c7b8)
 
 A channel set for the Radtel RT-950 Pro running [Ferrite](https://ferritefw.dev/)
 firmware, covering the whole UK. It comes as CHIRP CSV files that Ferrite
-Console imports directly, plus the UK SOTA summits as a waypoints file.
+Console imports directly, plus the SOTA summits of the UK, the Isle of Man and
+the Channel Islands as a waypoints file.
 
 ## What is in it
 
@@ -24,13 +25,13 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | 70cm Simplex | 9 | The 25 kHz U channels with the old SU names; U280 calling first |
 | Emcomm | 22 | Emergency comms and community event channels |
 | Ham Activity | 10 | SSTV, ATV talkback, packet and ad-hoc repeater channels |
-| APRS | 4 | 144.800, 433.800 and the two ISS frequencies |
-| Satellites | 10 | FM satellites and the ISS, for monitoring |
-| 10m 6m 4m FM | 19 | Calling, simplex and repeater channels |
+| APRS | 5 | 144.800, 433.800, the IARU Region 1 432.500 and the two ISS frequencies |
+| Satellites | 10 | FM satellites and the ISS, with the Region 1 crew voice uplink |
+| 10m 6m 4m FM | 32 | Calling, simplex and repeater channels, and the 4 m channel grid |
 | 23cm FM RX | 27 | Repeater outputs and simplex, receive only |
 | PMR446 | 16 | Receive only |
 | LPD433 | 69 | Receive only |
-| CB | 42 | UK and two EU channels, receive only |
+| CB | 80 | The 40 UK and 40 CEPT channels, receive only |
 | Air Common | 24 | Emergency, VOLMET, London Information, gliding and other sporting channels |
 | Mil Air Common | 6 | Guard, NATO common and refuelling frequencies |
 | HF Beacons | 11 | The international beacon network and UK 10 m beacons |
@@ -38,8 +39,9 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | HF 60m | 17 | The UK 5 MHz channels |
 | HF Ham | 35 | QRP, slow Morse, SSTV, emergency and GB2RS frequencies |
 | HF Aero | 32 | Shanwick, search and rescue, military HF |
-| HF Oddities | 16 | The Buzzer and friends, coastguard broadcasts, German maritime weather |
+| HF Oddities | 15 | The Buzzer and friends, coastguard broadcasts, German maritime weather |
 | Shortwave B26 | 21 | English broadcasts to Europe, winter 2026-27 |
+| HF Marine | 39 | Distress and safety voice, DSC, NAVTEX, safety text, weather fax and ship-to-ship channels |
 | Decoders | 10 | Channels for the POCSAG, AIS, DSC and ACARS decoders |
 | Paging | 24 | National and hospital pager frequencies, for the POCSAG decoder |
 | BR Simple UK | 19 | The Business Radio Simple UK channels used at events, farms and venues |
@@ -48,6 +50,8 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | Marine VHF | 57 | The international maritime VHF plan plus the UK M1 and M2 channels, Ch16 first |
 | Search Rescue | 25 | Mountain rescue, coastguard land teams, Scottish land SAR, RNLI shore and air SAR |
 | FRS GMRS | 22 | US Family Radio Service channels, receive only |
+| EU Licence Free | 106 | Licence-free channels in Germany, Sweden, Norway and Finland, receive only |
+| EU 70cm Rpt | 137 | IARU Region 1 70 cm repeater channels: 1.6 MHz, 7.6 MHz and the French system |
 | SRD 868 | 14 | LoRaWAN, Meshtastic, Sigfox, Z-Wave and smart meter channels, receive only |
 
 ## Files
@@ -104,7 +108,7 @@ summit name as fits in 16 characters.
 - **10 m and 6 m repeaters are listen only.** Ferrite refuses a repeater shift
   on any channel below 64 MHz, so they are stored on the output frequency with
   the input in the notes.
-- **Receive only:** PMR446, LPD433, CB, FRS, 868 MHz, paging, licence-exempt devices, airband, 4 m, 23 cm and all HF rows.
+- **Receive only:** PMR446, LPD433, CB, FRS, EU licence-free, 868 MHz, paging, licence-exempt devices, airband, 4 m, 23 cm and all HF rows.
 - **868 MHz devices send data.** LoRa and the rest are heard as bursts and
   chirps; the radio does not decode them.
 - **UHF radio mics are a band scan.** The 863-865 MHz and channel 38
