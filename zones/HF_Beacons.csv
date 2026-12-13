@@ -1,0 +1,12 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE,Latitude,Longitude
+1,NCDXF 20m,14.10000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+2,NCDXF 17m,18.11000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+3,NCDXF 15m,21.15000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+4,NCDXF 12m,24.93000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+5,NCDXF 10m,28.20000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+6,GB3MCB 10m,28.21500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+7,GB3MAT 10m,28.26000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+8,GB3AAX 10m,28.26800,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+9,GB3XMB 10m,28.28700,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+10,DK0WCY 30m,10.14400,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,
+11,DK0WCY 80m,3.57900,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,CW,0.1,,Low,HF Beacons,,,,,,

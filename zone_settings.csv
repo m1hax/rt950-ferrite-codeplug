@@ -1,0 +1,26 @@
+Zone,Channels,Shown on home,By distance,Scan,Priority 1,Priority 2,Why
+Ham Simplex,39,yes,no,yes,S20 V40 Call,SU20 U280 Call,both calling channels as priorities
+APRS,4,no,no,no,,,data channels; APRS mode uses its own frequency
+Satellites,10,no,no,no,,,use the satellite screen for passes
+Emcomm,22,no,no,yes,,,scan at events where RAYNET is working
+Ham Activity,10,no,no,yes,2m SSTV 144.500,,
+23cm FM RX,27,no,no,yes,,,receive only on this radio
+PMR446,16,yes,no,yes,PMR 1,PMR 8,common default channels
+LPD433,69,no,no,yes,,,occasional scan only
+Mil Air Common,6,no,no,yes,Mil Guard 243.0,,
+Shortwave B26,21,no,no,no,,,below 18 MHz: never stops a scan
+Air Common,24,yes,no,yes,Emergency 121.5,,
+HF Beacons,11,no,no,no,,,opens HF mode; no scan
+HF Time Volmet,15,no,no,no,,,opens HF mode; no scan
+10m 6m 4m FM,19,yes,no,yes,10m FM Call,6m FM Call,4 m is receive only on this firmware
+HF 60m,17,no,no,no,,,opens HF mode; no scan
+HF Ham,35,no,no,no,,,opens HF mode; no scan
+HF Aero,32,no,no,no,,,opens HF mode; no scan
+HF Oddities,16,no,no,no,,,opens HF mode; no scan
+Decoders,10,no,no,no,,,tune one for the matching decoder
+CB,42,no,no,yes,CB UK 19,,
+UK 2m Rptrs,147,yes,yes,no,,,by distance: nearest repeaters first when travelling
+UK 70cm Rptrs 1,151,yes,yes,no,,,by distance
+UK 70cm Rptrs 2,151,yes,yes,no,,,by distance
+UK Gateways,224,no,yes,no,,,by distance
+UK 10m 6m 4m,59,no,yes,no,,,by distance

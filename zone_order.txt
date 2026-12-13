@@ -1,0 +1,25 @@
+Ham Simplex
+APRS
+Satellites
+Emcomm
+Ham Activity
+23cm FM RX
+PMR446
+LPD433
+Mil Air Common
+Shortwave B26
+Air Common
+HF Beacons
+HF Time Volmet
+10m 6m 4m FM
+HF 60m
+HF Ham
+HF Aero
+HF Oddities
+Decoders
+CB
+UK 2m Rptrs
+UK 70cm Rptrs 1
+UK 70cm Rptrs 2
+UK Gateways
+UK 10m 6m 4m

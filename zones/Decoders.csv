@@ -1,0 +1,11 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE,Latitude,Longitude
+1,DAPNET Pager,439.98750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Low,Decoders,,,,,,
+2,AIS 1,161.97500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,25,,Low,Decoders,,,,,,
+3,AIS 2,162.02500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,25,,Low,Decoders,,,,,,
+4,DSC Ch70,156.52500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,25,,Low,Decoders,,,,,,
+5,ACARS 131.725,131.72500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Decoders,,,,,,
+6,ACARS 131.525,131.52500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Decoders,,,,,,
+7,ACARS 131.825,131.82500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Decoders,,,,,,
+8,ACARS 131.850,131.85000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Decoders,,,,,,
+9,HF APRS 30m,10.14760,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,USB,0.1,,Low,Decoders,,,,,,
+10,MF DSC 2187.5,2.18750,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,USB,0.1,,Low,Decoders,,,,,,

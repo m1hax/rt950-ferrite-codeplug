@@ -1,0 +1,11 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE,Latitude,Longitude
+1,ISS Voice-SSTV,145.80000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,FM,5,,Low,Satellites,,,,,,
+2,ISS Repeater,437.80000,split,145.99000,Tone,67.0,67.0,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+3,SO-50,436.79500,split,145.85000,Tone,67.0,67.0,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+4,SO-50 Arm,436.79500,split,145.85000,Tone,74.4,74.4,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+5,AO-91,145.96000,split,435.25000,Tone,67.0,67.0,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+6,AO-123 ASRTU-1,435.40000,split,145.85000,Tone,67.0,67.0,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+7,PO-101,145.90000,split,437.50000,Tone,141.3,141.3,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+8,QMR-KWT 2,436.95000,split,145.92000,Tone,67.0,67.0,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+9,TEVEL2 (all 9),436.40000,split,145.97000,,88.5,88.5,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,
+10,SO-131 UNNE-1B,436.88800,split,145.92500,,88.5,88.5,023,NN,023,Tone->Tone,FM,5,,High,Satellites,,,,,,

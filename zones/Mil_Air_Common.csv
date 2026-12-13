@@ -1,0 +1,7 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE,Latitude,Longitude
+1,AAR Primary,343.65000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Mil Air Common,,,,,,
+2,AAR Secondary,264.92500,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Mil Air Common,,,,,,
+3,AAR Tertiary,315.60000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Mil Air Common,,,,,,
+4,Mil Guard 243.0,243.00000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Mil Air Common,,,,,,
+5,NATO Tower,257.80000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Mil Air Common,,,,,,
+6,NATO Approach,362.30000,off,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,AM,25,,Low,Mil Air Common,,,,,,

@@ -1,0 +1,11 @@
+Location,Name,Frequency,Duplex,Offset,Tone,rToneFreq,cToneFreq,DtcsCode,DtcsPolarity,RxDtcsCode,CrossMode,Mode,TStep,Skip,Power,Comment,URCALL,RPT1CALL,RPT2CALL,DVCODE,Latitude,Longitude
+1,2m SSTV 144.500,144.50000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+2,2m Data 144.600,144.60000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+3,2m ATV Talkback,144.75000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+4,2m Pkt 144.925,144.92500,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+5,2m Pkt 144.9375,144.93750,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+6,2m Pkt 144.950,144.95000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+7,2m Adhoc Rpt,145.58750,-,0.60000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+8,70cm Adhoc Rpt,439.11250,-,9.00000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+9,70cm NB SSTV,432.50000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,12.5,,Mid,Ham Activity,,,,,,
+10,10m Gateway,29.29000,,0.000000,,88.5,88.5,023,NN,023,Tone->Tone,NFM,10,,Mid,Ham Activity,,,,,,
