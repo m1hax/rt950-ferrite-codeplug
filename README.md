@@ -13,7 +13,7 @@ firmware, covering the whole UK. It comes as CHIRP CSV files that Ferrite
 Console imports directly, plus the SOTA summits of the UK, the Isle of Man and
 the Channel Islands as a waypoints file.
 
-## What is in it
+## What's in it
 
 | Zone | Channels | What it is |
 | --- | ---: | --- |
@@ -62,33 +62,46 @@ the Channel Islands as a waypoints file.
 | File | Contents |
 | --- | --- |
 | `zones/*.csv` | One CHIRP CSV per zone. The file name is the zone name. |
-| `rt950_all_merge.csv` | Every channel in one file; the Comment column names the zone. |
+| `rt950_all_merge.csv` | Every channel in one file. The Comment column names the zone. |
 | `zone_order.txt` | The zone names, in order. |
 | `zone_settings.csv` | Suggested zone settings to type into Console's zone editor. |
 | `range_presets.csv` | Band scans to type into Console's Range presets tab. |
 | `channel_notes.csv` | A note for every channel. |
-| `sota-uk-waypoints-dec2026.json` | UK SOTA summits as a Console waypoints file. |
+| `sota-uk-waypoints-dec2026.json` | The SOTA summits as a Console waypoints file. |
 | `sota_uk_waypoints.csv` | The same summits with full names, for reading. |
 
 ## Loading the channels
 
-Use [Ferrite Console](https://console.ferritefw.dev/).
+Use [Ferrite Console](https://console.ferritefw.dev/). You can load every
+zone or only the ones you want.
 
-1. Back up the radio first: **File > Back up everything**.
-2. For each file in `zones/`, use **File > Import CHIRP / RepeaterBook** and
-   choose **Add them in a new zone**. Check the zone name the dialog offers.
+1. Back up the radio first with **File > Back up everything**.
+2. For each file in `zones/` you want, use **File > Import CHIRP / RepeaterBook**
+   and choose **Add them in a new zone**. Check the zone name the dialog offers.
 3. Check the notes Console shows for any row it skipped or changed.
 4. Press **Write**. Nothing reaches the radio until you do.
 
-Alternatively, create every zone in `zone_order.txt` on the Zones tab first,
-then import `rt950_all_merge.csv` with **Merge by number**. Rows whose zone
-does not exist all land in a zone called CHIRP.
+Each zone file stands on its own, so you can import any mix of them. For
+2 m and 70 cm only, import these five files:
+
+- `UK_2m_Rptrs.csv`
+- `UK_70cm_Rptrs_1.csv` and `UK_70cm_Rptrs_2.csv`
+- `2m_Simplex.csv` and `70cm_Simplex.csv`
+
+Add `UK_Gateways.csv` too if you use internet gateways.
+
+### Loading everything in one go
+
+`rt950_all_merge.csv` holds every channel at a fixed memory number. Create
+every zone in `zone_order.txt` on the Zones tab first. Then import the file
+with **Merge by number**. It's all or nothing. Any row whose zone you haven't
+created lands in a zone called CHIRP.
 
 ### After import
 
 - Turn on **By distance** for the UK repeater and gateway zones (see `zone_settings.csv`).
 - Tick the APRS option on the `APRS 144.800` channel if you want decode there.
-- Load satellites from Console's Satellites page; that gives Doppler correction.
+- Load satellites from Console's Satellites page to get Doppler correction.
 - Add your own local airfields and broadcast stations from Console's library.
 
 ## Summit waypoints
@@ -103,34 +116,36 @@ summit name as fits in 16 characters.
 
 ## Things to know
 
-- **Airband is stored as the true carrier.** Channel 135.480 is stored as
+- **Airband channels use the true carrier.** Channel 135.480 becomes
   135.47500 in NAM mode.
 - **SSB and CW need the radio's SSB support** (MENU096). Without it those
   channels play as AM.
-- **HF channels do not scan.** Anything below 18 MHz opens HF mode.
+- **HF channels don't scan.** Anything below 18 MHz opens HF mode instead.
 - **10 m and 6 m repeaters are listen only.** Ferrite refuses a repeater shift
-  on any channel below 64 MHz, so they are stored on the output frequency with
-  the input in the notes.
-- **Receive only:** PMR446, LPD433, CB, FRS, EU licence-free, 868 MHz, paging, licence-exempt devices, fireground, airband, military air, 4 m, 23 cm and all HF rows.
-- **868 MHz devices send data.** LoRa and the rest are heard as bursts and
-  chirps; the radio does not decode them.
-- **UHF radio mics are a band scan.** The 863-865 MHz and channel 38
-  (606-614 MHz) mics have no fixed channels, so they are in `range_presets.csv`.
+  on any channel below 64 MHz. Each one sits on its output frequency, with the
+  input in its notes.
+- **Some zones are receive only.** These are PMR446, LPD433, CB, FRS, EU
+  licence-free, 868 MHz, paging, licence-exempt devices, fireground, airband,
+  military air, 4 m, 23 cm and all HF rows.
+- **868 MHz devices send data.** You'll hear LoRa and the rest as bursts and
+  chirps. The radio doesn't decode them.
+- **UHF radio mics are a band scan.** They have no fixed channels, so
+  `range_presets.csv` covers 863 to 865 MHz and channel 38 (606 to 614 MHz).
 - **Suppliers Light repeaters** receive the base and transmit on the mobile side.
-- **Fireground channels are often quiet.** They are the analogue handheld
-  channels of the national fire service plan; brigades use them on scene, if
-  at all.
-- **National ATC is named by channel.** The AIP lists the area control
-  frequencies without sector names, so each is named by its channel.
+- **Fireground channels are often quiet.** They're the analogue handheld
+  channels of the national fire service plan. Brigades use them at incidents,
+  and some may not use them at all.
+- **National ATC channels are named by frequency.** The UK AIP (Aeronautical
+  Information Publication) lists area control frequencies without sector names.
 - **Some mountain rescue channels may be silent.** Teams in Scotland moved to
   DMR in 2019, and others may have done the same.
 - **Marine channels follow the international plan.** Duplex channels receive
-  the coast station and transmit on the ship side, 4.6 MHz lower. Ch70 (DSC)
-  and 75/76 (long-range AIS) carry no voice, so they are left out.
+  the coast station and transmit on the ship side, 4.6 MHz lower. Ch70, 75 and
+  76 carry only DSC and AIS data, so the zone leaves them out.
 - **The Shortwave B26 zone expires** on 27 March 2027.
-- **Repeater details change.** Check one before relying on it.
+- **Repeater details change.** Check a repeater before you rely on it.
 
-Offered as is, with no warranty. You are responsible for transmitting within
+Offered as is, with no warranty. You're responsible for transmitting within
 your licence.
 
 73, Richard M1HAX.
