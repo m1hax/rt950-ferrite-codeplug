@@ -1,5 +1,6 @@
 Zone,Channels,Shown on home,By distance,Scan,Priority 1,Priority 2,Why
-Ham Simplex,39,yes,no,yes,S20 V40 Call,SU20 U280 Call,both calling channels as priorities
+2m Simplex,30,yes,no,yes,S20 V40 Call,,calling channel as priority
+70cm Simplex,9,yes,no,yes,SU20 U280 Call,,calling channel as priority
 APRS,4,no,no,no,,,data channels; APRS mode uses its own frequency
 Satellites,10,no,no,no,,,use the satellite screen for passes
 Emcomm,22,no,no,yes,,,scan at events where RAYNET is working
@@ -18,6 +19,7 @@ HF Ham,35,no,no,no,,,opens HF mode; no scan
 HF Aero,32,no,no,no,,,opens HF mode; no scan
 HF Oddities,16,no,no,no,,,opens HF mode; no scan
 Decoders,10,no,no,no,,,tune one for the matching decoder
+Marine VHF,57,no,no,yes,Ch16 Distress,Ch67 Small Craft,distress and UK small craft safety as priorities
 CB,42,no,no,yes,CB UK 19,,
 UK 2m Rptrs,147,yes,yes,no,,,by distance: nearest repeaters first when travelling
 UK 70cm Rptrs 1,151,yes,yes,no,,,by distance

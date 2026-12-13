@@ -2,8 +2,8 @@
 
 ![Radio](https://img.shields.io/badge/radio-Radtel%20RT--950%20Pro-24572f)
 ![Firmware](https://img.shields.io/badge/firmware-Ferrite-a33a22)
-![Channels](https://img.shields.io/badge/channels-1177-1f1f1c)
-![Zones](https://img.shields.io/badge/zones-25-1f1f1c)
+![Channels](https://img.shields.io/badge/channels-1234-1f1f1c)
+![Zones](https://img.shields.io/badge/zones-27-1f1f1c)
 ![SOTA waypoints](https://img.shields.io/badge/SOTA%20waypoints-1616-24572f)
 ![Format](https://img.shields.io/badge/format-CHIRP%20CSV-c9c7b8)
 ![Licence](https://img.shields.io/badge/licence-MIT-c9c7b8)
@@ -20,7 +20,8 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | UK 70cm Rptrs 1 and 2 | 151 + 151 | The same for 70 cm (a zone holds 256 at most) |
 | UK Gateways | 224 | Simplex internet gateways on 2 m and 70 cm |
 | UK 10m 6m 4m | 59 | Repeaters and gateways on the low bands, to listen to |
-| Ham Simplex | 39 | 2 m V16 to V45 and the 70 cm simplex channels, with the old S names |
+| 2m Simplex | 30 | V16 to V45, with the old S names; V40 calling first |
+| 70cm Simplex | 9 | The 25 kHz U channels with the old SU names; U280 calling first |
 | Emcomm | 22 | Emergency comms and community event channels |
 | Ham Activity | 10 | SSTV, ATV talkback, packet and ad-hoc repeater channels |
 | APRS | 4 | 144.800, 433.800 and the two ISS frequencies |
@@ -40,6 +41,7 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | HF Oddities | 16 | The Buzzer and friends, coastguard broadcasts, German maritime weather |
 | Shortwave B26 | 21 | English broadcasts to Europe, winter 2026-27 |
 | Decoders | 10 | Channels for the POCSAG, AIS, DSC and ACARS decoders |
+| Marine VHF | 57 | The international maritime VHF plan plus the UK M1 and M2 channels, Ch16 first |
 
 ## Files
 
@@ -96,6 +98,12 @@ summit name as fits in 16 characters.
   on any channel below 64 MHz, so they are stored on the output frequency with
   the input in the notes.
 - **Receive only:** PMR446, LPD433, CB, airband, 4 m, 23 cm and all HF rows.
+- **Marine channels follow the international plan.** Duplex channels receive
+  the coast station and transmit on the ship side, 4.6 MHz lower. Ch70 (DSC)
+  and 75/76 (long-range AIS) carry no voice, so they are left out. They are not
+  marked receive only, but transmitting on them needs a ship radio licence, an
+  operator's certificate and approved equipment, and Ferrite may not transmit
+  outside the amateur bands anyway.
 - **The Shortwave B26 zone expires** on 27 March 2027.
 - **Repeater details change.** Check one before relying on it.
 
