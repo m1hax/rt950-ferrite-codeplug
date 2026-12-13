@@ -2,8 +2,8 @@
 
 ![Radio](https://img.shields.io/badge/radio-Radtel%20RT--950%20Pro-24572f)
 ![Firmware](https://img.shields.io/badge/firmware-Ferrite-a33a22)
-![Channels](https://img.shields.io/badge/channels-1234-1f1f1c)
-![Zones](https://img.shields.io/badge/zones-27-1f1f1c)
+![Channels](https://img.shields.io/badge/channels-1298-1f1f1c)
+![Zones](https://img.shields.io/badge/zones-30-1f1f1c)
 ![SOTA waypoints](https://img.shields.io/badge/SOTA%20waypoints-1616-24572f)
 ![Format](https://img.shields.io/badge/format-CHIRP%20CSV-c9c7b8)
 ![Licence](https://img.shields.io/badge/licence-MIT-c9c7b8)
@@ -40,8 +40,11 @@ Console imports directly, plus the UK SOTA summits as a waypoints file.
 | HF Aero | 32 | Shanwick, search and rescue, military HF |
 | HF Oddities | 16 | The Buzzer and friends, coastguard broadcasts, German maritime weather |
 | Shortwave B26 | 21 | English broadcasts to Europe, winter 2026-27 |
-| Decoders | 10 | Channels for the POCSAG, AIS, DSC and ACARS decoders |
+| Decoders | 11 | Channels for the POCSAG, AIS, DSC and ACARS decoders |
 | Marine VHF | 57 | The international maritime VHF plan plus the UK M1 and M2 channels, Ch16 first |
+| Search Rescue | 27 | Mountain rescue, coastguard land teams, Scottish land SAR, RNLI shore and air SAR |
+| FRS GMRS | 22 | US Family Radio Service channels, receive only |
+| SRD 868 | 14 | LoRaWAN, Meshtastic, Sigfox, Z-Wave and smart meter channels, receive only |
 
 ## Files
 
@@ -97,13 +100,14 @@ summit name as fits in 16 characters.
 - **10 m and 6 m repeaters are listen only.** Ferrite refuses a repeater shift
   on any channel below 64 MHz, so they are stored on the output frequency with
   the input in the notes.
-- **Receive only:** PMR446, LPD433, CB, airband, 4 m, 23 cm and all HF rows.
+- **Receive only:** PMR446, LPD433, CB, FRS, 868 MHz, airband, 4 m, 23 cm and all HF rows.
+- **868 MHz devices send data.** LoRa and the rest are heard as bursts and
+  chirps; the radio does not decode them.
+- **Some mountain rescue channels may be silent.** Teams in Scotland moved to
+  DMR in 2019, and others may have done the same.
 - **Marine channels follow the international plan.** Duplex channels receive
   the coast station and transmit on the ship side, 4.6 MHz lower. Ch70 (DSC)
-  and 75/76 (long-range AIS) carry no voice, so they are left out. They are not
-  marked receive only, but transmitting on them needs a ship radio licence, an
-  operator's certificate and approved equipment, and Ferrite may not transmit
-  outside the amateur bands anyway.
+  and 75/76 (long-range AIS) carry no voice, so they are left out.
 - **The Shortwave B26 zone expires** on 27 March 2027.
 - **Repeater details change.** Check one before relying on it.
 

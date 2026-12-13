@@ -18,8 +18,11 @@ HF 60m,17,no,no,no,,,opens HF mode; no scan
 HF Ham,35,no,no,no,,,opens HF mode; no scan
 HF Aero,32,no,no,no,,,opens HF mode; no scan
 HF Oddities,16,no,no,no,,,opens HF mode; no scan
-Decoders,10,no,no,no,,,tune one for the matching decoder
+Decoders,11,no,no,no,,,tune one for the matching decoder
 Marine VHF,57,no,no,yes,Ch16 Distress,Ch67 Small Craft,distress and UK small craft safety as priorities
+Search Rescue,27,no,no,yes,MR Ch1 86.3125,,
+FRS GMRS,22,no,no,yes,,,receive only
+SRD 868,14,no,no,yes,LoRa RX2 869.525,,receive only; bursts of data
 CB,42,no,no,yes,CB UK 19,,
 UK 2m Rptrs,147,yes,yes,no,,,by distance: nearest repeaters first when travelling
 UK 70cm Rptrs 1,151,yes,yes,no,,,by distance

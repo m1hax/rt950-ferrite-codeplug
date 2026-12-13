@@ -19,6 +19,9 @@ HF Aero
 HF Oddities
 Decoders
 Marine VHF
+Search Rescue
+FRS GMRS
+SRD 868
 CB
 UK 2m Rptrs
 UK 70cm Rptrs 1
