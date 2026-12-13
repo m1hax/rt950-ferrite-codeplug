@@ -659,1094 +659,1220 @@ Search Rescue,1472,HMCG SAR 160.600,160.60000,160.60000,,NFM,,HM Coastguard SAR 
 Search Rescue,1473,RNLI Ch31 Shore,157.55000,157.55000,,NFM,,"lifeboat to shore crew, launch and recovery"
 Search Rescue,1474,SAR Air 123.100,123.10000,,,AM,yes,auxiliary to 121.5 for coordinated SAR
 Search Rescue,1475,SAR Heli 132.650,132.65000,,,AM,yes,SAR helicopter coordination
-FRS GMRS,1501,FRS 1,462.56250,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1502,FRS 2,462.58750,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1503,FRS 3,462.61250,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1504,FRS 4,462.63750,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1505,FRS 5,462.66250,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1506,FRS 6,462.68750,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1507,FRS 7,462.71250,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1508,FRS 8,467.56250,,,NFM,yes,"US FRS only, 0.5 W"
-FRS GMRS,1509,FRS 9,467.58750,,,NFM,yes,"US FRS only, 0.5 W"
-FRS GMRS,1510,FRS 10,467.61250,,,NFM,yes,"US FRS only, 0.5 W"
-FRS GMRS,1511,FRS 11,467.63750,,,NFM,yes,"US FRS only, 0.5 W"
-FRS GMRS,1512,FRS 12,467.66250,,,NFM,yes,"US FRS only, 0.5 W"
-FRS GMRS,1513,FRS 13,467.68750,,,NFM,yes,"US FRS only, 0.5 W"
-FRS GMRS,1514,FRS 14,467.71250,,,NFM,yes,"US FRS only, 0.5 W"
-FRS GMRS,1515,FRS 15,462.55000,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1516,FRS 16,462.57500,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1517,FRS 17,462.60000,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1518,FRS 18,462.62500,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1519,FRS 19,462.65000,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1520,FRS 20,462.67500,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1521,FRS 21,462.70000,,,NFM,yes,"US FRS, shared with GMRS"
-FRS GMRS,1522,FRS 22,462.72500,,,NFM,yes,"US FRS, shared with GMRS"
-SRD 868,1551,LoRaWAN 868.100,868.10000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1552,LoRaWAN 868.300,868.30000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1553,LoRaWAN 868.500,868.50000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1554,LoRaWAN 867.100,867.10000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1555,LoRaWAN 867.300,867.30000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1556,LoRaWAN 867.500,867.50000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1557,LoRaWAN 867.700,867.70000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1558,LoRaWAN 867.900,867.90000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
-SRD 868,1559,LoRa FSK 868.800,868.80000,,,FM,yes,LoRaWAN FSK channel
-SRD 868,1560,LoRa RX2 869.525,869.52500,,,FM,yes,"LoRaWAN downlink RX2 and Meshtastic EU_868 default. LoRa chirps heard, not decoded"
-SRD 868,1561,Sigfox 868.130,868.13000,,,FM,yes,ultra narrow band bursts
-SRD 868,1562,Z-Wave 868.420,868.42000,,,FM,yes,smart home
-SRD 868,1563,Z-Wave 868.400,868.40000,,,FM,yes,"smart home, 100 kbit/s"
-SRD 868,1564,wM-Bus 868.950,868.95000,,,FM,yes,"utility meters, T and C modes"
-CB,1601,CB UK 1,27.60125,,,FM,yes,
-CB,1602,CB UK 2,27.61125,,,FM,yes,
-CB,1603,CB UK 3,27.62125,,,FM,yes,
-CB,1604,CB UK 4,27.63125,,,FM,yes,
-CB,1605,CB UK 5,27.64125,,,FM,yes,
-CB,1606,CB UK 6,27.65125,,,FM,yes,
-CB,1607,CB UK 7,27.66125,,,FM,yes,
-CB,1608,CB UK 8,27.67125,,,FM,yes,
-CB,1609,CB UK 9,27.68125,,,FM,yes,
-CB,1610,CB UK 10,27.69125,,,FM,yes,
-CB,1611,CB UK 11,27.70125,,,FM,yes,
-CB,1612,CB UK 12,27.71125,,,FM,yes,
-CB,1613,CB UK 13,27.72125,,,FM,yes,
-CB,1614,CB UK 14,27.73125,,,FM,yes,
-CB,1615,CB UK 15,27.74125,,,FM,yes,
-CB,1616,CB UK 16,27.75125,,,FM,yes,
-CB,1617,CB UK 17,27.76125,,,FM,yes,
-CB,1618,CB UK 18,27.77125,,,FM,yes,
-CB,1619,CB UK 19,27.78125,,,FM,yes,
-CB,1620,CB UK 20,27.79125,,,FM,yes,
-CB,1621,CB UK 21,27.80125,,,FM,yes,
-CB,1622,CB UK 22,27.81125,,,FM,yes,
-CB,1623,CB UK 23,27.82125,,,FM,yes,
-CB,1624,CB UK 24,27.83125,,,FM,yes,
-CB,1625,CB UK 25,27.84125,,,FM,yes,
-CB,1626,CB UK 26,27.85125,,,FM,yes,
-CB,1627,CB UK 27,27.86125,,,FM,yes,
-CB,1628,CB UK 28,27.87125,,,FM,yes,
-CB,1629,CB UK 29,27.88125,,,FM,yes,
-CB,1630,CB UK 30,27.89125,,,FM,yes,
-CB,1631,CB UK 31,27.90125,,,FM,yes,
-CB,1632,CB UK 32,27.91125,,,FM,yes,
-CB,1633,CB UK 33,27.92125,,,FM,yes,
-CB,1634,CB UK 34,27.93125,,,FM,yes,
-CB,1635,CB UK 35,27.94125,,,FM,yes,
-CB,1636,CB UK 36,27.95125,,,FM,yes,
-CB,1637,CB UK 37,27.96125,,,FM,yes,
-CB,1638,CB UK 38,27.97125,,,FM,yes,
-CB,1639,CB UK 39,27.98125,,,FM,yes,
-CB,1640,CB UK 40,27.99125,,,FM,yes,
-CB,1641,CB EU 1,26.96500,,,FM,yes,CEPT channel
-CB,1642,CB EU 2,26.97500,,,FM,yes,CEPT channel
-CB,1643,CB EU 3,26.98500,,,FM,yes,CEPT channel
-CB,1644,CB EU 4,27.00500,,,FM,yes,CEPT channel
-CB,1645,CB EU 5,27.01500,,,FM,yes,CEPT channel
-CB,1646,CB EU 6,27.02500,,,FM,yes,CEPT channel
-CB,1647,CB EU 7,27.03500,,,FM,yes,CEPT channel
-CB,1648,CB EU 8,27.05500,,,FM,yes,CEPT channel
-CB,1649,CB EU 9,27.06500,,,FM,yes,"CEPT channel; 9 emergency, 19 road users"
-CB,1650,CB EU 10,27.07500,,,FM,yes,CEPT channel
-CB,1651,CB EU 11,27.08500,,,FM,yes,CEPT channel
-CB,1652,CB EU 12,27.10500,,,FM,yes,CEPT channel
-CB,1653,CB EU 13,27.11500,,,FM,yes,CEPT channel
-CB,1654,CB EU 14,27.12500,,,FM,yes,CEPT channel
-CB,1655,CB EU 15,27.13500,,,FM,yes,CEPT channel
-CB,1656,CB EU 16,27.15500,,,FM,yes,CEPT channel
-CB,1657,CB EU 17,27.16500,,,FM,yes,CEPT channel
-CB,1658,CB EU 18,27.17500,,,FM,yes,CEPT channel
-CB,1659,CB EU 19,27.18500,,,FM,yes,"CEPT channel; 9 emergency, 19 road users"
-CB,1660,CB EU 20,27.20500,,,FM,yes,CEPT channel
-CB,1661,CB EU 21,27.21500,,,FM,yes,CEPT channel
-CB,1662,CB EU 22,27.22500,,,FM,yes,CEPT channel
-CB,1663,CB EU 23,27.25500,,,FM,yes,CEPT channel
-CB,1664,CB EU 24,27.23500,,,FM,yes,CEPT channel
-CB,1665,CB EU 25,27.24500,,,FM,yes,CEPT channel
-CB,1666,CB EU 26,27.26500,,,FM,yes,CEPT channel
-CB,1667,CB EU 27,27.27500,,,FM,yes,CEPT channel
-CB,1668,CB EU 28,27.28500,,,FM,yes,CEPT channel
-CB,1669,CB EU 29,27.29500,,,FM,yes,CEPT channel
-CB,1670,CB EU 30,27.30500,,,FM,yes,CEPT channel
-CB,1671,CB EU 31,27.31500,,,FM,yes,CEPT channel
-CB,1672,CB EU 32,27.32500,,,FM,yes,CEPT channel
-CB,1673,CB EU 33,27.33500,,,FM,yes,CEPT channel
-CB,1674,CB EU 34,27.34500,,,FM,yes,CEPT channel
-CB,1675,CB EU 35,27.35500,,,FM,yes,CEPT channel
-CB,1676,CB EU 36,27.36500,,,FM,yes,CEPT channel
-CB,1677,CB EU 37,27.37500,,,FM,yes,CEPT channel
-CB,1678,CB EU 38,27.38500,,,FM,yes,CEPT channel
-CB,1679,CB EU 39,27.39500,,,FM,yes,CEPT channel
-CB,1680,CB EU 40,27.40500,,,FM,yes,CEPT channel
-EU Licence Free,1701,Freenet 1,149.02500,,,NFM,yes,"Germany, licence-free handhelds"
-EU Licence Free,1702,Freenet 2,149.03750,,,NFM,yes,"Germany, licence-free handhelds"
-EU Licence Free,1703,Freenet 3,149.05000,,,NFM,yes,"Germany, licence-free handhelds"
-EU Licence Free,1704,Freenet 4,149.08750,,,NFM,yes,"Germany, licence-free handhelds"
-EU Licence Free,1705,Freenet 5,149.10000,,,NFM,yes,"Germany, licence-free handhelds"
-EU Licence Free,1706,Freenet 6,149.11250,,,NFM,yes,"Germany, licence-free handhelds"
-EU Licence Free,1707,Jakt 155.400,155.40000,,,FM,yes,"Sweden, hunting and forestry"
-EU Licence Free,1708,Jakt 155.425,155.42500,,,FM,yes,"Sweden, hunting and forestry"
-EU Licence Free,1709,Jakt 155.450,155.45000,,,FM,yes,"Sweden, hunting and forestry"
-EU Licence Free,1710,Jakt 155.475,155.47500,,,FM,yes,"Sweden, hunting and forestry"
-EU Licence Free,1711,Jakt 155.500,155.50000,,,FM,yes,"Sweden, hunting and forestry"
-EU Licence Free,1712,Jakt 155.525,155.52500,,,FM,yes,"Sweden, hunting and forestry"
-EU Licence Free,1713,SE Land 156.000,156.00000,,,FM,yes,"Sweden, portable land mobile"
-EU Licence Free,1714,SE 444.600,444.60000,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1715,SE 444.650,444.65000,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1716,SE 444.800,444.80000,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1717,SE 444.825,444.82500,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1718,SE 444.850,444.85000,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1719,SE 444.875,444.87500,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1720,SE 444.925,444.92500,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1721,SE 444.975,444.97500,,,FM,yes,"Sweden, land mobile 444 MHz"
-EU Licence Free,1722,KDR 444.600,444.60000,,,FM,yes,"Norway, KDR 444 handhelds"
-EU Licence Free,1723,KDR 444.650,444.65000,,,FM,yes,"Norway, KDR 444 handhelds"
-EU Licence Free,1724,KDR 444.800,444.80000,,,FM,yes,"Norway, KDR 444 handhelds"
-EU Licence Free,1725,KDR 444.825,444.82500,,,FM,yes,"Norway, KDR 444 handhelds"
-EU Licence Free,1726,KDR 444.850,444.85000,,,FM,yes,"Norway, KDR 444 handhelds"
-EU Licence Free,1727,KDR 444.975,444.97500,,,FM,yes,"Norway, KDR 444 handhelds"
-EU Licence Free,1728,SE 69.0125,69.01250,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1729,SE 69.0375,69.03750,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1730,SE 69.0625,69.06250,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1731,SE 69.0875,69.08750,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1732,SE 69.1125,69.11250,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1733,SE 69.1375,69.13750,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1734,SE 69.1625,69.16250,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1735,SE 69.1875,69.18750,,,FM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1736,SE 69.6063,69.60625,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1737,SE 69.6188,69.61875,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1738,SE 69.6312,69.63125,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1739,SE 69.6437,69.64375,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1740,SE 69.6562,69.65625,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1741,SE 69.6688,69.66875,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1742,SE 69.6813,69.68125,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1743,SE 69.6937,69.69375,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1744,SE 69.7062,69.70625,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1745,SE 69.7188,69.71875,,,NFM,yes,"Sweden, land mobile 69 MHz"
-EU Licence Free,1746,RHA68 K5,68.05000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1747,RHA68 K6,68.57500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1748,RHA68 K7,68.17500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1749,RHA68 K8,67.50000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1750,RHA68 K9,71.37500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1751,RHA68 K10,71.42500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1752,RHA68 K11,71.47500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1753,RHA68 K12,71.62500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1754,RHA68 K13,70.20000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1755,RHA68 K14,71.02500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1756,RHA68 K15,71.05000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1757,RHA68 K16,71.10000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1758,RHA68 K18,68.37500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1759,RHA68 K19,71.17500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1760,RHA68 K20,71.75000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1761,RHA68 K21,71.90000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1762,RHA68 K22,71.35000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1763,RHA68 K23,71.55000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1764,RHA68 K24,71.57500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1765,RHA68 K25,71.60000,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1766,RHA68 K26,72.32500,,,FM,yes,"Finland, recreation and work"
-EU Licence Free,1767,SE 30.930,30.93000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1768,SE 30.940,30.94000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1769,SE 30.950,30.95000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1770,SE 30.960,30.96000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1771,SE 30.970,30.97000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1772,SE 31.030,31.03000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1773,SE 31.040,31.04000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1774,SE 31.050,31.05000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1775,SE 31.060,31.06000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1776,SE 31.070,31.07000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1777,SE 31.080,31.08000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1778,SE 31.090,31.09000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1779,SE 31.100,31.10000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1780,SE 31.110,31.11000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1781,SE 31.120,31.12000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1782,SE 31.130,31.13000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1783,SE 31.140,31.14000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1784,SE 31.150,31.15000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1785,SE 31.160,31.16000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1786,SE 31.170,31.17000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1787,SE 31.180,31.18000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1788,SE 31.190,31.19000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1789,SE 31.200,31.20000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1790,SE 31.210,31.21000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1791,SE 31.220,31.22000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1792,SE 31.230,31.23000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1793,SE 31.240,31.24000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1794,SE 31.250,31.25000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1795,SE 31.260,31.26000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1796,SE 31.270,31.27000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1797,SE 31.280,31.28000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1798,SE 31.290,31.29000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1799,SE 31.300,31.30000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1800,SE 31.310,31.31000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1801,SE 31.320,31.32000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1802,SE 31.330,31.33000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1803,SE 31.340,31.34000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1804,SE 31.350,31.35000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1805,SE 31.360,31.36000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU Licence Free,1806,SE 31.370,31.37000,,,NFM,yes,"Sweden, land mobile 31 MHz"
-EU 70cm Rpt,1851,RU368 434.6,434.60000,433.00000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1852,RU369 434.6125,434.61250,433.01250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1853,RU370 434.625,434.62500,433.02500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1854,RU371 434.6375,434.63750,433.03750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1855,RU372 434.65,434.65000,433.05000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1856,RU373 434.6625,434.66250,433.06250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1857,RU374 434.675,434.67500,433.07500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1858,RU375 434.6875,434.68750,433.08750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1859,RU376 434.7,434.70000,433.10000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1860,RU377 434.7125,434.71250,433.11250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1861,RU378 434.725,434.72500,433.12500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1862,RU379 434.7375,434.73750,433.13750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1863,RU380 434.75,434.75000,433.15000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1864,RU381 434.7625,434.76250,433.16250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1865,RU382 434.775,434.77500,433.17500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1866,RU383 434.7875,434.78750,433.18750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1867,RU384 434.8,434.80000,433.20000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1868,RU385 434.8125,434.81250,433.21250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1869,RU386 434.825,434.82500,433.22500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1870,RU387 434.8375,434.83750,433.23750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1871,RU388 434.85,434.85000,433.25000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1872,RU389 434.8625,434.86250,433.26250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1873,RU390 434.875,434.87500,433.27500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1874,RU391 434.8875,434.88750,433.28750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1875,RU392 434.9,434.90000,433.30000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1876,RU393 434.9125,434.91250,433.31250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1877,RU394 434.925,434.92500,433.32500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1878,RU395 434.9375,434.93750,433.33750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1879,RU396 434.95,434.95000,433.35000,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1880,RU397 434.9625,434.96250,433.36250,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1881,RU398 434.975,434.97500,433.37500,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1882,RU399 434.9875,434.98750,433.38750,,NFM,,"IARU R1, input 1.6 MHz below"
-EU 70cm Rpt,1883,RU692 438.65,438.65000,431.05000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1884,RU693 438.6625,438.66250,431.06250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1885,RU694 438.675,438.67500,431.07500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1886,RU695 438.6875,438.68750,431.08750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1887,RU696 438.7,438.70000,431.10000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1888,RU697 438.7125,438.71250,431.11250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1889,RU698 438.725,438.72500,431.12500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1890,RU699 438.7375,438.73750,431.13750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1891,RU700 438.75,438.75000,431.15000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1892,RU701 438.7625,438.76250,431.16250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1893,RU702 438.775,438.77500,431.17500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1894,RU703 438.7875,438.78750,431.18750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1895,RU704 438.8,438.80000,431.20000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1896,RU705 438.8125,438.81250,431.21250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1897,RU706 438.825,438.82500,431.22500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1898,RU707 438.8375,438.83750,431.23750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1899,RU708 438.85,438.85000,431.25000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1900,RU709 438.8625,438.86250,431.26250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1901,RU710 438.875,438.87500,431.27500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1902,RU711 438.8875,438.88750,431.28750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1903,RU712 438.9,438.90000,431.30000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1904,RU713 438.9125,438.91250,431.31250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1905,RU714 438.925,438.92500,431.32500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1906,RU715 438.9375,438.93750,431.33750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1907,RU716 438.95,438.95000,431.35000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1908,RU717 438.9625,438.96250,431.36250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1909,RU718 438.975,438.97500,431.37500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1910,RU719 438.9875,438.98750,431.38750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1911,RU720 439.,439.00000,431.40000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1912,RU721 439.0125,439.01250,431.41250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1913,RU722 439.025,439.02500,431.42500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1914,RU723 439.0375,439.03750,431.43750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1915,RU724 439.05,439.05000,431.45000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1916,RU725 439.0625,439.06250,431.46250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1917,RU726 439.075,439.07500,431.47500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1918,RU727 439.0875,439.08750,431.48750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1919,RU728 439.1,439.10000,431.50000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1920,RU729 439.1125,439.11250,431.51250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1921,RU730 439.125,439.12500,431.52500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1922,RU731 439.1375,439.13750,431.53750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1923,RU732 439.15,439.15000,431.55000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1924,RU733 439.1625,439.16250,431.56250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1925,RU734 439.175,439.17500,431.57500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1926,RU735 439.1875,439.18750,431.58750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1927,RU736 439.2,439.20000,431.60000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1928,RU737 439.2125,439.21250,431.61250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1929,RU738 439.225,439.22500,431.62500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1930,RU739 439.2375,439.23750,431.63750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1931,RU740 439.25,439.25000,431.65000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1932,RU741 439.2625,439.26250,431.66250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1933,RU742 439.275,439.27500,431.67500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1934,RU743 439.2875,439.28750,431.68750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1935,RU744 439.3,439.30000,431.70000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1936,RU745 439.3125,439.31250,431.71250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1937,RU746 439.325,439.32500,431.72500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1938,RU747 439.3375,439.33750,431.73750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1939,RU748 439.35,439.35000,431.75000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1940,RU749 439.3625,439.36250,431.76250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1941,RU750 439.375,439.37500,431.77500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1942,RU751 439.3875,439.38750,431.78750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1943,RU752 439.4,439.40000,431.80000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1944,RU753 439.4125,439.41250,431.81250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1945,RU754 439.425,439.42500,431.82500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1946,RU755 439.4375,439.43750,431.83750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1947,RU756 439.45,439.45000,431.85000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1948,RU757 439.4625,439.46250,431.86250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1949,RU758 439.475,439.47500,431.87500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1950,RU759 439.4875,439.48750,431.88750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1951,RU760 439.5,439.50000,431.90000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1952,RU761 439.5125,439.51250,431.91250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1953,RU762 439.525,439.52500,431.92500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1954,RU763 439.5375,439.53750,431.93750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1955,RU764 439.55,439.55000,431.95000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1956,RU765 439.5625,439.56250,431.96250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1957,RU766 439.575,439.57500,431.97500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1958,RU767 439.5875,439.58750,431.98750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
-EU 70cm Rpt,1959,RU002 430.025,430.02500,431.62500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1960,RU003 430.0375,430.03750,431.63750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1961,RU004 430.05,430.05000,431.65000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1962,RU005 430.0625,430.06250,431.66250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1963,RU006 430.075,430.07500,431.67500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1964,RU007 430.0875,430.08750,431.68750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1965,RU008 430.1,430.10000,431.70000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1966,RU009 430.1125,430.11250,431.71250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1967,RU010 430.125,430.12500,431.72500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1968,RU011 430.1375,430.13750,431.73750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1969,RU012 430.15,430.15000,431.75000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1970,RU013 430.1625,430.16250,431.76250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1971,RU014 430.175,430.17500,431.77500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1972,RU015 430.1875,430.18750,431.78750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1973,RU016 430.2,430.20000,431.80000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1974,RU017 430.2125,430.21250,431.81250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1975,RU018 430.225,430.22500,431.82500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1976,RU019 430.2375,430.23750,431.83750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1977,RU020 430.25,430.25000,431.85000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1978,RU021 430.2625,430.26250,431.86250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1979,RU022 430.275,430.27500,431.87500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1980,RU023 430.2875,430.28750,431.88750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1981,RU024 430.3,430.30000,431.90000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1982,RU025 430.3125,430.31250,431.91250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1983,RU026 430.325,430.32500,431.92500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1984,RU027 430.3375,430.33750,431.93750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1985,RU028 430.35,430.35000,431.95000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1986,RU029 430.3625,430.36250,431.96250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-EU 70cm Rpt,1987,RU030 430.375,430.37500,431.97500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
-UK 2m Rptrs,2001,2E0PEU Stoke-on-,145.57500,144.97500,103.5,NFM,,operational; IO83
-UK 2m Rptrs,2002,G3YPP Mundesley,144.56250,438.42500,94.8,NFM,,operational; JO02rv
-UK 2m Rptrs,2003,GB3AA Bristol,145.66250,145.06250,94.8,NFM,,operational; IO81ro
-UK 2m Rptrs,2004,GB3AE Ellington,145.63750,145.03750,118.8,NFM,,operational; IO95ff
-UK 2m Rptrs,2005,GB3AG Angus,145.72500,145.12500,94.8,NFM,,operational; IO86on
-UK 2m Rptrs,2006,GB3AL Amersham,145.73750,145.13750,77.0,NFM,,operational; IO91qp
-UK 2m Rptrs,2007,GB3AR Caernarfon,145.70000,145.10000,110.9,NFM,,operational; IO73vc
-UK 2m Rptrs,2008,GB3AS Langholm,145.60000,145.00000,77.0,NFM,,operational; IO85mc
-UK 2m Rptrs,2009,GB3AY Dalry,145.65000,145.05000,103.5,NFM,,operational; IO75or
-UK 2m Rptrs,2010,GB3BB Brecon,145.70000,145.10000,94.8,NFM,,operational; IO81
-UK 2m Rptrs,2011,GB3BC Pontypridd,145.75000,145.15000,94.8,NFM,,operational; IO81io
-UK 2m Rptrs,2012,GB3BF Bedford,145.78750,145.18750,77.0,NFM,,operational; IO92sd
-UK 2m Rptrs,2013,GB3BG Chulmleigh,145.75000,145.15000,118.8,NFM,,operational; IO80
-UK 2m Rptrs,2014,GB3BI Muir of Or,145.72500,145.12500,67.0,NFM,,operational; IO77rm
-UK 2m Rptrs,2015,GB3BM Rowley Reg,145.71250,145.11250,67.0,NFM,,operational; IO82
-UK 2m Rptrs,2016,GB3BT Berwick on,145.70000,145.10000,118.8,NFM,,operational; IO85wt
-UK 2m Rptrs,2017,GB3BX Cleobury N,145.67500,145.07500,103.5,NFM,,reduced output; IO82
-UK 2m Rptrs,2018,GB3CD Crook,145.68750,145.08750,118.8,NFM,,operational; IO94dr
-UK 2m Rptrs,2019,GB3CF Markfield,145.60000,145.00000,77.0,NFM,,operational; IO92iq
-UK 2m Rptrs,2020,GB3CG Gloucester,145.72500,145.12500,118.8,NFM,,operational; IO81vu
-UK 2m Rptrs,2021,GB3CO Corby,145.66250,145.06250,77.0,NFM,,operational; IO92qm
-UK 2m Rptrs,2022,GB3CP Fermanagh,145.73750,145.13750,110.9,NFM,,operational; IO64fi
-UK 2m Rptrs,2023,GB3CS Motherwell,145.75000,145.15000,103.5,NFM,,operational; IO85
-UK 2m Rptrs,2024,GB3CW Fareham,145.61250,145.01250,71.9,NFM,,operational; IO90
-UK 2m Rptrs,2025,GB3DA Danbury,145.72500,145.12500,110.9,NFM,,operational; JO01gr
-UK 2m Rptrs,2026,GB3DC Derby,145.68750,145.08750,71.9,NFM,,operational; IO92
-UK 2m Rptrs,2027,GB3DG Newton Ste,145.77500,145.17500,103.5,NFM,,operational; IO74uv
-UK 2m Rptrs,2028,GB3DN Stibb Cros,145.63750,145.03750,77.0,NFM,,operational; IO70uw
-UK 2m Rptrs,2029,GB3DR Weymouth,145.73750,145.13750,71.9,NFM,,operational; IO80sn
-UK 2m Rptrs,2030,GB3DU Duns,145.76250,145.16250,118.8,NFM,,operational; IO85
-UK 2m Rptrs,2031,GB3DY Hastings,145.61250,145.01250,103.5,NFM,,operational; JO00gu
-UK 2m Rptrs,2032,GB3EA Bury St Ed,145.68750,145.08750,110.9,NFM,,operational; JO02
-UK 2m Rptrs,2033,GB3EB Newhaven,145.78750,145.18750,88.5,NFM,,operational; JO00as
-UK 2m Rptrs,2034,GB3EH Banbury,145.68750,145.08750,67.0,NFM,,operational; IO92gc
-UK 2m Rptrs,2035,GB3EI Lochmaddy,145.61250,145.01250,88.5,NFM,,operational; IO67in
-UK 2m Rptrs,2036,GB3EM Cold Ashby,145.76250,145.16250,77.0,NFM,,operational; IO92lj
-UK 2m Rptrs,2037,GB3EV Dufton,145.70000,145.10000,77.0,NFM,,operational; IO84sq
-UK 2m Rptrs,2038,GB3EW Exeter,145.61250,145.01250,77.0,NFM,,operational; IO80
-UK 2m Rptrs,2039,GB3FA Sheffield,145.71250,145.11250,82.5,NFM,,operational; IO93hi
-UK 2m Rptrs,2040,GB3FE Stirling,145.66250,145.06250,103.5,NFM,,operational; IO86bc
-UK 2m Rptrs,2041,GB3FF Upper Larg,145.60000,145.00000,103.5,NFM,,operational; IO86
-UK 2m Rptrs,2042,GB3FG Carmarthen,145.71250,145.11250,94.8,NFM,,operational; IO71
-UK 2m Rptrs,2043,GB3FK Folkestone,145.75000,145.15000,103.5,NFM,,operational; JO01
-UK 2m Rptrs,2044,GB3FR Spilsby Li,145.77500,145.17500,71.9,NFM,,operational; JO03ae
-UK 2m Rptrs,2045,GB3FU Nottingham,145.75000,145.15000,71.9,NFM,,reduced output; IO92
-UK 2m Rptrs,2046,GB3GD Snaefell I,145.62500,145.02500,110.9,NFM,,operational; IO74sg
-UK 2m Rptrs,2047,GB3GJ St Helier,145.63750,145.03750,71.9,NFM,,operational; IN89we
-UK 2m Rptrs,2048,GB3GM Hollybush,145.62500,145.02500,67.0,NFM,,operational; IO82ta
-UK 2m Rptrs,2049,GB3HA Hexham,145.75000,145.15000,118.8,NFM,,operational; IO84
-UK 2m Rptrs,2050,GB3HG Thirsk,145.62500,145.02500,88.5,NFM,,operational; IO94jf
-UK 2m Rptrs,2051,GB3HH Buxton,145.70000,145.10000,71.9,NFM,,operational; IO93bf
-UK 2m Rptrs,2052,GB3HI Isle of Mu,145.70000,145.10000,103.5,NFM,,reduced output; IO76dk
-UK 2m Rptrs,2053,GB3HS Hull,145.65000,145.05000,88.5,NFM,,operational; IO93rs
-UK 2m Rptrs,2054,GB3HU Huddersfie,145.60000,145.00000,82.5,NFM,,operational; IO93bp
-UK 2m Rptrs,2055,GB3IG Stornoway,145.77500,145.17500,88.5,NFM,,operational; IO68qe
-UK 2m Rptrs,2056,GB3IK Rochester,145.76250,145.16250,103.5,NFM,,operational; JO01fj
-UK 2m Rptrs,2057,GB3IN Tansley nr,145.63750,145.03750,71.9,NFM,,operational; IO93gc
-UK 2m Rptrs,2058,GB3IR Richmond,145.76250,145.16250,88.5,NFM,,operational; IO94dj
-UK 2m Rptrs,2059,GB3JB Mere Wilts,145.78750,145.18750,103.5,NFM,,operational; IO81vc
-UK 2m Rptrs,2060,GB3JD Boughton A,145.60000,145.00000,103.5,NFM,,operational; JO01ke
-UK 2m Rptrs,2061,GB3JL Liskeard,145.78750,145.18750,77.0,NFM,,operational; IO70sm
-UK 2m Rptrs,2062,GB3KD Kiddermins,145.78750,145.18750,118.8,NFM,,operational; IO82
-UK 2m Rptrs,2063,GB3KE Glasgow,145.68750,145.08750,103.5,NFM,,operational; IO75uv
-UK 2m Rptrs,2064,GB3KI Herne Bay,145.66250,145.06250,103.5,NFM,,operational; JO01ni
-UK 2m Rptrs,2065,GB3KS Dover,145.62500,145.02500,103.5,NFM,,operational; JO01pa
-UK 2m Rptrs,2066,GB3KY Kings Lynn,145.71250,145.11250,94.8,NFM,,operational; JO02fs
-UK 2m Rptrs,2067,GB3LB Lauder,145.78750,145.18750,118.8,NFM,,operational; IO85
-UK 2m Rptrs,2068,GB3LD Lancaster,145.67500,145.07500,110.9,NFM,,operational; IO84oa
-UK 2m Rptrs,2069,GB3LM Lincoln,145.72500,145.12500,71.9,NFM,,operational; IO93rf
-UK 2m Rptrs,2070,GB3LU Lerwick,145.67500,145.07500,77.0,NFM,,operational; IP90jd
-UK 2m Rptrs,2071,GB3LY Limavady,145.60000,145.00000,110.9,NFM,,operational; IO65nc
-UK 2m Rptrs,2072,GB3LZ Winkleigh,145.66250,145.06250,77.0,NFM,,operational; IO80au
-UK 2m Rptrs,2073,GB3MH East Grins,145.62500,145.02500,88.5,NFM,,operational; IO91wc
-UK 2m Rptrs,2074,GB3MN Disley,145.65000,145.05000,82.5,NFM,,reduced output; IO83xh
-UK 2m Rptrs,2075,GB3MP Prestatyn,145.75000,145.15000,110.9,NFM,,operational; IO83
-UK 2m Rptrs,2076,GB3MT Magherafel,145.65000,145.05000,110.9,NFM,,operational; IO64qs
-UK 2m Rptrs,2077,GB3MX Maryport,145.63750,145.03750,77.0,NFM,,operational; IO84gq
-UK 2m Rptrs,2078,GB3NB Norwich,145.62500,145.02500,94.8,NFM,,operational; JO02pn
-UK 2m Rptrs,2079,GB3NC Roche,145.72500,145.12500,77.0,NFM,,operational; IO70oj
-UK 2m Rptrs,2080,GB3NE Newbury,145.76250,145.16250,118.8,NFM,,operational; IO91hj
-UK 2m Rptrs,2081,GB3NF Nottingham,145.62500,145.02500,77.0,NFM,,operational; IO92
-UK 2m Rptrs,2082,GB3NI Belfast N.,145.72500,145.12500,110.9,NFM,,operational; IO74co
-UK 2m Rptrs,2083,GB3NL North Lond,145.77500,145.17500,82.5,NFM,,operational; IO91xp
-UK 2m Rptrs,2084,GB3NX Near Holsw,145.73750,145.13750,77.0,NFM,,operational; IO70
-UK 2m Rptrs,2085,GB3OA Southport,145.61250,145.01250,82.5,NFM,,operational; IO83lp
-UK 2m Rptrs,2086,GB3OC Kirkwall,145.65000,145.05000,77.0,NFM,,operational; IO88lx
-UK 2m Rptrs,2087,GB3OG Nebo,145.78750,145.18750,110.9,NFM,,operational; IO83
-UK 2m Rptrs,2088,GB3PA Paisley,145.62500,145.02500,103.5,NFM,,operational; IO75
-UK 2m Rptrs,2089,GB3PB Poole,145.62500,145.02500,71.9,NFM,,operational; IO90ar
-UK 2m Rptrs,2090,GB3PE Peterborou,145.67500,145.07500,94.8,NFM,,operational; IO92tl
-UK 2m Rptrs,2091,GB3PH Aberystwyt,145.66250,145.06250,118.8,NFM,,operational; IO72xk
-UK 2m Rptrs,2092,GB3PI Royston,145.75000,145.15000,77.0,NFM,,operational; IO92xa
-UK 2m Rptrs,2093,GB3PL Plympton,145.76250,145.16250,77.0,NFM,,operational; IO70xj
-UK 2m Rptrs,2094,GB3PO Ipswich,145.65000,145.05000,110.9,NFM,,operational; JO02ob
-UK 2m Rptrs,2095,GB3PR Perth,145.67500,145.07500,94.8,NFM,,operational; IO86gi
-UK 2m Rptrs,2096,GB3PW Newtown,145.77500,145.17500,103.5,NFM,,operational; IO82hl
-UK 2m Rptrs,2097,GB3RD Reading,145.67500,145.07500,118.8,NFM,,operational; IO91jm
-UK 2m Rptrs,2098,GB3RF Accrington,145.77500,145.17500,82.5,NFM,,operational; IO83tr
-UK 2m Rptrs,2099,GB3RP Skelmersda,145.76250,145.16250,103.5,NFM,,operational; IO83
-UK 2m Rptrs,2100,GB3RT Richmond,145.73750,145.13750,118.8,NFM,,operational; IO94ck
-UK 2m Rptrs,2101,GB3RV Haslingden,145.73750,145.13750,82.5,NFM,,operational; IO83uq
-UK 2m Rptrs,2102,GB3RW Worthing,145.60000,145.00000,88.5,NFM,,operational; IO90
-UK 2m Rptrs,2103,GB3SB Selkirk,145.65000,145.05000,118.8,NFM,,operational; IO85
-UK 2m Rptrs,2104,GB3SH Southampto,145.66250,145.06250,71.9,NFM,,reduced output; IO90iv
-UK 2m Rptrs,2105,GB3SJ Northwich,145.68750,145.08750,103.5,NFM,,operational; IO83rf
-UK 2m Rptrs,2106,GB3SN Alton,145.72500,145.12500,71.9,NFM,,operational; IO91lc
-UK 2m Rptrs,2107,GB3SS Elgin Mora,145.60000,145.00000,67.0,NFM,,operational; IO87
-UK 2m Rptrs,2108,GB3SV Stafford,145.61250,145.01250,94.8,NFM,,operational; IO82ws
-UK 2m Rptrs,2109,GB3SW Sidmouth,145.71250,145.11250,77.0,NFM,,operational; IO80jr
-UK 2m Rptrs,2110,GB3TE Clacton on,145.77500,145.17500,67.0,NFM,,operational; JO01ot
-UK 2m Rptrs,2111,GB3TP Shipley,145.72500,145.12500,82.5,NFM,,operational; IO93ct
-UK 2m Rptrs,2112,GB3TR Torquay,145.65000,145.05000,94.8,NFM,,operational; IO80fm
-UK 2m Rptrs,2113,GB3TY Guildford,145.57500,144.97500,88.5,NFM,,operational; IO91qf
-UK 2m Rptrs,2114,GB3VA Brill,145.70000,145.10000,118.8,NFM,,operational; IO91lt
-UK 2m Rptrs,2115,GB3VM Tenbury We,145.61250,145.01250,103.5,NFM,,operational; IO82qj
-UK 2m Rptrs,2116,GB3VO Wrexham,145.63750,145.03750,110.9,NFM,,operational; IO83la
-UK 2m Rptrs,2117,GB3WD Ivybridge,145.70000,145.10000,77.0,NFM,,operational; IO80
-UK 2m Rptrs,2118,GB3WH Swindon,145.65000,145.05000,118.8,NFM,,operational; IO91em
-UK 2m Rptrs,2119,GB3WK Leamington,145.77500,145.17500,67.0,NFM,,operational; IO92fh
-UK 2m Rptrs,2120,GB3WR Cheddar,145.60000,145.00000,94.8,NFM,,operational; IO81ph
-UK 2m Rptrs,2121,GB3WS Horsham,145.75000,145.15000,88.5,NFM,,operational; IO91wb
-UK 2m Rptrs,2122,GB3WT Omagh,145.77500,145.17500,110.9,NFM,,operational; IO64jq
-UK 2m Rptrs,2123,GB3WW Port Talbo,145.77500,145.17500,94.8,NFM,,operational; IO81cp
-UK 2m Rptrs,2124,GB3XP Morden,145.68750,145.08750,82.5,NFM,,operational; IO91vj
-UK 2m Rptrs,2125,GB3YA Cwmbran,145.71250,145.11250,94.8,NFM,,operational; IO81lp
-UK 2m Rptrs,2126,GB3YC Driffield,145.75000,145.15000,88.5,NFM,,operational; IO94sc
-UK 2m Rptrs,2127,GB3YM Birmingham,145.73750,145.13750,67.0,NFM,,operational; IO92bl
-UK 2m Rptrs,2128,GB3YW Wakefield,145.78750,145.18750,82.5,NFM,,operational; IO93ep
-UK 2m Rptrs,2129,GB3ZA Hereford,145.73750,145.13750,118.8,NFM,,operational; IO82pb
-UK 2m Rptrs,2130,GB7CG Woburn San,145.71250,145.11250,77.0,NFM,,operational; IO92qa
-UK 2m Rptrs,2131,GB7CM Milton Abb,145.70000,145.10000,71.9,NFM,,operational; IO80ut
-UK 2m Rptrs,2132,GB7ER Exeter,145.77500,145.17500,77.0,NFM,,operational; IO80gr
-UK 2m Rptrs,2133,GB7FR Barnham,145.71250,145.11250,88.5,NFM,,operational; IO90
-UK 2m Rptrs,2134,GB7HQ Huthwaite,145.66250,145.06250,71.9,NFM,,operational; IO93
-UK 2m Rptrs,2135,GB7HV Haytor Val,145.67500,145.07500,67.0,NFM,,operational; IO80dn
-UK 2m Rptrs,2136,GB7IC-C Herne Ba,145.66250,145.06250,103.5,NFM,,operational; JO01ni
-UK 2m Rptrs,2137,GB7KB Heathfield,145.65000,145.05000,88.5,NFM,,operational; JO00cx
-UK 2m Rptrs,2138,GB7LV Broxburn,145.61250,145.01250,94.8,NFM,,operational; IO85gw
-UK 2m Rptrs,2139,GB7MX Tiverton,145.57500,144.97500,77.0,NFM,,operational; IO80
-UK 2m Rptrs,2140,GB7PP Hailsham,145.77500,145.17500,103.5,NFM,,operational; JO00du
-UK 2m Rptrs,2141,GB7RW Whitby,145.60000,145.00000,88.5,NFM,,operational; IO94so
-UK 2m Rptrs,2142,GB7TE Clacton on,145.77500,145.17500,67.0,NFM,,operational; JO01ot
-UK 2m Rptrs,2143,GB7VR Harpenden,145.61250,145.01250,82.5,NFM,,operational; IO91tu
-UK 2m Rptrs,2144,GB7YL Lowestoft,145.78750,145.18750,94.8,NFM,,operational; JO02ul
-UK 2m Rptrs,2145,M0ZAH Scole,145.60000,145.00000,94.8,NFM,,operational; JO02ni
-UK 2m Rptrs,2146,MB5TH Thainstone,145.73750,145.13750,69.3,NFM,,operational; IO87tg
-UK 2m Rptrs,2147,GB3IV Portstewar,145.68750,145.08750,110.9,NFM,,no position
-UK 70cm Rptrs 1,2151,G1YFF Haverhill,433.20000,434.80000,210.7,NFM,,operational; JO02
-UK 70cm Rptrs 1,2152,G4EBD Poole,430.83750,438.43750,71.9,NFM,,operational; IO90ar
-UK 70cm Rptrs 1,2153,G4IPE Scunthorpe,430.91250,438.51250,77.0,NFM,,operational; IO93pp
-UK 70cm Rptrs 1,2154,G4WTV Worthing,438.38750,430.78750,88.5,NFM,,operational; IO90st
-UK 70cm Rptrs 1,2155,GB3AB Sheffield,433.37500,434.97500,82.5,NFM,,operational; IO93fk
-UK 70cm Rptrs 1,2156,GB3AC Bristol,430.97500,438.57500,94.8,NFM,,operational; IO81rl
-UK 70cm Rptrs 1,2157,GB3AD Hawick,438.38750,430.78750,118.8,NFM,,operational; IO85
-UK 70cm Rptrs 1,2158,GB3AF St Ives,433.13750,438.13750,94.8,NFM,,operational; IO92wi
-UK 70cm Rptrs 1,2159,GB3AH East Dereh,433.27500,434.87500,94.8,NFM,,operational; JO02kp
-UK 70cm Rptrs 1,2160,GB3AN Amlwch,433.20000,434.80000,110.9,NFM,,operational; IO73uj
-UK 70cm Rptrs 1,2161,GB3AO Aboyne,430.97500,438.57500,67.0,NFM,,operational; IO87
-UK 70cm Rptrs 1,2162,GB3AU Amersham,433.17500,434.77500,82.5,NFM,,operational; IO91qp
-UK 70cm Rptrs 1,2163,GB3AV Aylesbury,433.05000,434.65000,118.8,NFM,,operational; IO91ot
-UK 70cm Rptrs 1,2164,GB3BA Basingstok,433.32500,438.32500,71.9,NFM,,operational; IO91
-UK 70cm Rptrs 1,2165,GB3BD Banbury,430.81250,438.41250,71.9,NFM,,operational; IO92ib
-UK 70cm Rptrs 1,2166,GB3BE Duns,430.86250,438.46250,118.8,NFM,,operational; IO85
-UK 70cm Rptrs 1,2167,GB3BK Bromley,430.90000,438.50000,103.5,NFM,,operational; JO01ak
-UK 70cm Rptrs 1,2168,GB3BL Bedford,430.87500,438.47500,77.0,NFM,,operational; IO92sd
-UK 70cm Rptrs 1,2169,GB3BN Bracknell,433.00000,434.60000,118.8,NFM,,operational; IO91oj
-UK 70cm Rptrs 1,2170,GB3BP Hemel Hemp,430.96250,438.56250,82.5,NFM,,operational; IO91sr
-UK 70cm Rptrs 1,2171,GB3BR Hove,430.81250,438.41250,88.5,NFM,,operational; IO90
-UK 70cm Rptrs 1,2172,GB3BS Bristol,430.85000,438.45000,118.8,NFM,,operational; IO81tk
-UK 70cm Rptrs 1,2173,GB3BU Bude,430.96250,438.56250,77.0,NFM,,operational; IO70rt
-UK 70cm Rptrs 1,2174,GB3BV Hemel Hemp,433.02500,434.62500,82.5,NFM,,operational; IO91sr
-UK 70cm Rptrs 1,2175,GB3BW Wakefield,430.81250,438.41250,88.5,NFM,,operational; IO93ho
-UK 70cm Rptrs 1,2176,GB3BY Preston,430.97500,438.57500,82.5,NFM,,operational; IO83
-UK 70cm Rptrs 1,2177,GB3BZ Braintree,430.85000,438.45000,110.9,NFM,,operational; JO01gw
-UK 70cm Rptrs 1,2178,GB3CA Carlisle,433.32500,434.92500,77.0,NFM,,operational; IO84ot
-UK 70cm Rptrs 1,2179,GB3CC Chichester,430.95000,438.55000,88.5,NFM,,operational; IO90
-UK 70cm Rptrs 1,2180,GB3CE Colchester,433.35000,434.95000,67.0,NFM,,operational; JO01kv
-UK 70cm Rptrs 1,2181,GB3CI Corby,430.82500,438.42500,77.0,NFM,,operational; IO92qm
-UK 70cm Rptrs 1,2182,GB3CL Clacton,433.22500,434.82500,67.0,NFM,,operational; JO01ot
-UK 70cm Rptrs 1,2183,GB3CM Carmarthen,430.86250,438.46250,94.8,NFM,,operational; IO71vw
-UK 70cm Rptrs 1,2184,GB3CR Caergwrle,433.15000,434.75000,110.9,NFM,,operational; IO83
-UK 70cm Rptrs 1,2185,GB3CU Dearham,438.38750,430.78750,77.0,NFM,,operational; IO84gq
-UK 70cm Rptrs 1,2186,GB3CV Coventry,439.36250,430.36250,67.0,NFM,,operational; IO92fj
-UK 70cm Rptrs 1,2187,GB3CY York,430.86250,438.46250,88.5,NFM,,operational; IO93kw
-UK 70cm Rptrs 1,2188,GB3DD Dundee,433.25000,434.85000,94.8,NFM,,operational; IO86mm
-UK 70cm Rptrs 1,2189,GB3DE Ipswich,433.17500,434.77500,110.9,NFM,,operational; JO02nf
-UK 70cm Rptrs 1,2190,GB3DF Upper Denb,439.62500,430.62500,82.5,NFM,,operational; IO93
-UK 70cm Rptrs 1,2191,GB3DI Didcot,433.15000,434.75000,118.8,NFM,,operational; IO91
-UK 70cm Rptrs 1,2192,GB3DJ Spondon,433.23750,438.23750,88.5,NFM,,operational; IO92hw
-UK 70cm Rptrs 1,2193,GB3DM Dumbarton,430.92500,438.52500,103.5,NFM,,operational; IO75qx
-UK 70cm Rptrs 1,2194,GB3DP Deeping St,439.42500,430.42500,88.5,NFM,,operational; IO92uq
-UK 70cm Rptrs 1,2195,GB3DQ Polperro,430.97500,438.57500,77.0,NFM,,operational; IO70ri
-UK 70cm Rptrs 1,2196,GB3DS Worksop,433.32500,434.92500,71.9,NFM,,operational; IO93kh
-UK 70cm Rptrs 1,2197,GB3DT Blandford,433.00000,434.60000,71.9,NFM,,operational; IO80wu
-UK 70cm Rptrs 1,2198,GB3DX Derry/Lond,433.30000,434.90000,110.9,NFM,,operational; IO65ha
-UK 70cm Rptrs 1,2199,GB3DZ Derby,430.98750,438.58750,71.9,NFM,,operational; IO92
-UK 70cm Rptrs 1,2200,GB3EC Warrington,433.10000,438.10000,82.5,NFM,,operational; IO83ql
-UK 70cm Rptrs 1,2201,GB3ED Edinburgh,430.88750,438.48750,94.8,NFM,,operational; IO85jw
-UK 70cm Rptrs 1,2202,GB3EE Mansfield,433.30000,434.90000,71.9,NFM,,operational; IO93
-UK 70cm Rptrs 1,2203,GB3EG Wigan,430.91250,438.51250,82.5,NFM,,operational; IO83qn
-UK 70cm Rptrs 1,2204,GB3EK Margate,430.88750,438.48750,103.5,NFM,,operational; JO01qj
-UK 70cm Rptrs 1,2205,GB3EL Ely,430.83750,438.43750,156.7,NFM,,reduced output; JO02
-UK 70cm Rptrs 1,2206,GB3ER Danbury,433.07500,434.67500,110.9,NFM,,operational; JO01gr
-UK 70cm Rptrs 1,2207,GB3EU Diss,439.42500,430.42500,110.9,NFM,,operational; JO02ni
-UK 70cm Rptrs 1,2208,GB3EX Silverton,430.95000,438.55000,77.0,NFM,,operational; IO80gt
-UK 70cm Rptrs 1,2209,GB3EZ Haverhill,430.97500,438.57500,110.9,NFM,,operational; JO02
-UK 70cm Rptrs 1,2210,GB3FC Blackpool,430.85000,438.45000,82.5,NFM,,operational; IO83lu
-UK 70cm Rptrs 1,2211,GB3FI Cheddar,430.92500,438.52500,77.0,NFM,,operational; IO81oh
-UK 70cm Rptrs 1,2212,GB3FN Farnham,433.37500,434.97500,82.5,NFM,,operational; IO91of
-UK 70cm Rptrs 1,2213,GB3FO Blackpool,430.25000,439.25000,82.5,NFM,,operational; IO83lt
-UK 70cm Rptrs 1,2214,GB3GF Guildford,433.30000,434.90000,88.5,NFM,,operational; IO91rf
-UK 70cm Rptrs 1,2215,GB3GH Gloucester,433.12500,434.72500,118.8,NFM,,operational; IO81
-UK 70cm Rptrs 1,2216,GB3GL Glasgow,430.90000,438.50000,103.5,NFM,,operational; IO75wu
-UK 70cm Rptrs 1,2217,GB3GR Grantham,430.85000,438.45000,71.9,NFM,,operational; IO92qv
-UK 70cm Rptrs 1,2218,GB3GT Grimsby,430.87500,438.47500,71.9,NFM,,operational; IO93wn
-UK 70cm Rptrs 1,2219,GB3GU Guernsey,433.32500,434.92500,71.9,NFM,,operational; IN89rk
-UK 70cm Rptrs 1,2220,GB3GY Great Yarm,430.83750,438.43750,94.8,NFM,,operational; JO02uo
-UK 70cm Rptrs 1,2221,GB3HB Roche,433.37500,434.97500,77.0,NFM,,operational; IO70oj
-UK 70cm Rptrs 1,2222,GB3HC Harlow,430.88750,438.48750,82.5,NFM,,operational; JO01bs
-UK 70cm Rptrs 1,2223,GB3HD Huddersfie,433.22500,434.82500,82.5,NFM,,operational; IO93bp
-UK 70cm Rptrs 1,2224,GB3HE Hastings,430.92500,438.52500,103.5,NFM,,operational; JO00hv
-UK 70cm Rptrs 1,2225,GB3HF Doncaster,430.97500,438.57500,77.0,NFM,,operational; IO93km
-UK 70cm Rptrs 1,2226,GB3HJ Harrogate,433.02500,434.62500,118.8,NFM,,operational; IO94eb
-UK 70cm Rptrs 1,2227,GB3HK Selkirk,433.05000,434.65000,118.8,NFM,,operational; IO85
-UK 70cm Rptrs 1,2228,GB3HN Ludlow,439.60000,430.60000,103.5,NFM,,operational; IO82
-UK 70cm Rptrs 1,2229,GB3HO Horsham,430.88750,438.48750,88.5,NFM,,operational; IO91tb
-UK 70cm Rptrs 1,2230,GB3HP Hooton Wir,439.32500,430.32500,67.0,NFM,,operational; IO83mh
-UK 70cm Rptrs 1,2231,GB3HR Harrow,433.35000,434.95000,82.5,NFM,,operational; IO91to
-UK 70cm Rptrs 1,2232,GB3HT Hinckley,433.27500,434.87500,77.0,NFM,,operational; IO92hn
-UK 70cm Rptrs 1,2233,GB3HW Gidea Park,433.32500,434.92500,110.9,NFM,,operational; JO01cn
-UK 70cm Rptrs 1,2234,GB3HY Haywards H,430.90000,438.50000,88.5,NFM,,operational; IO90wx
-UK 70cm Rptrs 1,2235,GB3IC Wolverhamp,433.12500,434.72500,67.0,NFM,,operational; IO82wn
-UK 70cm Rptrs 1,2236,GB3IE Eaton Soco,439.33750,430.33750,77.0,NFM,,operational; IO92uf
-UK 70cm Rptrs 1,2237,GB3IH Ipswich,439.72500,430.72500,110.9,NFM,,operational; JO02ob
-UK 70cm Rptrs 1,2238,GB3II Eye,439.32500,430.32500,110.9,NFM,,operational; JO02nh
-UK 70cm Rptrs 1,2239,GB3IM-C Douglas,430.82500,438.42500,110.9,NFM,,operational; IO74sd
-UK 70cm Rptrs 1,2240,GB3IM-P Peel IOM,430.87500,438.47500,110.9,NFM,,operational; IO74pf
-UK 70cm Rptrs 1,2241,GB3IM-R Ramsey I,430.82500,438.42500,71.9,NFM,,operational; IO74ti
-UK 70cm Rptrs 1,2242,GB3IM-S Douglas,433.12500,434.72500,110.9,NFM,,operational; IO74sg
-UK 70cm Rptrs 1,2243,GB3IP Long Ashto,430.87500,438.47500,118.8,NFM,,operational; IO81
-UK 70cm Rptrs 1,2244,GB3IS Isle of So,430.88750,438.48750,94.8,NFM,,operational; IO67hc
-UK 70cm Rptrs 1,2245,GB3IW Newport,433.22500,434.82500,71.9,NFM,,operational; IO90iq
-UK 70cm Rptrs 1,2246,GB3JG Weymouth,439.77500,430.77500,71.9,NFM,,operational; IO80so
-UK 70cm Rptrs 1,2247,GB3JH Tiverton,430.86250,438.46250,77.0,NFM,,operational; IO81ea
-UK 70cm Rptrs 1,2248,GB3JR Alfreton,430.97500,438.57500,71.9,NFM,,operational; IO93hb
-UK 70cm Rptrs 1,2249,GB3JZ Eastleigh,430.91250,438.51250,71.9,NFM,,operational; IO90hx
-UK 70cm Rptrs 1,2250,GB3KA Kiddermins,430.88750,438.48750,118.8,NFM,,reduced output; IO82
-UK 70cm Rptrs 1,2251,GB3KC Stourbridg,430.90000,438.50000,67.0,NFM,,operational; IO82
-UK 70cm Rptrs 1,2252,GB3KH Chatham,433.37500,438.37500,103.5,NFM,,operational; JO01gj
-UK 70cm Rptrs 1,2253,GB3KK Ballycastl,430.97500,438.57500,110.9,NFM,,operational; IO65ve
-UK 70cm Rptrs 1,2254,GB3KL Kings Lynn,433.10000,434.70000,94.8,NFM,,operational; JO02fr
-UK 70cm Rptrs 1,2255,GB3KP Helston,430.83750,438.43750,77.0,NFM,,operational; IO70jb
-UK 70cm Rptrs 1,2256,GB3KR Stourport,430.81250,438.41250,118.8,NFM,,operational; IO82ui
-UK 70cm Rptrs 1,2257,GB3KT Keighley,430.85000,438.45000,74.4,NFM,,operational; IO93au
-UK 70cm Rptrs 1,2258,GB3KV Kilsyth,430.97500,438.57500,103.5,NFM,,operational; IO75xx
-UK 70cm Rptrs 1,2259,GB3KW Glasgow,430.82500,438.42500,103.5,NFM,,operational; IO75uv
-UK 70cm Rptrs 1,2260,GB3LC Louth,430.93750,438.53750,71.9,NFM,,operational; IO93wh
-UK 70cm Rptrs 1,2261,GB3LE Markfield,433.10000,434.70000,77.0,NFM,,operational; IO92iq
-UK 70cm Rptrs 1,2262,GB3LG Stratford,430.98750,438.58750,82.5,NFM,,operational; JO01am
-UK 70cm Rptrs 1,2263,GB3LH Shrewsbury,433.37500,434.97500,103.5,NFM,,operational; IO82op
-UK 70cm Rptrs 1,2264,GB3LI Liverpool,433.25000,434.85000,82.5,NFM,,operational; IO83ll
-UK 70cm Rptrs 1,2265,GB3LL Llangollen,433.00000,434.60000,94.8,NFM,,operational; IO82
-UK 70cm Rptrs 1,2266,GB3LN Coalville,430.92500,438.52500,118.8,NFM,,operational; IO92iq
-UK 70cm Rptrs 1,2267,GB3LP Halewood,439.35000,430.35000,82.5,NFM,,operational; IO83
-UK 70cm Rptrs 1,2268,GB3LR Newhaven,430.86250,438.46250,88.5,NFM,,operational; JO00as
-UK 70cm Rptrs 1,2269,GB3LS Lincoln,433.05000,434.65000,71.9,NFM,,operational; IO93rf
-UK 70cm Rptrs 1,2270,GB3LT Luton,433.25000,434.85000,77.0,NFM,,operational; IO91sv
-UK 70cm Rptrs 1,2271,GB3LV North Lond,430.86250,438.46250,82.5,NFM,,operational; IO91xp
-UK 70cm Rptrs 1,2272,GB3LW Lancaster,439.37500,430.37500,110.9,NFM,,operational; IO84oa
-UK 70cm Rptrs 1,2273,GB3MB Merthyr,433.37500,434.97500,94.8,NFM,,operational; IO81hr
-UK 70cm Rptrs 1,2274,GB3MC Leasowe,439.33750,430.33750,110.9,NFM,,operational; IO83kj
-UK 70cm Rptrs 1,2275,GB3MD Crediton,430.85000,438.45000,77.0,NFM,,operational; IO80
-UK 70cm Rptrs 1,2276,GB3ME Rugby,433.15000,434.75000,67.0,NFM,,operational; IO92jj
-UK 70cm Rptrs 1,2277,GB3MG Pontypridd,430.90000,438.50000,94.8,NFM,,operational; IO81kp
-UK 70cm Rptrs 1,2278,GB3MK Milton Key,433.00000,434.60000,77.0,NFM,,operational; IO92ob
-UK 70cm Rptrs 1,2279,GB3ML Staines up,430.91250,438.51250,103.5,NFM,,operational; IO91rk
-UK 70cm Rptrs 1,2280,GB3MO Morecambe,438.38750,430.78750,110.9,NFM,,operational; IO84
-UK 70cm Rptrs 1,2281,GB3MR Stockport,433.35000,434.95000,82.5,NFM,,operational; IO83xh
-UK 70cm Rptrs 1,2282,GB3MS Ledbury,433.00000,434.60000,67.0,NFM,,operational; IO82ta
-UK 70cm Rptrs 1,2283,GB3MU Woburn San,439.35000,430.35000,77.0,NFM,,operational; IO92qa
-UK 70cm Rptrs 1,2284,GB3MW Leamington,433.25000,434.85000,67.0,NFM,,operational; IO92fh
-UK 70cm Rptrs 1,2285,GB3MY Atherton,433.27500,434.87500,82.5,NFM,,operational; IO83sm
-UK 70cm Rptrs 1,2286,GB3NH Northampto,430.95000,438.55000,77.0,NFM,,operational; IO92nf
-UK 70cm Rptrs 1,2287,GB3NM Nottingham,433.17500,434.77500,71.9,NFM,,operational; IO92
-UK 70cm Rptrs 1,2288,GB3NN Wells Norf,433.05000,434.65000,94.8,NFM,,operational; JO02jv
-UK 70cm Rptrs 1,2289,GB3NP Towcester,430.88750,438.48750,77.0,NFM,,operational; IO92ld
-UK 70cm Rptrs 1,2290,GB3NR Norwich,433.00000,434.60000,94.8,NFM,,operational; JO02pp
-UK 70cm Rptrs 1,2291,GB3NS Banstead,439.67500,430.67500,82.5,NFM,,operational; IO91
-UK 70cm Rptrs 1,2292,GB3NY Hull,430.83750,438.43750,67.0,NFM,,operational; IO93rs
-UK 70cm Rptrs 1,2293,GB3OF Lulworth,430.96250,438.56250,71.9,NFM,,operational; IO80vp
-UK 70cm Rptrs 1,2294,GB3OH Linlithgow,430.95000,438.55000,94.8,NFM,,operational; IO85ex
-UK 70cm Rptrs 1,2295,GB3OM Omagh,430.95000,438.55000,110.9,NFM,,operational; IO64jq
-UK 70cm Rptrs 1,2296,GB3OP Portsmouth,439.37500,430.37500,71.9,NFM,,operational; IO90
-UK 70cm Rptrs 1,2297,GB3OR Colwyn Bay,430.83750,438.43750,103.5,NFM,,operational; IO83df
-UK 70cm Rptrs 1,2298,GB3OV Graveley,439.37500,430.37500,94.8,NFM,,operational; IO92vg
-UK 70cm Rptrs 1,2299,GB3OY Buckhurst,430.95000,438.55000,82.5,NFM,,operational; JO01ao
-UK 70cm Rptrs 1,2300,GB3PC Farnboroug,430.28750,439.28750,118.8,NFM,,operational; IO81
-UK 70cm Rptrs 1,2301,GB3PD Weymouth,430.85000,438.45000,71.9,NFM,,operational; IO80sn
-UK 70cm Rptrs 2,2351,GB3PF Accrington,430.92500,438.52500,94.8,NFM,,operational; IO83tr
-UK 70cm Rptrs 2,2352,GB3PM Sheffield,430.90000,438.50000,71.9,NFM,,operational; IO93
-UK 70cm Rptrs 2,2353,GB3PN Blackpool,430.95000,438.55000,82.5,NFM,,operational; IO83mr
-UK 70cm Rptrs 2,2354,GB3PP Preston,433.37500,434.97500,82.5,NFM,,operational; IO83
-UK 70cm Rptrs 2,2355,GB3PT Prescot,430.86250,438.46250,94.8,NFM,,operational; IO83
-UK 70cm Rptrs 2,2356,GB3PU Perth,433.00000,434.60000,94.8,NFM,,operational; IO86gi
-UK 70cm Rptrs 2,2357,GB3PY Cambridge,430.90000,438.50000,77.0,NFM,,operational; JO02af
-UK 70cm Rptrs 2,2358,GB3PZ Dukinfield,430.90000,438.50000,82.5,NFM,,operational; IO83wl
-UK 70cm Rptrs 2,2359,GB3RB Bolsover,433.20000,434.80000,71.9,NFM,,operational; IO93if
-UK 70cm Rptrs 2,2360,GB3RE Maidstone,433.27500,434.87500,103.5,NFM,,operational; JO01hh
-UK 70cm Rptrs 2,2361,GB3RH Axminster,430.90000,438.50000,94.8,NFM,,operational; IO80ms
-UK 70cm Rptrs 2,2362,GB3RK Belfast,438.38750,430.78750,88.5,NFM,,operational; IO74an
-UK 70cm Rptrs 2,2363,GB3RL Rustington,430.83750,438.43750,88.5,NFM,,operational; IO90rt
-UK 70cm Rptrs 2,2364,GB3RO Haslingden,430.82500,438.42500,82.5,NFM,,operational; IO83uq
-UK 70cm Rptrs 2,2365,GB3RR Rowley Reg,430.85000,438.45000,67.0,NFM,,operational; IO82
-UK 70cm Rptrs 2,2366,GB3RU Reading,433.27500,434.87500,118.8,NFM,,operational; IO91jm
-UK 70cm Rptrs 2,2367,GB3RX Prescot,430.81250,438.41250,77.0,NFM,,operational; IO83
-UK 70cm Rptrs 2,2368,GB3RY Shipham,430.98750,438.58750,77.0,NFM,,operational; IO81
-UK 70cm Rptrs 2,2369,GB3SA Swansea,430.87500,438.47500,94.8,NFM,,operational; IO81ap
-UK 70cm Rptrs 2,2370,GB3SC Burton-upo,430.86250,438.46250,67.0,NFM,,operational; IO92es
-UK 70cm Rptrs 2,2371,GB3SD Weymouth,433.35000,434.95000,71.9,NFM,,operational; IO80sq
-UK 70cm Rptrs 2,2372,GB3SG Stroud,430.91250,438.51250,118.8,NFM,,operational; IO81
-UK 70cm Rptrs 2,2373,GB3SK Canterbury,433.15000,434.75000,103.5,NFM,,operational; JO01mh
-UK 70cm Rptrs 2,2374,GB3SM Stoke on T,433.32500,434.92500,103.5,NFM,,operational; IO93ba
-UK 70cm Rptrs 2,2375,GB3SP Pembroke,433.10000,434.70000,94.8,NFM,,operational; IO71nq
-UK 70cm Rptrs 2,2376,GB3SR Skegness,430.91250,438.51250,71.9,NFM,,operational; JO03cb
-UK 70cm Rptrs 2,2377,GB3ST Stoke on T,433.22500,434.82500,103.5,NFM,,operational; IO83
-UK 70cm Rptrs 2,2378,GB3SU Southampto,433.20000,434.80000,71.9,NFM,,operational; IO90iv
-UK 70cm Rptrs 2,2379,GB3TA Taunton,439.33750,430.33750,141.3,NFM,,operational; IO80kw
-UK 70cm Rptrs 2,2380,GB3TC Bettws,430.93750,438.53750,94.8,NFM,,operational; IO81en
-UK 70cm Rptrs 2,2381,GB3TD Swindon,438.38750,430.78750,118.8,NFM,,operational; IO91dl
-UK 70cm Rptrs 2,2382,GB3TF Telford,433.20000,438.20000,103.5,NFM,,operational; IO82rp
-UK 70cm Rptrs 2,2383,GB3TH Tamworth,433.37500,434.97500,67.0,NFM,,operational; IO92
-UK 70cm Rptrs 2,2384,GB3TJ Hexham,433.30000,434.90000,118.8,NFM,,operational; IO84
-UK 70cm Rptrs 2,2385,GB3TK Nottingham,433.07500,434.67500,71.9,NFM,,operational; IO92
-UK 70cm Rptrs 2,2386,GB3TS Sunderland,433.17500,434.77500,118.8,NFM,,operational; IO94gx
-UK 70cm Rptrs 2,2387,GB3TU Tring,433.22500,434.82500,77.0,NFM,,operational; IO91ps
-UK 70cm Rptrs 2,2388,GB3TX Wymondham,430.81250,438.41250,94.8,NFM,,operational; JO02nn
-UK 70cm Rptrs 2,2389,GB3UB Bath Avon,433.10000,434.70000,118.8,NFM,,operational; IO81uj
-UK 70cm Rptrs 2,2390,GB3UH Leicester,439.32500,430.32500,77.0,NFM,,operational; IO92kp
-UK 70cm Rptrs 2,2391,GB3UL Belfast N.,433.05000,434.65000,110.9,NFM,,operational; IO74co
-UK 70cm Rptrs 2,2392,GB3UO Wrexham,430.95000,438.55000,110.9,NFM,,operational; IO83la
-UK 70cm Rptrs 2,2393,GB3US Sheffield,433.00000,434.60000,103.5,NFM,,operational; IO93
-UK 70cm Rptrs 2,2394,GB3VE Dufton,433.10000,434.70000,77.0,NFM,,operational; IO84sq
-UK 70cm Rptrs 2,2395,GB3VH Welwyn Gar,433.32500,434.92500,82.5,NFM,,operational; IO91vt
-UK 70cm Rptrs 2,2396,GB3VN Ludlow,430.92500,438.52500,103.5,NFM,,operational; IO82qi
-UK 70cm Rptrs 2,2397,GB3VR Harpenden,430.81250,438.41250,67.0,NFM,,operational; IO91tu
-UK 70cm Rptrs 2,2398,GB3VS Taunton,430.83750,438.43750,94.8,NFM,,operational; IO80kx
-UK 70cm Rptrs 2,2399,GB3VV Stevenage,433.27500,438.27500,82.5,NFM,,operational; IO91vv
-UK 70cm Rptrs 2,2400,GB3WA Dalry,430.87500,438.47500,103.5,NFM,,operational; IO75or
-UK 70cm Rptrs 2,2401,GB3WB Weston-sup,433.30000,434.90000,94.8,NFM,,operational; IO81mh
-UK 70cm Rptrs 2,2402,GB3WF Otley,433.35000,434.95000,82.5,NFM,,operational; IO93dv
-UK 70cm Rptrs 2,2403,GB3WI Wisbech,433.37500,434.97500,94.8,NFM,,operational; JO02
-UK 70cm Rptrs 2,2404,GB3WL Wythall,430.95000,438.55000,67.0,NFM,,operational; IO92bj
-UK 70cm Rptrs 2,2405,GB3WM Longbridge,433.05000,434.65000,67.0,NFM,,operational; IO92aj
-UK 70cm Rptrs 2,2406,GB3WO Worthing,430.97500,438.57500,88.5,NFM,,operational; IO90tt
-UK 70cm Rptrs 2,2407,GB3WU Whitehaven,430.98750,438.58750,77.0,NFM,,operational; IO84en
-UK 70cm Rptrs 2,2408,GB3WZ Whittlesey,430.86250,438.46250,123.0,NFM,,operational; IO92wn
-UK 70cm Rptrs 2,2409,GB3XN Worksop,430.92500,438.52500,71.9,NFM,,operational; IO93kj
-UK 70cm Rptrs 2,2410,GB3XO Redditch,433.02500,438.02500,77.0,NFM,,operational; IO92
-UK 70cm Rptrs 2,2411,GB3XX Daventry,430.91250,438.51250,77.0,NFM,,operational; IO92kg
-UK 70cm Rptrs 2,2412,GB3YB Erdington,433.30000,438.30000,67.0,NFM,,operational; IO92
-UK 70cm Rptrs 2,2413,GB3YL Lowestoft,430.87500,438.47500,94.8,NFM,,operational; JO02ul
-UK 70cm Rptrs 2,2414,GB3YN Cleckheato,430.98750,438.58750,82.5,NFM,,operational; IO93cr
-UK 70cm Rptrs 2,2415,GB3ZB Bristol,430.82500,438.42500,77.0,NFM,,operational; IO81qj
-UK 70cm Rptrs 2,2416,GB3ZI Stafford,430.97500,438.57500,103.5,NFM,,operational; IO82
-UK 70cm Rptrs 2,2417,GB3ZN Hebburn,430.88750,438.48750,118.8,NFM,,operational; IO94gx
-UK 70cm Rptrs 2,2418,GB3ZX Eastbourne,430.82500,438.42500,88.5,NFM,,operational; JO00
-UK 70cm Rptrs 2,2419,GB7AC Largs,430.95000,438.55000,103.5,NFM,,operational; IO87
-UK 70cm Rptrs 2,2420,GB7AI Hawick,439.33750,430.33750,103.5,NFM,,operational; IO85
-UK 70cm Rptrs 2,2421,GB7AT Cauldon Lo,439.53750,430.53750,77.0,NFM,,operational; IO93
-UK 70cm Rptrs 2,2422,GB7BL Allendale,439.67500,430.67500,118.8,NFM,,operational; IO84vv
-UK 70cm Rptrs 2,2423,GB7CC Cheltenham,430.98750,438.58750,94.8,NFM,,operational; IO81
-UK 70cm Rptrs 2,2424,GB7CN Cannock,430.83750,438.43750,67.0,NFM,,reduced output; IO92
-UK 70cm Rptrs 2,2425,GB7CP Slough,430.82500,438.42500,77.0,NFM,,operational; IO91ro
-UK 70cm Rptrs 2,2426,GB7CZ Crook,439.50000,430.50000,118.8,NFM,,operational; IO94dr
-UK 70cm Rptrs 2,2427,GB7DC Derby,439.35000,430.35000,71.9,NFM,,operational; IO92
-UK 70cm Rptrs 2,2428,GB7DF Dallington,430.87500,438.47500,123.0,NFM,,operational; JO00
-UK 70cm Rptrs 2,2429,GB7DG Portpatric,430.90000,438.50000,,NFM,,operational; IO74
-UK 70cm Rptrs 2,2430,GB7DI Ipswich,439.46250,430.46250,110.9,NFM,,operational; JO02nb
-UK 70cm Rptrs 2,2431,GB7DS Bury St Ed,433.30000,438.30000,110.9,NFM,,operational; JO02ie
-UK 70cm Rptrs 2,2432,GB7DZ Congleton,433.05000,438.05000,103.5,NFM,,operational; IO83
-UK 70cm Rptrs 2,2433,GB7EF Ladybank,439.45000,430.45000,103.5,NFM,,operational; IO86
-UK 70cm Rptrs 2,2434,GB7EI Lochmaddy,430.85000,438.45000,88.5,NFM,,operational; IO67in
-UK 70cm Rptrs 2,2435,GB7EU Edinburgh,430.83750,438.43750,94.8,NFM,,operational; IO85jw
-UK 70cm Rptrs 2,2436,GB7FG Carmarthen,430.95000,438.55000,94.8,NFM,,operational; IO71ww
-UK 70cm Rptrs 2,2437,GB7GE Cardiff,430.83750,438.43750,77.0,NFM,,operational; IO81jm
-UK 70cm Rptrs 2,2438,GB7GJ St Helier,430.90000,438.50000,88.5,NFM,,operational; IN89we
-UK 70cm Rptrs 2,2439,GB7GM Dumfries,430.97500,438.57500,118.8,NFM,,operational; IO85
-UK 70cm Rptrs 2,2440,GB7GR Gourock,430.93750,438.53750,103.5,NFM,,operational; IO75
-UK 70cm Rptrs 2,2441,GB7GS Downham Ma,439.45000,430.45000,94.8,NFM,,operational; JO02eo
-UK 70cm Rptrs 2,2442,GB7GW Washington,430.81250,438.41250,103.5,NFM,,operational; IO94fv
-UK 70cm Rptrs 2,2443,GB7HN Leigh,430.87500,438.47500,82.5,NFM,,operational; IO83rl
-UK 70cm Rptrs 2,2444,GB7HQ Huthwaite,433.02500,434.62500,71.9,NFM,,operational; IO93
-UK 70cm Rptrs 2,2445,GB7IA Holyhead,430.90000,438.50000,103.5,NFM,,operational; IO73qh
-UK 70cm Rptrs 2,2446,GB7IG Stornoway,430.93750,438.53750,88.5,NFM,,operational; IO68te
-UK 70cm Rptrs 2,2447,GB7IX Westcliff,430.93750,438.53750,110.9,NFM,,operational; JO01im
-UK 70cm Rptrs 2,2448,GB7JM Alford,430.88750,438.48750,71.9,NFM,,operational; JO03bi
-UK 70cm Rptrs 2,2449,GB7KF Kingswinfo,433.25000,438.25000,123.0,NFM,,operational; IO82
-UK 70cm Rptrs 2,2450,GB7KL Kirkby Lon,430.87500,438.47500,110.9,NFM,,operational; IO84rd
-UK 70cm Rptrs 2,2451,GB7KU Bourne,430.96250,438.56250,71.9,NFM,,operational; IO92tt
-UK 70cm Rptrs 2,2452,GB7KV Kemnay,430.81250,438.41250,103.5,NFM,,operational; IO87sf
-UK 70cm Rptrs 2,2453,GB7KY Kirkcaldy,439.65000,430.65000,103.5,NFM,,operational; IO86
-UK 70cm Rptrs 2,2454,GB7LA Lancaster,439.36250,430.36250,82.5,NFM,,operational; IO84
-UK 70cm Rptrs 2,2455,GB7LC Lincoln,438.38750,430.78750,71.9,NFM,,operational; IO93re
-UK 70cm Rptrs 2,2456,GB7LL Kinross,430.91250,438.51250,94.8,NFM,,operational; IO86ge
-UK 70cm Rptrs 2,2457,GB7LP Y Ffor,430.85000,438.45000,110.9,NFM,,operational; IO72tw
-UK 70cm Rptrs 2,2458,GB7MG Pontypridd,433.27500,434.87500,77.0,NFM,,operational; IO81kp
-UK 70cm Rptrs 2,2459,GB7MN Trentham G,430.96250,438.56250,103.5,NFM,,operational; IO83hk
-UK 70cm Rptrs 2,2460,GB7NA-B Barnsley,439.45000,430.45000,71.9,NFM,,operational; IO93hn
-UK 70cm Rptrs 2,2461,GB7NI Northampto,430.98750,438.58750,77.0,NFM,,operational; IO92ng
-UK 70cm Rptrs 2,2462,GB7NT Newbury,430.92500,438.52500,118.8,NFM,,operational; IO91ij
-UK 70cm Rptrs 2,2463,GB7NX Near Holsw,438.38750,430.78750,77.0,NFM,,operational; IO70
-UK 70cm Rptrs 2,2464,GB7RG Stranraer,430.93750,438.53750,103.5,NFM,,operational; IO74lv
-UK 70cm Rptrs 2,2465,GB7RU Eastbourne,430.25000,439.25000,123.0,NFM,,operational; JO00
-UK 70cm Rptrs 2,2466,GB7SE Hastings,430.95000,438.55000,103.5,NFM,,operational; JO00gu
-UK 70cm Rptrs 2,2467,GB7SH Sheffield,430.96250,438.56250,71.9,NFM,,operational; IO93gk
-UK 70cm Rptrs 2,2468,GB7SI Bidduplh,430.93750,438.53750,82.5,NFM,,operational; IO83wa
-UK 70cm Rptrs 2,2469,GB7SJ Northwich,433.17500,434.77500,103.5,NFM,,operational; IO83rf
-UK 70cm Rptrs 2,2470,GB7SX Sidmouth,430.98750,438.58750,77.0,NFM,,operational; IO80jr
-UK 70cm Rptrs 2,2471,GB7TG Wembworthy,430.97500,438.57500,118.8,NFM,,operational; IO80
-UK 70cm Rptrs 2,2472,GB7TQ Torquay,430.88750,438.48750,94.8,NFM,,operational; IO80fm
-UK 70cm Rptrs 2,2473,GB7TV Tiverton,439.35000,430.35000,77.0,NFM,,operational; IO80fv
-UK 70cm Rptrs 2,2474,GB7VO Ludlow,439.33750,430.33750,103.5,NFM,,operational; IO82rj
-UK 70cm Rptrs 2,2475,GB7VX Dunstable,439.32500,430.32500,77.0,NFM,,operational; IO91rv
-UK 70cm Rptrs 2,2476,GB7WH Wrexham,439.37500,430.37500,110.9,NFM,,operational; IO83
-UK 70cm Rptrs 2,2477,GB7WV Market Har,439.68750,430.68750,77.0,NFM,,operational; IO92ml
-UK 70cm Rptrs 2,2478,GB7WY Dewsbury,439.51250,430.51250,82.5,NFM,,operational; IO93eq
-UK 70cm Rptrs 2,2479,GB7XF Ashton-und,430.25000,439.25000,110.9,NFM,,operational; IO83xm
-UK 70cm Rptrs 2,2480,GB7XX Felling,439.46250,430.46250,118.8,NFM,,operational; IO94
-UK 70cm Rptrs 2,2481,GB7YO Milton Key,439.51250,430.51250,77.0,NFM,,operational; IO92oa
-UK 70cm Rptrs 2,2482,GB7ZE Hastings,433.05000,434.65000,103.5,NFM,,operational; JO00gu
-UK 70cm Rptrs 2,2483,GB7ZP Chelmsford,439.48750,430.48750,110.9,NFM,,operational; JO01fs
-UK 70cm Rptrs 2,2484,GC0CDF Cardiff,430.81250,438.41250,94.8,NFM,,operational; IO81jl
-UK 70cm Rptrs 2,2485,GW8IOA Newport,430.96250,438.56250,88.5,NFM,,operational; IO81mn
-UK 70cm Rptrs 2,2486,M0OFF Huntingdon,439.15000,430.15000,94.8,NFM,,operational; IO92vi
-UK 70cm Rptrs 2,2487,M0RQD Sandown,430.98750,438.58750,71.9,NFM,,operational; IO90jp
-UK 70cm Rptrs 2,2488,M9SPE Herne Bay,430.96250,438.56250,103.5,NFM,,operational; JO01ni
-UK 70cm Rptrs 2,2489,MB5CR Roughton,430.82500,438.42500,94.8,NFM,,operational; JO02pv
-UK 70cm Rptrs 2,2490,MB5HF Hull,433.15000,434.75000,82.5,NFM,,operational; IO93xq
-UK 70cm Rptrs 2,2491,MB5HM Belper,430.87500,438.47500,71.9,NFM,,operational; IO93
-UK 70cm Rptrs 2,2492,MB5HQ Haytor Val,430.82500,438.42500,67.0,NFM,,operational; IO80dn
-UK 70cm Rptrs 2,2493,MB5HR Holywell,430.88750,438.48750,110.9,NFM,,operational; IO83jf
-UK 70cm Rptrs 2,2494,MB5HT Ashington,430.90000,438.50000,118.8,NFM,,operational; IO95fe
-UK 70cm Rptrs 2,2495,MB5KY King's Lyn,433.02500,438.02500,94.8,NFM,,operational; JO02fs
-UK 70cm Rptrs 2,2496,MB5MG St Helens,433.30000,438.30000,103.5,NFM,,operational; IO83pl
-UK 70cm Rptrs 2,2497,MB5NN Frettenham,432.80000,144.53750,94.8,NFM,,operational; JO02
-UK 70cm Rptrs 2,2498,MB5NT Wallsend,430.95000,438.55000,118.8,NFM,,operational; IO95ga
-UK 70cm Rptrs 2,2499,MB5WY Wakefield,433.25000,434.85000,88.5,NFM,,operational; IO93go
-UK 70cm Rptrs 2,2500,MB5YN Cleckheato,433.12500,438.12500,82.5,NFM,,operational; IO93cr
-UK 70cm Rptrs 2,2501,GB3JM Portstewar,430.83750,438.43750,110.9,NFM,,no position
-UK Gateways,2551,G0FGX Axminster,145.26250,145.26250,67.0,NFM,,operational; IO80ms
-UK Gateways,2552,G0TPZ Halesowen,145.21250,145.21250,67.0,NFM,,operational; IO82
-UK Gateways,2553,G4FZP Bury,430.02500,430.02500,88.5,NFM,,operational; IO83un
-UK Gateways,2554,G4MUV Redditch,430.05000,430.05000,103.5,NFM,,operational; IO92
-UK Gateways,2555,G4TGB Mansfield,430.05000,430.05000,94.8,NFM,,operational; IO93jd
-UK Gateways,2556,G7NZR Brampton,145.33750,145.33750,94.8,NFM,,operational; IO84ov
-UK Gateways,2557,G7WBX Bridgnorth,430.07500,430.07500,136.5,NFM,,operational; IO82
-UK Gateways,2558,G8CZE Droylsden,430.05000,430.05000,82.5,NFM,,operational; IO83
-UK Gateways,2559,G8TPX Ickenham,430.05000,430.05000,82.5,NFM,,operational; IO91
-UK Gateways,2560,GM6KWU Newcastle,430.01250,430.01250,77.0,NFM,,operational; IO85
-UK Gateways,2561,M0EUY Bordon,145.23750,145.23750,71.9,NFM,,operational; IO91nc
-UK Gateways,2562,M0JNP Paignton,144.96250,144.96250,,NFM,,operational; IO80fk
-UK Gateways,2563,M0JSX Wallingfor,145.33750,145.33750,141.3,NFM,,operational; IO91
-UK Gateways,2564,M0TEC Harlow,430.10000,430.10000,110.9,NFM,,operational; JO01as
-UK Gateways,2565,M1CNX Boston,145.28750,145.28750,71.9,NFM,,operational; IO92vw
-UK Gateways,2566,M7HQU Bournemout,145.28750,145.28750,71.9,NFM,,operational; IO90as
-UK Gateways,2567,M8CUB Huntingdon,145.23750,145.23750,94.8,NFM,,operational; IO92wi
-UK Gateways,2568,M8SJA Ashford,144.96250,144.96250,118.8,NFM,,operational; JO01kd
-UK Gateways,2569,MB6KD Wigan,431.11250,431.11250,,NFM,,operational; IO83pm
-UK Gateways,2570,MB7IAB Jarrow,145.28750,145.28750,118.8,NFM,,operational; IO94gx
-UK Gateways,2571,MB7IAE Allendale,144.96250,144.96250,118.8,NFM,,operational; IO84vv
-UK Gateways,2572,MB7IAG Forfar,145.21250,145.21250,94.8,NFM,,operational; IO86nr
-UK Gateways,2573,MB7IAH Wewlyn Ga,430.01250,430.01250,82.5,NFM,,operational; IO91
-UK Gateways,2574,MB7IAS Framlingh,430.03750,430.03750,110.9,NFM,,operational; JO02qf
-UK Gateways,2575,MB7IAS Framlingh,144.96250,144.96250,110.9,NFM,,operational; JO02qf
-UK Gateways,2576,MB7IAT Alfreton,145.26250,145.26250,77.0,NFM,,operational; IO93hc
-UK Gateways,2577,MB7IAV Bradford,145.33750,145.33750,82.5,NFM,,operational; IO93dt
-UK Gateways,2578,MB7IAY Maybole,145.26250,145.26250,103.5,NFM,,operational; IO75pi
-UK Gateways,2579,MB7IBB Banbury,430.02500,430.02500,67.0,NFM,,operational; IO92hb
-UK Gateways,2580,MB7IBC Bury,145.33750,145.33750,82.5,NFM,,operational; IO83
-UK Gateways,2581,MB7IBC Bury,430.10000,430.10000,82.5,NFM,,operational; IO83
-UK Gateways,2582,MB7IBD Cranfield,145.23750,145.23750,77.0,NFM,,operational; IO92qb
-UK Gateways,2583,MB7IBH Alexandri,145.33750,145.33750,103.5,NFM,,operational; IO75rx
-UK Gateways,2584,MB7IBK Bracknell,145.23750,145.23750,118.8,NFM,,operational; IO91
-UK Gateways,2585,MB7IBL Burnley,145.26250,145.26250,103.5,NFM,,operational; IO83vs
-UK Gateways,2586,MB7IBM Belfast,145.28750,145.28750,110.9,NFM,,operational; IO74ao
-UK Gateways,2587,MB7IBO Eyemouth,430.01250,430.01250,,NFM,,operational; IO85wu
-UK Gateways,2588,MB7IBP London,145.28750,145.28750,77.0,NFM,,operational; IO91wl
-UK Gateways,2589,MB7IBR Bromley,144.96250,144.96250,103.5,NFM,,operational; JO01ak
-UK Gateways,2590,MB7IBS Basingsto,430.01250,430.01250,88.5,NFM,,operational; IO91lg
-UK Gateways,2591,MB7IBU Burscough,430.08750,430.08750,82.5,NFM,,operational; IO83no
-UK Gateways,2592,MB7IBX Bexhill-o,145.26250,145.26250,103.5,NFM,,operational; JO00fu
-UK Gateways,2593,MB7IBY Barnsley,145.31250,145.31250,114.8,NFM,,operational; IO93fo
-UK Gateways,2594,MB7IBZ Worksop,145.23750,145.23750,77.0,NFM,,operational; IO93kh
-UK Gateways,2595,MB7ICA Crathorne,430.01250,430.01250,110.9,NFM,,operational; IO94il
-UK Gateways,2596,MB7ICC Stockton-,145.21250,145.21250,118.8,NFM,,operational; IO94
-UK Gateways,2597,MB7ICF Cambridge,145.33750,145.33750,82.5,NFM,,operational; JO02ak
-UK Gateways,2598,MB7ICH Andover,145.28750,145.28750,103.5,NFM,,operational; IO91ff
-UK Gateways,2599,MB7ICM Enniskill,144.96250,144.96250,110.9,NFM,,operational; IO64ei
-UK Gateways,2600,MB7ICP Chippenha,145.26250,145.26250,97.4,NFM,,operational; IO81wk
-UK Gateways,2601,MB7ICR Bridlingt,430.06250,430.06250,118.8,NFM,,operational; IO94vb
-UK Gateways,2602,MB7ICS Caister o,145.28750,145.28750,77.0,NFM,,operational; JO02up
-UK Gateways,2603,MB7ICT Canning T,145.31250,145.31250,77.0,NFM,,operational; JO01am
-UK Gateways,2604,MB7ICW West Dray,145.21250,145.21250,77.0,NFM,,operational; IO91sm
-UK Gateways,2605,MB7IDA Basildon,145.33750,145.33750,110.9,NFM,,operational; JO01fn
-UK Gateways,2606,MB7IDB Bradford,145.28750,145.28750,88.0,NFM,,operational; IO93ds
-UK Gateways,2607,MB7IDC Mold,145.23750,145.23750,110.9,NFM,,operational; IO83je
-UK Gateways,2608,MB7IDD Dundee,145.23750,145.23750,103.5,NFM,,operational; IO86
-UK Gateways,2609,MB7IDD Dundee,430.06250,430.06250,103.5,NFM,,operational; IO86
-UK Gateways,2610,MB7IDG Alexandri,144.96250,144.96250,103.5,NFM,,operational; IO75
-UK Gateways,2611,MB7IDN Hooton Pa,430.08750,430.08750,114.8,NFM,,operational; IO93hr
-UK Gateways,2612,MB7IDQ Alexandri,430.01250,430.01250,103.5,NFM,,operational; IO75rx
-UK Gateways,2613,MB7IDT Ampthill,145.33750,145.33750,77.0,NFM,,operational; IO92sa
-UK Gateways,2614,MB7IDU Durringto,430.07500,430.07500,85.4,NFM,,operational; IO91
-UK Gateways,2615,MB7IDW Sutton-in,430.10000,430.10000,203.5,NFM,,operational; IO93id
-UK Gateways,2616,MB7IDX Spondon,145.21250,145.21250,88.5,NFM,,operational; IO92hw
-UK Gateways,2617,MB7IDY Swadlinco,145.31250,145.31250,67.0,NFM,,operational; IO92fs
-UK Gateways,2618,MB7IEC Cardiff,145.31250,145.31250,110.9,NFM,,operational; IO81jm
-UK Gateways,2619,MB7IEG Sunningda,430.01250,430.01250,77.0,NFM,,operational; IO91
-UK Gateways,2620,MB7IEM Exmouth,430.02500,430.02500,77.0,NFM,,operational; IO80
-UK Gateways,2621,MB7IES Eaton Soc,145.21250,145.21250,67.0,NFM,,operational; IO92uf
-UK Gateways,2622,MB7IEY Eye,145.28750,145.28750,94.8,NFM,,operational; JO02nh
-UK Gateways,2623,MB7IEY Eye,430.05000,430.05000,110.9,NFM,,operational; JO02nh
-UK Gateways,2624,MB7IFA Fareham,145.26250,145.26250,71.9,NFM,,operational; IO90iu
-UK Gateways,2625,MB7IFC Sutton in,430.01250,430.01250,77.0,NFM,,operational; IO93jc
-UK Gateways,2626,MB7IFL Scunthorp,145.26250,145.26250,88.5,NFM,,operational; IO93
-UK Gateways,2627,MB7IFN Newport,145.23750,145.23750,94.8,NFM,,operational; IO81mn
-UK Gateways,2628,MB7IFS Grange Vi,430.02500,430.02500,118.8,NFM,,operational; IO94eu
-UK Gateways,2629,MB7IFZ Frizingto,145.28750,145.28750,77.0,NFM,,operational; IO84fm
-UK Gateways,2630,MB7IGA Galashiel,145.23750,145.23750,118.8,NFM,,operational; IO85
-UK Gateways,2631,MB7IGB Washingto,145.26250,145.26250,118.8,NFM,,operational; IO94fv
-UK Gateways,2632,MB7IGC Sheffield,145.21250,145.21250,71.9,NFM,,operational; IO93fi
-UK Gateways,2633,MB7IGF Oldham,430.01250,430.01250,82.5,NFM,,operational; IO83xm
-UK Gateways,2634,MB7IGG Swansea,145.23750,145.23750,77.0,NFM,,operational; IO71xp
-UK Gateways,2635,MB7IGI Lisburn,145.26250,145.26250,110.9,NFM,,operational; IO64xn
-UK Gateways,2636,MB7IGN Gnosall,430.02500,430.02500,71.9,NFM,,operational; IO82vt
-UK Gateways,2637,MB7IGS Abergele,430.02500,430.02500,110.9,NFM,,operational; IO83
-UK Gateways,2638,MB7IGV Glen Vine,145.31250,145.31250,110.9,NFM,,operational; IO74re
-UK Gateways,2639,MB7IGW Washingto,430.07500,430.07500,118.8,NFM,,operational; IO94fv
-UK Gateways,2640,MB7IGX Aldridge,144.96250,144.96250,103.5,NFM,,operational; IO92an
-UK Gateways,2641,MB7IHA Harrogate,145.26250,145.26250,67.0,NFM,,operational; IO93gx
-UK Gateways,2642,MB7IHE Hertford,145.21250,145.21250,82.5,NFM,,operational; IO91wt
-UK Gateways,2643,MB7IHF Warringto,145.31250,145.31250,82.5,NFM,,operational; IO83
-UK Gateways,2644,MB7IHH Hemel Hem,430.08750,430.08750,77.0,NFM,,operational; IO91sr
-UK Gateways,2645,MB7IHI Hitchin,145.31250,145.31250,82.5,NFM,,operational; IO91ux
-UK Gateways,2646,MB7IHU Heacham K,430.07500,430.07500,94.8,NFM,,operational; JO02fv
-UK Gateways,2647,MB7IHU Heacham K,145.23750,145.23750,94.8,NFM,,operational; JO02fv
-UK Gateways,2648,MB7IJB Leighton,430.02500,430.02500,67.0,NFM,,operational; IO91
-UK Gateways,2649,MB7IJF Stoke-on-,430.08750,430.08750,67.0,NFM,,operational; IO82
-UK Gateways,2650,MB7IJL Wigan,430.01250,430.01250,88.5,NFM,,operational; IO83rl
-UK Gateways,2651,MB7IJP Plymouth,145.33750,145.33750,127.3,NFM,,operational; IO70wj
-UK Gateways,2652,MB7IJS Burntwood,430.07500,430.07500,103.5,NFM,,operational; IO92
-UK Gateways,2653,MB7IJT Leighton,144.96250,144.96250,67.0,NFM,,operational; IO91
-UK Gateways,2654,MB7IJY Jurby,145.21250,145.21250,103.5,NFM,,operational; IO74
-UK Gateways,2655,MB7IKB East Kilb,430.02500,430.02500,103.5,NFM,,operational; IO75vr
-UK Gateways,2656,MB7IKK Epsom,430.07500,430.07500,77.0,NFM,,operational; IO91ui
-UK Gateways,2657,MB7IKL Kington L,145.21250,145.21250,77.0,NFM,,operational; IO81wl
-UK Gateways,2658,MB7IKM Liverpool,430.07500,430.07500,103.5,NFM,,operational; IO83
-UK Gateways,2659,MB7IKN St Helens,430.10000,430.10000,136.5,NFM,,operational; IO83pl
-UK Gateways,2660,MB7IKP Comber,144.96250,144.96250,71.9,NFM,,operational; IO74
-UK Gateways,2661,MB7IKX Knighton,430.01250,430.01250,103.5,NFM,,operational; IO82li
-UK Gateways,2662,MB7IKY King's Ly,430.06250,430.06250,94.8,NFM,,operational; JO02fs
-UK Gateways,2663,MB7ILA Keith,144.96250,144.96250,77.0,NFM,,operational; IO87mm
-UK Gateways,2664,MB7ILB Rotherham,430.06250,430.06250,71.9,NFM,,operational; IO93hk
-UK Gateways,2665,MB7ILC Mexboroug,430.03750,430.03750,71.9,NFM,,operational; IO93il
-UK Gateways,2666,MB7ILD Lavendon,430.01250,430.01250,77.0,NFM,,operational; IO92qe
-UK Gateways,2667,MB7ILE Leeds,430.01250,430.01250,82.5,NFM,,operational; IO93
-UK Gateways,2668,MB7ILG Lancaster,144.96250,144.96250,103.5,NFM,,operational; IO84
-UK Gateways,2669,MB7ILH Leamingto,144.96250,144.96250,67.0,NFM,,operational; IO92ge
-UK Gateways,2670,MB7ILM Lytham,145.23750,145.23750,82.5,NFM,,operational; IO83mr
-UK Gateways,2671,MB7ILN Longton,430.10000,430.10000,103.5,NFM,,operational; IO82wx
-UK Gateways,2672,MB7ILO Lincoln,145.33750,145.33750,71.9,NFM,,operational; IO93re
-UK Gateways,2673,MB7ILP Pwllheli,144.96250,144.96250,110.9,NFM,,operational; IO72tw
-UK Gateways,2674,MB7ILU Lerwick,430.02500,430.02500,77.0,NFM,,operational; IP90jd
-UK Gateways,2675,MB7ILV Liverpool,145.21250,145.21250,94.8,NFM,,operational; IO83ll
-UK Gateways,2676,MB7ILV Liverpool,430.06250,430.06250,94.8,NFM,,operational; IO83ll
-UK Gateways,2677,MB7ILW Lerwick,145.28750,145.28750,77.0,NFM,,operational; IP90kd
-UK Gateways,2678,MB7ILX Reading,430.06250,430.06250,118.8,NFM,,operational; IO91mk
-UK Gateways,2679,MB7ILZ Helston,145.26250,145.26250,77.0,NFM,,operational; IO70kb
-UK Gateways,2680,MB7IMA Mablethor,145.31250,145.31250,71.9,NFM,,operational; JO03di
-UK Gateways,2681,MB7IMB Middlesbr,145.23750,145.23750,118.8,NFM,,operational; IO94
-UK Gateways,2682,MB7IME Merthyr T,430.02500,430.02500,88.5,NFM,,operational; IO81hs
-UK Gateways,2683,MB7IMF Whitton,145.31250,145.31250,67.0,NFM,,operational; IO91tk
-UK Gateways,2684,MB7IMG Magherafe,430.03750,430.03750,110.9,NFM,,operational; IO64qs
-UK Gateways,2685,MB7IMH Melksham,430.02500,430.02500,71.9,NFM,,operational; IO81
-UK Gateways,2686,MB7IMM Doncaster,145.28750,145.28750,77.0,NFM,,operational; IO93km
-UK Gateways,2687,MB7IMN Newton Ab,145.21250,145.21250,103.5,NFM,,operational; IO80fm
-UK Gateways,2688,MB7IMS Loughton,145.23750,145.23750,110.9,NFM,,operational; JO01
-UK Gateways,2689,MB7IMS Loughton,430.02500,430.02500,110.9,NFM,,operational; JO01
-UK Gateways,2690,MB7IMT Market Ha,145.31250,145.31250,103.5,NFM,,operational; IO92ml
-UK Gateways,2691,MB7IMT Market Ha,430.03750,430.03750,103.5,NFM,,operational; IO92ml
-UK Gateways,2692,MB7IMW Dumfries,144.96250,144.96250,118.8,NFM,,operational; IO85
-UK Gateways,2693,MB7INH Northampt,145.26250,145.26250,67.0,NFM,,operational; IO92ng
-UK Gateways,2694,MB7INI Carrickfe,145.33750,145.33750,77.0,NFM,,operational; IO74
-UK Gateways,2695,MB7INL Newcastle,430.06250,430.06250,77.0,NFM,,operational; IO82
-UK Gateways,2696,MB7INM Oswaldtwi,145.28750,145.28750,82.5,NFM,,operational; IO83tr
-UK Gateways,2697,MB7INO Norwich,145.21250,145.21250,94.8,NFM,,operational; JO02
-UK Gateways,2698,MB7INP Fishguard,145.33750,145.33750,94.8,NFM,,operational; IO71lw
-UK Gateways,2699,MB7INR Horsham S,145.31250,145.31250,94.8,NFM,,operational; JO02
-UK Gateways,2700,MB7INS Alsager,430.03750,430.03750,77.0,NFM,,operational; IO83
-UK Gateways,2701,MB7INT Eastbourn,430.05000,430.05000,103.5,NFM,,operational; JO00ct
-UK Gateways,2702,MB7INW Warringto,430.02500,430.02500,82.5,NFM,,operational; IO83qj
-UK Gateways,2703,MB7IOB Rothesay,145.23750,145.23750,103.5,NFM,,operational; IO75lt
-UK Gateways,2704,MB7IOH Houston,430.02500,430.02500,103.5,NFM,,operational; IO75ru
-UK Gateways,2705,MB7IOM Douglas,144.96250,144.96250,88.5,NFM,,operational; IO74
-UK Gateways,2706,MB7IOP Milton Ke,145.28750,145.28750,103.5,NFM,,operational; IO92oa
-UK Gateways,2707,MB7IOR Aboyne,145.31250,145.31250,67.0,NFM,,operational; IO87
-UK Gateways,2708,MB7IOU Upper Bee,145.28750,145.28750,88.5,NFM,,operational; IO90
-UK Gateways,2709,MB7IPA Harworth,430.03750,430.03750,110.9,NFM,,operational; IO93lk
-UK Gateways,2710,MB7IPB Chandlers,430.03750,430.03750,77.0,NFM,,operational; IO91ha
-UK Gateways,2711,MB7IPF Oswestry,145.33750,145.33750,94.8,NFM,,operational; IO82ju
-UK Gateways,2712,MB7IPG Port Glas,145.28750,145.28750,103.5,NFM,,operational; IO75pw
-UK Gateways,2713,MB7IPL Atherton,430.03750,430.03750,82.5,NFM,,operational; IO83
-UK Gateways,2714,MB7IPN Caernarfo,430.03750,430.03750,110.9,NFM,,operational; IO73ub
-UK Gateways,2715,MB7IPN Caernarfo,145.33750,145.33750,110.9,NFM,,operational; IO73ub
-UK Gateways,2716,MB7IPR Swanage,145.31250,145.31250,77.0,NFM,,operational; IO90
-UK Gateways,2717,MB7IPS Prestonpa,145.31250,145.31250,103.5,NFM,,operational; IO85mw
-UK Gateways,2718,MB7IPT Prescot,145.26250,145.26250,103.5,NFM,,operational; IO83
-UK Gateways,2719,MB7IPU Llangorse,145.21250,145.21250,77.0,NFM,,operational; IO81
-UK Gateways,2720,MB7IPW Wolverham,430.06250,430.06250,82.5,NFM,,operational; IO82wn
-UK Gateways,2721,MB7IQW Uxbridge,430.06250,430.06250,136.5,NFM,,operational; IO91sm
-UK Gateways,2722,MB7IRB Redbrook,145.21250,145.21250,94.8,NFM,,operational; IO81ps
-UK Gateways,2723,MB7IRC Bletchley,430.10000,430.10000,77.0,NFM,,operational; IO91px
-UK Gateways,2724,MB7IRH Rainham,145.31250,145.31250,136.5,NFM,,operational; JO01
-UK Gateways,2725,MB7IRT Preston,430.07500,430.07500,103.5,NFM,,operational; IO83qr
-UK Gateways,2726,MB7IRY Barnsley,430.05000,430.05000,71.9,NFM,,operational; IO93go
-UK Gateways,2727,MB7ISA Salisbury,430.06250,430.06250,103.5,NFM,,operational; IO91
-UK Gateways,2728,MB7ISC Kemnay,145.28750,145.28750,103.5,NFM,,operational; IO87sf
-UK Gateways,2729,MB7ISF Saintfiel,145.23750,145.23750,110.9,NFM,,operational; IO74
-UK Gateways,2730,MB7ISG Stotfold,145.28750,145.28750,67.0,NFM,,operational; IO92va
-UK Gateways,2731,MB7ISI Scalloway,145.33750,145.33750,67.0,NFM,,operational; IP90ib
-UK Gateways,2732,MB7ISK Newport,144.96250,144.96250,103.5,NFM,,operational; IO81lo
-UK Gateways,2733,MB7ISL Sleaford,430.06250,430.06250,77.0,NFM,,operational; IO93
-UK Gateways,2734,MB7ISP Sidcup,145.26250,145.26250,77.0,NFM,,operational; JO01bk
-UK Gateways,2735,MB7ISQ Peterlee,145.31250,145.31250,67.0,NFM,,operational; IO94is
-UK Gateways,2736,MB7ISS Street,145.33750,145.33750,94.8,NFM,,operational; IO81pd
-UK Gateways,2737,MB7IST Newcastle,145.28750,145.28750,103.5,NFM,,operational; IO83ua
-UK Gateways,2738,MB7ISU Sunderlan,430.03750,430.03750,118.8,NFM,,operational; IO94gv
-UK Gateways,2739,MB7ISX Westcliff,145.28750,145.28750,110.9,NFM,,operational; JO01im
-UK Gateways,2740,MB7ISY Shrewsbur,430.03750,430.03750,103.5,NFM,,operational; IO82
-UK Gateways,2741,MB7ITA Edinburgh,145.33750,145.33750,94.8,NFM,,operational; IO85
-UK Gateways,2742,MB7ITC Earby,145.33750,145.33750,103.5,NFM,,operational; IO83ww
-UK Gateways,2743,MB7ITG Telford,144.96250,144.96250,94.8,NFM,,operational; IO82sp
-UK Gateways,2744,MB7ITH Chepstow,430.05000,430.05000,77.0,NFM,,operational; IO81qp
-UK Gateways,2745,MB7ITN Luton,145.26250,145.26250,110.9,NFM,,operational; IO91sv
-UK Gateways,2746,MB7ITN Luton,430.07500,430.07500,110.9,NFM,,operational; IO91sv
-UK Gateways,2747,MB7ITT Tangmere,145.23750,145.23750,88.5,NFM,,operational; IO90pu
-UK Gateways,2748,MB7ITU Witney,145.26250,145.26250,77.0,NFM,,operational; IO91
-UK Gateways,2749,MB7IUD Luton,430.03750,430.03750,67.0,NFM,,operational; IO91sv
-UK Gateways,2750,MB7IUE Corsham,430.03750,430.03750,118.8,NFM,,operational; IO81
-UK Gateways,2751,MB7IUK Ashton-un,144.96250,144.96250,77.0,NFM,,operational; IO83xm
-UK Gateways,2752,MB7IUN London Co,144.96250,144.96250,77.0,NFM,,operational; IO91ur
-UK Gateways,2753,MB7IUR Loughboro,430.02500,430.02500,77.0,NFM,,operational; IO92kt
-UK Gateways,2754,MB7IVA Carmarthe,144.96250,144.96250,94.8,NFM,,operational; IO71uu
-UK Gateways,2755,MB7IVT Newcastle,430.05000,430.05000,103.5,NFM,,operational; IO82vx
-UK Gateways,2756,MB7IVX Bury,145.23750,145.23750,77.0,NFM,,operational; IO83uo
-UK Gateways,2757,MB7IVZ Rotherham,430.02500,430.02500,71.9,NFM,,operational; IO93
-UK Gateways,2758,MB7IWD Weymouth,145.23750,145.23750,71.9,NFM,,operational; IO80sp
-UK Gateways,2759,MB7IWE Wendling,430.02500,430.02500,94.8,NFM,,operational; JO02
-UK Gateways,2760,MB7IWG Welwyn Ga,430.06250,430.06250,82.5,NFM,,operational; IO91vt
-UK Gateways,2761,MB7IWK West Kirb,145.33750,145.33750,82.5,NFM,,operational; IO83ki
-UK Gateways,2762,MB7IWM Colliers,430.10000,430.10000,94.8,NFM,,operational; IO91vj
-UK Gateways,2763,MB7IWO Witney,145.28750,145.28750,118.8,NFM,,operational; IO91gs
-UK Gateways,2764,MB7IWW Bridlingt,145.33750,145.33750,88.5,NFM,,operational; IO94vc
-UK Gateways,2765,MB7IWY Bradford,430.10000,430.10000,77.0,NFM,,operational; IO93
-UK Gateways,2766,MB7IXO Redditch,430.10000,430.10000,67.0,NFM,,operational; IO92
-UK Gateways,2767,MB7IXY Wakefield,430.07500,430.07500,88.5,NFM,,operational; IO93fr
-UK Gateways,2768,MB7IYA Yate,145.28750,145.28750,94.8,NFM,,operational; IO81tn
-UK Gateways,2769,MB7IYT Leighton,430.05000,430.05000,67.0,NFM,,operational; IO91qw
-UK Gateways,2770,MB7IZB Abbots La,430.02500,430.02500,82.5,NFM,,operational; IO91sq
-UK Gateways,2771,MB7IZE Bixter,145.31250,145.31250,77.0,NFM,,operational; IP90gg
-UK Gateways,2772,MB7IZR Peterlee,144.96250,144.96250,118.8,NFM,,operational; IO94hs
-UK Gateways,2773,MM7ONH Roybridge,430.05000,430.05000,88.5,NFM,,operational; IO76
-UK Gateways,2774,MB7IDP Wolverham,145.33750,145.33750,103.5,NFM,,no position
-UK 10m 6m 4m,2801,MB7ICD Stanley C,29.27000,29.27000,118.8,NFM,,operational; IO94dr
-UK 10m 6m 4m,2802,MB7ILO Lincoln,29.27000,29.27000,71.9,NFM,,operational; IO93re
-UK 10m 6m 4m,2803,MB7IPE Peterhead,29.27000,29.27000,67.0,NFM,,operational; IO97
-UK 10m 6m 4m,2804,MB7IVR Harpenden,29.27000,29.27000,82.5,NFM,,operational; IO91tu
-UK 10m 6m 4m,2805,MB7IES Eaton Soc,29.28000,29.28000,67.0,NFM,,operational; IO92uf
-UK 10m 6m 4m,2806,MB7IOU Upper Bee,29.28000,29.28000,88.5,NFM,,operational; IO90uv
-UK 10m 6m 4m,2807,MB0TEN Harpenden,29.63000,,82.5,NFM,yes,listen only: input 29.530 MHz; Ferrite stores no shift below 64 MHz. operational; IO91tu
-UK 10m 6m 4m,2808,GB3WP Leeds,29.66000,,82.5,NFM,yes,listen only: input 29.560 MHz; Ferrite stores no shift below 64 MHz. operational; IO93hs
-UK 10m 6m 4m,2809,GB3UK Rowley Reg,29.69000,,67.0,NFM,yes,listen only: input 29.590 MHz; Ferrite stores no shift below 64 MHz. reduced output; IO82
-UK 10m 6m 4m,2810,MB7IBR Bromley,50.52000,50.52000,103.5,NFM,,operational; JO01ak
-UK 10m 6m 4m,2811,MB7IES Eaton Soc,50.52000,50.52000,67.0,NFM,,operational; IO92uf
-UK 10m 6m 4m,2812,MB7IKY King's Ly,50.52000,50.52000,77.0,NFM,,operational; JO02fs
-UK 10m 6m 4m,2813,MB7INK Bolton,50.52000,50.52000,82.5,NFM,,operational; IO83so
-UK 10m 6m 4m,2814,MB7ISR Bridlingt,50.52000,50.52000,88.5,NFM,,operational; IO94vc
-UK 10m 6m 4m,2815,MB7ITS Stocksbri,50.52000,50.52000,71.9,NFM,,operational; IO93
-UK 10m 6m 4m,2816,MB0DBF Scole,50.53000,50.53000,162.2,NFM,,operational; JO02ni
-UK 10m 6m 4m,2817,MB7IMS Loughton,50.53000,50.53000,110.9,NFM,,operational; JO01
-UK 10m 6m 4m,2818,MB7IUE Corsham,50.53000,50.53000,118.8,NFM,,operational; IO81
-UK 10m 6m 4m,2819,MB7ILO Lincoln,50.54000,50.54000,71.9,NFM,,operational; IO93re
-UK 10m 6m 4m,2820,MB7IVR Harpenden,50.54000,50.54000,82.5,NFM,,operational; IO91tu
-UK 10m 6m 4m,2821,MX0WVV Wymondham,50.54000,50.54000,94.8,NFM,,operational; JO02nn
-UK 10m 6m 4m,2822,GB3SL Kilsyth,50.73000,,103.5,NFM,yes,listen only: input 51.230 MHz; Ferrite stores no shift below 64 MHz. operational; IO75xx
-UK 10m 6m 4m,2823,GB3XD Louth,50.73000,,71.9,NFM,yes,listen only: input 51.230 MHz; Ferrite stores no shift below 64 MHz. operational; IO93wh
-UK 10m 6m 4m,2824,GB3UM Markfield,50.74000,,77.0,NFM,yes,listen only: input 51.240 MHz; Ferrite stores no shift below 64 MHz. operational; IO92iq
-UK 10m 6m 4m,2825,MB5WP Wakefield,50.76000,,82.5,NFM,yes,listen only: input 51.260 MHz; Ferrite stores no shift below 64 MHz. operational; IO93hp
-UK 10m 6m 4m,2826,GB3DB Danbury,50.77000,,110.9,NFM,yes,listen only: input 51.270 MHz; Ferrite stores no shift below 64 MHz. operational; JO01hr
-UK 10m 6m 4m,2827,GB3PX Barkway,50.78000,,77.0,NFM,yes,listen only: input 51.780 MHz; Ferrite stores no shift below 64 MHz. operational; IO92xa
-UK 10m 6m 4m,2828,GB3SX Stoke on T,50.79000,,103.5,NFM,yes,listen only: input 51.290 MHz; Ferrite stores no shift below 64 MHz. operational; IO93ba
-UK 10m 6m 4m,2829,GB3WY Wakefield,50.80000,,82.5,NFM,yes,listen only: input 51.300 MHz; Ferrite stores no shift below 64 MHz. operational; IO93ep
-UK 10m 6m 4m,2830,GB3ZY Bristol,50.80000,,77.0,NFM,yes,listen only: input 51.300 MHz; Ferrite stores no shift below 64 MHz. operational; IO81qj
-UK 10m 6m 4m,2831,GB3FX Farnham,50.81000,,82.5,NFM,yes,listen only: input 51.310 MHz; Ferrite stores no shift below 64 MHz. operational; IO91of
-UK 10m 6m 4m,2832,GB3ZW Newtown Po,50.81000,,103.5,NFM,yes,listen only: input 51.310 MHz; Ferrite stores no shift below 64 MHz. operational; IO82hl
-UK 10m 6m 4m,2833,GB3HM Belper,50.82000,,71.9,NFM,yes,listen only: input 51.320 MHz; Ferrite stores no shift below 64 MHz. operational; IO93ga
-UK 10m 6m 4m,2834,GB3AM Amersham,50.84000,,77.0,NFM,yes,listen only: input 51.340 MHz; Ferrite stores no shift below 64 MHz. operational; IO91qp
-UK 10m 6m 4m,2835,GB3XS Northampto,50.85000,,77.0,NFM,yes,listen only: input 51.350 MHz; Ferrite stores no shift below 64 MHz. reduced output; IO92mg
-UK 10m 6m 4m,2836,GB3VI Rowley Reg,50.86000,,67.0,NFM,yes,listen only: input 51.360 MHz; Ferrite stores no shift below 64 MHz. operational; IO82
-UK 10m 6m 4m,2837,MB7IDR Alexandri,70.35000,70.35000,103.5,NFM,,operational; IO75qx
-UK 10m 6m 4m,2838,MB7IRX Prescot,70.35000,70.35000,82.5,NFM,,operational; IO83
-UK 10m 6m 4m,2839,MB7ISV Hitchin,70.35000,70.35000,82.5,NFM,,operational; IO91
-UK 10m 6m 4m,2840,MB7IYB Erdington,70.35000,70.35000,67.0,NFM,,operational; IO92
-UK 10m 6m 4m,2841,MB7IBM Belfast,70.36250,70.36250,110.9,NFM,,operational; IO74ao
-UK 10m 6m 4m,2842,MB7ISB Selkirk,70.36250,70.36250,118.8,NFM,,operational; IO85
-UK 10m 6m 4m,2843,MB7IVR Harpenden,70.36250,70.36250,82.5,NFM,,operational; IO91tu
-UK 10m 6m 4m,2844,MB7IZX Swansea,70.36250,70.36250,94.8,NFM,,operational; IO81
-UK 10m 6m 4m,2845,MB7IDL Dalry,70.38750,70.38750,77.0,NFM,,operational; IO75or
-UK 10m 6m 4m,2846,MB7IEY Nr Eye,70.38750,70.38750,67.0,NFM,,operational; JO02nh
-UK 10m 6m 4m,2847,MB7IMS Loughton,70.38750,70.38750,110.9,NFM,,operational; JO01
-UK 10m 6m 4m,2848,MB7INM Oswaldtwi,70.38750,70.38750,82.5,NFM,,operational; IO83tr
-UK 10m 6m 4m,2849,MB7IPS Prestonpa,70.38750,70.38750,103.5,NFM,,operational; IO85mw
-UK 10m 6m 4m,2850,MB7ISW Portstewa,70.38750,70.38750,110.9,NFM,,operational; IO65pe
-UK 10m 6m 4m,2851,MB7IBA Duns,70.41250,70.41250,118.8,NFM,,operational; IO85
-UK 10m 6m 4m,2852,MB7IBR Bromley,70.41250,70.41250,103.5,NFM,,operational; JO01ak
-UK 10m 6m 4m,2853,MB7IDX Spondon,70.41250,70.41250,88.5,NFM,,operational; IO92hw
-UK 10m 6m 4m,2854,MB7IFN Newport,70.41250,70.41250,94.8,NFM,,operational; IO81mn
-UK 10m 6m 4m,2855,MB7IJL Wigan,70.41250,70.41250,82.5,NFM,,operational; IO83rl
-UK 10m 6m 4m,2856,MB7IKE Glasgow,70.41250,70.41250,103.5,NFM,,operational; IO75
-UK 10m 6m 4m,2857,MB7PV Graveley,70.41250,70.41250,94.8,NFM,,operational; IO92vg
-UK 10m 6m 4m,2858,MB7FM Tring,70.43750,70.43750,77.0,NFM,,operational; IO91ps
-UK 10m 6m 4m,2859,MB7AM Amersham,70.26000,70.26000,,NFM,,no position
+Fireground,1501,Fire 1 Incident,457.03750,,,NFM,yes,general incident
+Fireground,1502,Fire 2 Relay,457.08750,,,NFM,yes,VHF-UHF relay; pairs with 462.5875
+Fireground,1503,Fire 2 Relay Hi,462.58750,,,NFM,yes,VHF-UHF relay; pairs with 457.0875
+Fireground,1504,Fire 3 BA,457.48750,,,NFM,yes,breathing apparatus
+Fireground,1505,Fire 4 Command,457.18750,,,NFM,yes,command support
+Fireground,1506,Fire 5 Base,457.13750,,,NFM,yes,base receive; pairs with 462.6375
+Fireground,1507,Fire 5 Base Hi,462.63750,,,NFM,yes,base transmit; pairs with 457.1375
+Fireground,1508,Fire 6 BA,457.23750,,,NFM,yes,breathing apparatus
+Swanwick Mil,1551,Swk Mil NE,135.07500,,,AM,yes,North East sector; initial contact for Swanwick (Mil)
+Swanwick Mil,1552,Swk Mil N,136.37500,,,AM,yes,North sector
+Swanwick Mil,1553,Swk Mil NW,134.30000,,,AM,yes,North West sector
+Swanwick Mil,1554,Swk Mil E,133.32500,,,AM,yes,East sector
+Swanwick Mil,1555,Swk Mil Cen,128.70000,,,AM,yes,Central sector
+Swanwick Mil,1556,Swk Mil W-N,127.45000,,,AM,yes,"West sector, north"
+Swanwick Mil,1557,Swk Mil W-S,133.90000,,,AM,yes,"West sector, south"
+Swanwick Mil,1558,Swk Mil SW,135.15000,,,AM,yes,South West sector
+Swanwick Mil,1559,Swk Mil Cen UHF,252.87500,,,AM,yes,"Central, south of the Lichfield corridor"
+Swanwick Mil,1560,Swk Mil C-N UHF,277.62500,,,AM,yes,"Central, north"
+Swanwick Mil,1561,Swk Mil W-S UHF,280.35000,,,AM,yes,"West, south of Y70"
+Swanwick Mil,1562,Swk Mil W-N UHF,282.12500,,,AM,yes,"West, north of Y70"
+Swanwick Mil,1563,Swk Mil SW UHF,278.60000,,,AM,yes,South West
+Swanwick Mil,1564,Swk Mil SE UHF,275.62500,,,AM,yes,South East
+National ATC,1601,Lon Info 124.750,124.75000,,,AM,yes,"London Information, FIS"
+National ATC,1602,Lon Info 124.600,124.60000,,,AM,yes,"London Information, FIS"
+National ATC,1603,Lon Info 125.475,125.47500,,,AM,yes,"London Information, FIS"
+National ATC,1604,Scot Inf 119.875,119.87500,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1605,Scot Inf 121.325,121.32500,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1606,Scot Inf 123.775,123.77500,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1607,Scot Inf 124.500,124.50000,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1608,Scot Inf 127.275,127.27500,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1609,Scot Inf 128.675,128.67500,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1610,Scot Inf 134.775,134.77500,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1611,Scot Inf 134.850,134.85000,,,AM,yes,"Scottish Information, FIS sector"
+National ATC,1612,W Radar 132.300,132.30000,,,AM,yes,"Western Radar, 0645-1930 (0545-1830)"
+National ATC,1613,W Radar 131.050,131.05000,,,AM,yes,Western Radar
+National ATC,1614,Shanwick 123.950,123.95000,,,AM,yes,Shanwick Oceanic
+National ATC,1615,Scot Ctl 118.780,118.77500,,,NAM,yes,channel 118.780. Scottish Control
+National ATC,1616,Scot Ctl 119.530,119.52500,,,NAM,yes,channel 119.530. Scottish Control
+National ATC,1617,Scot Ctl 121.375,121.37500,,,AM,yes,Scottish Control
+National ATC,1618,Scot Ctl 124.825,124.82500,,,AM,yes,Scottish Control
+National ATC,1619,Scot Ctl 125.680,125.67500,,,NAM,yes,channel 125.680. Scottish Control
+National ATC,1620,Scot Ctl 125.950,125.95000,,,AM,yes,Scottish Control
+National ATC,1621,Scot Ctl 126.300,126.30000,,,AM,yes,Scottish Control
+National ATC,1622,Scot Ctl 126.930,126.92500,,,NAM,yes,channel 126.930. Scottish Control
+National ATC,1623,Scot Ctl 128.055,128.05000,,,NAM,yes,channel 128.055. Scottish Control
+National ATC,1624,Scot Ctl 129.100,129.10000,,,AM,yes,Scottish Control
+National ATC,1625,Scot Ctl 129.225,129.22500,,,AM,yes,Scottish Control
+National ATC,1626,Scot Ctl 130.975,130.97500,,,AM,yes,Scottish Control
+National ATC,1627,Scot Ctl 132.490,132.49167,,,NAM,yes,channel 132.490. Scottish Control
+National ATC,1628,Scot Ctl 132.730,132.72500,,,NAM,yes,channel 132.730. Scottish Control
+National ATC,1629,Scot Ctl 133.050,133.05000,,,AM,yes,Scottish Control
+National ATC,1630,Scot Ctl 133.200,133.20000,,,AM,yes,Scottish Control
+National ATC,1631,Scot Ctl 133.680,133.67500,,,NAM,yes,channel 133.680. Scottish Control
+National ATC,1632,Scot Ctl 133.800,133.80000,,,AM,yes,Scottish Control
+National ATC,1633,Scot Ctl 133.875,133.87500,,,AM,yes,Scottish Control
+National ATC,1634,Scot Ctl 134.430,134.42500,,,NAM,yes,channel 134.430. Scottish Control
+National ATC,1635,Scot Ctl 134.800,134.80000,,,AM,yes,Scottish Control
+National ATC,1636,Scot Ctl 135.530,135.52500,,,NAM,yes,channel 135.530. Scottish Control
+National ATC,1637,Scot Ctl 135.715,135.71667,,,NAM,yes,channel 135.715. Scottish Control
+National ATC,1638,Scot Ctl 135.855,135.85000,,,NAM,yes,channel 135.855. Scottish Control
+National ATC,1639,Lon Ctl 118.480,118.47500,,,NAM,yes,channel 118.480. London Control
+National ATC,1640,Lon Ctl 118.825,118.82500,,,AM,yes,London Control
+National ATC,1641,Lon Ctl 119.780,119.77500,,,NAM,yes,channel 119.780. London Control
+National ATC,1642,Lon Ctl 120.180,120.17500,,,NAM,yes,channel 120.180. London Control
+National ATC,1643,Lon Ctl 120.230,120.22500,,,NAM,yes,channel 120.230. London Control
+National ATC,1644,Lon Ctl 120.475,120.47500,,,AM,yes,London Control
+National ATC,1645,Lon Ctl 120.530,120.52500,,,NAM,yes,channel 120.530. London Control
+National ATC,1646,Lon Ctl 121.030,121.02500,,,NAM,yes,channel 121.030. London Control
+National ATC,1647,Lon Ctl 121.230,121.22500,,,NAM,yes,channel 121.230. London Control
+National ATC,1648,Lon Ctl 121.280,121.27500,,,NAM,yes,channel 121.280. London Control
+National ATC,1649,Lon Ctl 123.905,123.90000,,,NAM,yes,channel 123.905. London Control
+National ATC,1650,Lon Ctl 124.930,124.92500,,,NAM,yes,channel 124.930. London Control
+National ATC,1651,Lon Ctl 126.080,126.07500,,,NAM,yes,channel 126.080. London Control
+National ATC,1652,Lon Ctl 126.780,126.77500,,,NAM,yes,channel 126.780. London Control
+National ATC,1653,Lon Ctl 126.875,126.87500,,,AM,yes,London Control
+National ATC,1654,Lon Ctl 127.105,127.10000,,,NAM,yes,channel 127.105. London Control
+National ATC,1655,Lon Ctl 127.430,127.42500,,,NAM,yes,channel 127.430. London Control
+National ATC,1656,Lon Ctl 127.700,127.70000,,,AM,yes,London Control
+National ATC,1657,Lon Ctl 127.830,127.82500,,,NAM,yes,channel 127.830. London Control
+National ATC,1658,Lon Ctl 127.880,127.87500,,,NAM,yes,channel 127.880. London Control
+National ATC,1659,Lon Ctl 127.955,127.95000,,,NAM,yes,channel 127.955. London Control
+National ATC,1660,Lon Ctl 128.130,128.12500,,,NAM,yes,channel 128.130. London Control
+National ATC,1661,Lon Ctl 128.160,128.15833,,,NAM,yes,channel 128.160. London Control
+National ATC,1662,Lon Ctl 128.430,128.42500,,,NAM,yes,channel 128.430. London Control
+National ATC,1663,Lon Ctl 128.480,128.47500,,,NAM,yes,channel 128.480. London Control
+National ATC,1664,Lon Ctl 128.815,128.81667,,,NAM,yes,channel 128.815. London Control
+National ATC,1665,Lon Ctl 129.025,129.02500,,,AM,yes,London Control
+National ATC,1666,Lon Ctl 129.050,129.05000,,,AM,yes,London Control
+National ATC,1667,Lon Ctl 129.080,129.07500,,,NAM,yes,channel 129.080. London Control
+National ATC,1668,Lon Ctl 129.205,129.20000,,,NAM,yes,channel 129.205. London Control
+National ATC,1669,Lon Ctl 129.280,129.27500,,,NAM,yes,channel 129.280. London Control
+National ATC,1670,Lon Ctl 129.380,129.37500,,,NAM,yes,channel 129.380. London Control
+National ATC,1671,Lon Ctl 129.430,129.42500,,,NAM,yes,channel 129.430. London Control
+National ATC,1672,Lon Ctl 129.550,129.55000,,,AM,yes,London Control
+National ATC,1673,Lon Ctl 129.605,129.60000,,,NAM,yes,channel 129.605. London Control
+National ATC,1674,Lon Ctl 130.925,130.92500,,,AM,yes,London Control
+National ATC,1675,Lon Ctl 132.165,132.16667,,,NAM,yes,channel 132.165. London Control
+National ATC,1676,Lon Ctl 132.605,132.60000,,,NAM,yes,channel 132.605. London Control
+National ATC,1677,Lon Ctl 132.840,132.84167,,,NAM,yes,channel 132.840. London Control
+National ATC,1678,Lon Ctl 132.860,132.85833,,,NAM,yes,channel 132.860. London Control
+National ATC,1679,Lon Ctl 132.955,132.95000,,,NAM,yes,channel 132.955. London Control
+National ATC,1680,Lon Ctl 133.080,133.07500,,,NAM,yes,channel 133.080. London Control
+National ATC,1681,Lon Ctl 133.180,133.17500,,,NAM,yes,channel 133.180. London Control
+National ATC,1682,Lon Ctl 133.525,133.52500,,,AM,yes,London Control
+National ATC,1683,Lon Ctl 133.600,133.60000,,,AM,yes,London Control
+National ATC,1684,Lon Ctl 133.705,133.70000,,,NAM,yes,channel 133.705. London Control
+National ATC,1685,Lon Ctl 133.940,133.94167,,,NAM,yes,channel 133.940. London Control
+National ATC,1686,Lon Ctl 133.975,133.97500,,,AM,yes,London Control
+National ATC,1687,Lon Ctl 134.125,134.12500,,,AM,yes,London Control
+National ATC,1688,Lon Ctl 134.250,134.25000,,,AM,yes,London Control
+National ATC,1689,Lon Ctl 134.390,134.39167,,,NAM,yes,channel 134.390. London Control
+National ATC,1690,Lon Ctl 134.440,134.44167,,,NAM,yes,channel 134.440. London Control
+National ATC,1691,Lon Ctl 134.460,134.45833,,,NAM,yes,channel 134.460. London Control
+National ATC,1692,Lon Ctl 134.755,134.75000,,,NAM,yes,channel 134.755. London Control
+National ATC,1693,Lon Ctl 134.905,134.90000,,,NAM,yes,channel 134.905. London Control
+National ATC,1694,Lon Ctl 135.055,135.05000,,,NAM,yes,channel 135.055. London Control
+National ATC,1695,Lon Ctl 135.250,135.25000,,,AM,yes,London Control
+National ATC,1696,Lon Ctl 135.255,135.25000,,,NAM,yes,channel 135.255. London Control
+National ATC,1697,Lon Ctl 135.325,135.32500,,,AM,yes,London Control
+National ATC,1698,Lon Ctl 135.425,135.42500,,,AM,yes,London Control
+National ATC,1699,Lon Ctl 135.580,135.57500,,,NAM,yes,channel 135.580. London Control
+National ATC,1700,Lon Ctl 135.805,135.80000,,,NAM,yes,channel 135.805. London Control
+National ATC,1701,Lon Ctl 136.200,136.20000,,,AM,yes,London Control
+National ATC,1702,Lon Ctl 136.275,136.27500,,,AM,yes,London Control
+National ATC,1703,Lon Ctl 136.550,136.55000,,,AM,yes,London Control
+National ATC,1704,Lon Ctl 136.600,136.60000,,,AM,yes,London Control
+FRS GMRS,1751,FRS 1,462.56250,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1752,FRS 2,462.58750,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1753,FRS 3,462.61250,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1754,FRS 4,462.63750,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1755,FRS 5,462.66250,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1756,FRS 6,462.68750,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1757,FRS 7,462.71250,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1758,FRS 8,467.56250,,,NFM,yes,"US FRS only, 0.5 W"
+FRS GMRS,1759,FRS 9,467.58750,,,NFM,yes,"US FRS only, 0.5 W"
+FRS GMRS,1760,FRS 10,467.61250,,,NFM,yes,"US FRS only, 0.5 W"
+FRS GMRS,1761,FRS 11,467.63750,,,NFM,yes,"US FRS only, 0.5 W"
+FRS GMRS,1762,FRS 12,467.66250,,,NFM,yes,"US FRS only, 0.5 W"
+FRS GMRS,1763,FRS 13,467.68750,,,NFM,yes,"US FRS only, 0.5 W"
+FRS GMRS,1764,FRS 14,467.71250,,,NFM,yes,"US FRS only, 0.5 W"
+FRS GMRS,1765,FRS 15,462.55000,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1766,FRS 16,462.57500,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1767,FRS 17,462.60000,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1768,FRS 18,462.62500,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1769,FRS 19,462.65000,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1770,FRS 20,462.67500,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1771,FRS 21,462.70000,,,NFM,yes,"US FRS, shared with GMRS"
+FRS GMRS,1772,FRS 22,462.72500,,,NFM,yes,"US FRS, shared with GMRS"
+SRD 868,1801,LoRaWAN 868.100,868.10000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1802,LoRaWAN 868.300,868.30000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1803,LoRaWAN 868.500,868.50000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1804,LoRaWAN 867.100,867.10000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1805,LoRaWAN 867.300,867.30000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1806,LoRaWAN 867.500,867.50000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1807,LoRaWAN 867.700,867.70000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1808,LoRaWAN 867.900,867.90000,,,FM,yes,"uplink. LoRa chirps heard, not decoded"
+SRD 868,1809,LoRa FSK 868.800,868.80000,,,FM,yes,LoRaWAN FSK channel
+SRD 868,1810,LoRa RX2 869.525,869.52500,,,FM,yes,"LoRaWAN downlink RX2 and Meshtastic EU_868 default. LoRa chirps heard, not decoded"
+SRD 868,1811,Sigfox 868.130,868.13000,,,FM,yes,ultra narrow band bursts
+SRD 868,1812,Z-Wave 868.420,868.42000,,,FM,yes,smart home
+SRD 868,1813,Z-Wave 868.400,868.40000,,,FM,yes,"smart home, 100 kbit/s"
+SRD 868,1814,wM-Bus 868.950,868.95000,,,FM,yes,"utility meters, T and C modes"
+CB,1851,CB UK 1,27.60125,,,FM,yes,
+CB,1852,CB UK 2,27.61125,,,FM,yes,
+CB,1853,CB UK 3,27.62125,,,FM,yes,
+CB,1854,CB UK 4,27.63125,,,FM,yes,
+CB,1855,CB UK 5,27.64125,,,FM,yes,
+CB,1856,CB UK 6,27.65125,,,FM,yes,
+CB,1857,CB UK 7,27.66125,,,FM,yes,
+CB,1858,CB UK 8,27.67125,,,FM,yes,
+CB,1859,CB UK 9,27.68125,,,FM,yes,
+CB,1860,CB UK 10,27.69125,,,FM,yes,
+CB,1861,CB UK 11,27.70125,,,FM,yes,
+CB,1862,CB UK 12,27.71125,,,FM,yes,
+CB,1863,CB UK 13,27.72125,,,FM,yes,
+CB,1864,CB UK 14,27.73125,,,FM,yes,
+CB,1865,CB UK 15,27.74125,,,FM,yes,
+CB,1866,CB UK 16,27.75125,,,FM,yes,
+CB,1867,CB UK 17,27.76125,,,FM,yes,
+CB,1868,CB UK 18,27.77125,,,FM,yes,
+CB,1869,CB UK 19,27.78125,,,FM,yes,
+CB,1870,CB UK 20,27.79125,,,FM,yes,
+CB,1871,CB UK 21,27.80125,,,FM,yes,
+CB,1872,CB UK 22,27.81125,,,FM,yes,
+CB,1873,CB UK 23,27.82125,,,FM,yes,
+CB,1874,CB UK 24,27.83125,,,FM,yes,
+CB,1875,CB UK 25,27.84125,,,FM,yes,
+CB,1876,CB UK 26,27.85125,,,FM,yes,
+CB,1877,CB UK 27,27.86125,,,FM,yes,
+CB,1878,CB UK 28,27.87125,,,FM,yes,
+CB,1879,CB UK 29,27.88125,,,FM,yes,
+CB,1880,CB UK 30,27.89125,,,FM,yes,
+CB,1881,CB UK 31,27.90125,,,FM,yes,
+CB,1882,CB UK 32,27.91125,,,FM,yes,
+CB,1883,CB UK 33,27.92125,,,FM,yes,
+CB,1884,CB UK 34,27.93125,,,FM,yes,
+CB,1885,CB UK 35,27.94125,,,FM,yes,
+CB,1886,CB UK 36,27.95125,,,FM,yes,
+CB,1887,CB UK 37,27.96125,,,FM,yes,
+CB,1888,CB UK 38,27.97125,,,FM,yes,
+CB,1889,CB UK 39,27.98125,,,FM,yes,
+CB,1890,CB UK 40,27.99125,,,FM,yes,
+CB,1891,CB EU 1,26.96500,,,FM,yes,CEPT channel
+CB,1892,CB EU 2,26.97500,,,FM,yes,CEPT channel
+CB,1893,CB EU 3,26.98500,,,FM,yes,CEPT channel
+CB,1894,CB EU 4,27.00500,,,FM,yes,CEPT channel
+CB,1895,CB EU 5,27.01500,,,FM,yes,CEPT channel
+CB,1896,CB EU 6,27.02500,,,FM,yes,CEPT channel
+CB,1897,CB EU 7,27.03500,,,FM,yes,CEPT channel
+CB,1898,CB EU 8,27.05500,,,FM,yes,CEPT channel
+CB,1899,CB EU 9,27.06500,,,FM,yes,"CEPT channel; 9 emergency, 19 road users"
+CB,1900,CB EU 10,27.07500,,,FM,yes,CEPT channel
+CB,1901,CB EU 11,27.08500,,,FM,yes,CEPT channel
+CB,1902,CB EU 12,27.10500,,,FM,yes,CEPT channel
+CB,1903,CB EU 13,27.11500,,,FM,yes,CEPT channel
+CB,1904,CB EU 14,27.12500,,,FM,yes,CEPT channel
+CB,1905,CB EU 15,27.13500,,,FM,yes,CEPT channel
+CB,1906,CB EU 16,27.15500,,,FM,yes,CEPT channel
+CB,1907,CB EU 17,27.16500,,,FM,yes,CEPT channel
+CB,1908,CB EU 18,27.17500,,,FM,yes,CEPT channel
+CB,1909,CB EU 19,27.18500,,,FM,yes,"CEPT channel; 9 emergency, 19 road users"
+CB,1910,CB EU 20,27.20500,,,FM,yes,CEPT channel
+CB,1911,CB EU 21,27.21500,,,FM,yes,CEPT channel
+CB,1912,CB EU 22,27.22500,,,FM,yes,CEPT channel
+CB,1913,CB EU 23,27.25500,,,FM,yes,CEPT channel
+CB,1914,CB EU 24,27.23500,,,FM,yes,CEPT channel
+CB,1915,CB EU 25,27.24500,,,FM,yes,CEPT channel
+CB,1916,CB EU 26,27.26500,,,FM,yes,CEPT channel
+CB,1917,CB EU 27,27.27500,,,FM,yes,CEPT channel
+CB,1918,CB EU 28,27.28500,,,FM,yes,CEPT channel
+CB,1919,CB EU 29,27.29500,,,FM,yes,CEPT channel
+CB,1920,CB EU 30,27.30500,,,FM,yes,CEPT channel
+CB,1921,CB EU 31,27.31500,,,FM,yes,CEPT channel
+CB,1922,CB EU 32,27.32500,,,FM,yes,CEPT channel
+CB,1923,CB EU 33,27.33500,,,FM,yes,CEPT channel
+CB,1924,CB EU 34,27.34500,,,FM,yes,CEPT channel
+CB,1925,CB EU 35,27.35500,,,FM,yes,CEPT channel
+CB,1926,CB EU 36,27.36500,,,FM,yes,CEPT channel
+CB,1927,CB EU 37,27.37500,,,FM,yes,CEPT channel
+CB,1928,CB EU 38,27.38500,,,FM,yes,CEPT channel
+CB,1929,CB EU 39,27.39500,,,FM,yes,CEPT channel
+CB,1930,CB EU 40,27.40500,,,FM,yes,CEPT channel
+EU Licence Free,1951,Freenet 1,149.02500,,,NFM,yes,"Germany, licence-free handhelds"
+EU Licence Free,1952,Freenet 2,149.03750,,,NFM,yes,"Germany, licence-free handhelds"
+EU Licence Free,1953,Freenet 3,149.05000,,,NFM,yes,"Germany, licence-free handhelds"
+EU Licence Free,1954,Freenet 4,149.08750,,,NFM,yes,"Germany, licence-free handhelds"
+EU Licence Free,1955,Freenet 5,149.10000,,,NFM,yes,"Germany, licence-free handhelds"
+EU Licence Free,1956,Freenet 6,149.11250,,,NFM,yes,"Germany, licence-free handhelds"
+EU Licence Free,1957,Jakt 155.400,155.40000,,,FM,yes,"Sweden, hunting and forestry"
+EU Licence Free,1958,Jakt 155.425,155.42500,,,FM,yes,"Sweden, hunting and forestry"
+EU Licence Free,1959,Jakt 155.450,155.45000,,,FM,yes,"Sweden, hunting and forestry"
+EU Licence Free,1960,Jakt 155.475,155.47500,,,FM,yes,"Sweden, hunting and forestry"
+EU Licence Free,1961,Jakt 155.500,155.50000,,,FM,yes,"Sweden, hunting and forestry"
+EU Licence Free,1962,Jakt 155.525,155.52500,,,FM,yes,"Sweden, hunting and forestry"
+EU Licence Free,1963,SE Land 156.000,156.00000,,,FM,yes,"Sweden, portable land mobile"
+EU Licence Free,1964,SE 444.600,444.60000,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1965,SE 444.650,444.65000,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1966,SE 444.800,444.80000,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1967,SE 444.825,444.82500,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1968,SE 444.850,444.85000,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1969,SE 444.875,444.87500,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1970,SE 444.925,444.92500,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1971,SE 444.975,444.97500,,,FM,yes,"Sweden, land mobile 444 MHz"
+EU Licence Free,1972,KDR 444.600,444.60000,,,FM,yes,"Norway, KDR 444 handhelds"
+EU Licence Free,1973,KDR 444.650,444.65000,,,FM,yes,"Norway, KDR 444 handhelds"
+EU Licence Free,1974,KDR 444.800,444.80000,,,FM,yes,"Norway, KDR 444 handhelds"
+EU Licence Free,1975,KDR 444.825,444.82500,,,FM,yes,"Norway, KDR 444 handhelds"
+EU Licence Free,1976,KDR 444.850,444.85000,,,FM,yes,"Norway, KDR 444 handhelds"
+EU Licence Free,1977,KDR 444.975,444.97500,,,FM,yes,"Norway, KDR 444 handhelds"
+EU Licence Free,1978,SE 69.0125,69.01250,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1979,SE 69.0375,69.03750,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1980,SE 69.0625,69.06250,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1981,SE 69.0875,69.08750,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1982,SE 69.1125,69.11250,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1983,SE 69.1375,69.13750,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1984,SE 69.1625,69.16250,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1985,SE 69.1875,69.18750,,,FM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1986,SE 69.6063,69.60625,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1987,SE 69.6188,69.61875,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1988,SE 69.6312,69.63125,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1989,SE 69.6437,69.64375,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1990,SE 69.6562,69.65625,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1991,SE 69.6688,69.66875,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1992,SE 69.6813,69.68125,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1993,SE 69.6937,69.69375,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1994,SE 69.7062,69.70625,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1995,SE 69.7188,69.71875,,,NFM,yes,"Sweden, land mobile 69 MHz"
+EU Licence Free,1996,RHA68 K5,68.05000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,1997,RHA68 K6,68.57500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,1998,RHA68 K7,68.17500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,1999,RHA68 K8,67.50000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2000,RHA68 K9,71.37500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2001,RHA68 K10,71.42500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2002,RHA68 K11,71.47500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2003,RHA68 K12,71.62500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2004,RHA68 K13,70.20000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2005,RHA68 K14,71.02500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2006,RHA68 K15,71.05000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2007,RHA68 K16,71.10000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2008,RHA68 K18,68.37500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2009,RHA68 K19,71.17500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2010,RHA68 K20,71.75000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2011,RHA68 K21,71.90000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2012,RHA68 K22,71.35000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2013,RHA68 K23,71.55000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2014,RHA68 K24,71.57500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2015,RHA68 K25,71.60000,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2016,RHA68 K26,72.32500,,,FM,yes,"Finland, recreation and work"
+EU Licence Free,2017,SE 30.930,30.93000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2018,SE 30.940,30.94000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2019,SE 30.950,30.95000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2020,SE 30.960,30.96000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2021,SE 30.970,30.97000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2022,SE 31.030,31.03000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2023,SE 31.040,31.04000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2024,SE 31.050,31.05000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2025,SE 31.060,31.06000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2026,SE 31.070,31.07000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2027,SE 31.080,31.08000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2028,SE 31.090,31.09000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2029,SE 31.100,31.10000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2030,SE 31.110,31.11000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2031,SE 31.120,31.12000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2032,SE 31.130,31.13000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2033,SE 31.140,31.14000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2034,SE 31.150,31.15000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2035,SE 31.160,31.16000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2036,SE 31.170,31.17000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2037,SE 31.180,31.18000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2038,SE 31.190,31.19000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2039,SE 31.200,31.20000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2040,SE 31.210,31.21000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2041,SE 31.220,31.22000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2042,SE 31.230,31.23000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2043,SE 31.240,31.24000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2044,SE 31.250,31.25000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2045,SE 31.260,31.26000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2046,SE 31.270,31.27000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2047,SE 31.280,31.28000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2048,SE 31.290,31.29000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2049,SE 31.300,31.30000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2050,SE 31.310,31.31000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2051,SE 31.320,31.32000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2052,SE 31.330,31.33000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2053,SE 31.340,31.34000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2054,SE 31.350,31.35000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2055,SE 31.360,31.36000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU Licence Free,2056,SE 31.370,31.37000,,,NFM,yes,"Sweden, land mobile 31 MHz"
+EU 70cm Rpt,2101,RU368 434.6,434.60000,433.00000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2102,RU369 434.6125,434.61250,433.01250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2103,RU370 434.625,434.62500,433.02500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2104,RU371 434.6375,434.63750,433.03750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2105,RU372 434.65,434.65000,433.05000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2106,RU373 434.6625,434.66250,433.06250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2107,RU374 434.675,434.67500,433.07500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2108,RU375 434.6875,434.68750,433.08750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2109,RU376 434.7,434.70000,433.10000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2110,RU377 434.7125,434.71250,433.11250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2111,RU378 434.725,434.72500,433.12500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2112,RU379 434.7375,434.73750,433.13750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2113,RU380 434.75,434.75000,433.15000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2114,RU381 434.7625,434.76250,433.16250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2115,RU382 434.775,434.77500,433.17500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2116,RU383 434.7875,434.78750,433.18750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2117,RU384 434.8,434.80000,433.20000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2118,RU385 434.8125,434.81250,433.21250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2119,RU386 434.825,434.82500,433.22500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2120,RU387 434.8375,434.83750,433.23750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2121,RU388 434.85,434.85000,433.25000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2122,RU389 434.8625,434.86250,433.26250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2123,RU390 434.875,434.87500,433.27500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2124,RU391 434.8875,434.88750,433.28750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2125,RU392 434.9,434.90000,433.30000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2126,RU393 434.9125,434.91250,433.31250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2127,RU394 434.925,434.92500,433.32500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2128,RU395 434.9375,434.93750,433.33750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2129,RU396 434.95,434.95000,433.35000,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2130,RU397 434.9625,434.96250,433.36250,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2131,RU398 434.975,434.97500,433.37500,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2132,RU399 434.9875,434.98750,433.38750,,NFM,,"IARU R1, input 1.6 MHz below"
+EU 70cm Rpt,2133,RU692 438.65,438.65000,431.05000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2134,RU693 438.6625,438.66250,431.06250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2135,RU694 438.675,438.67500,431.07500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2136,RU695 438.6875,438.68750,431.08750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2137,RU696 438.7,438.70000,431.10000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2138,RU697 438.7125,438.71250,431.11250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2139,RU698 438.725,438.72500,431.12500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2140,RU699 438.7375,438.73750,431.13750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2141,RU700 438.75,438.75000,431.15000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2142,RU701 438.7625,438.76250,431.16250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2143,RU702 438.775,438.77500,431.17500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2144,RU703 438.7875,438.78750,431.18750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2145,RU704 438.8,438.80000,431.20000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2146,RU705 438.8125,438.81250,431.21250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2147,RU706 438.825,438.82500,431.22500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2148,RU707 438.8375,438.83750,431.23750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2149,RU708 438.85,438.85000,431.25000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2150,RU709 438.8625,438.86250,431.26250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2151,RU710 438.875,438.87500,431.27500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2152,RU711 438.8875,438.88750,431.28750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2153,RU712 438.9,438.90000,431.30000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2154,RU713 438.9125,438.91250,431.31250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2155,RU714 438.925,438.92500,431.32500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2156,RU715 438.9375,438.93750,431.33750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2157,RU716 438.95,438.95000,431.35000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2158,RU717 438.9625,438.96250,431.36250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2159,RU718 438.975,438.97500,431.37500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2160,RU719 438.9875,438.98750,431.38750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2161,RU720 439.,439.00000,431.40000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2162,RU721 439.0125,439.01250,431.41250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2163,RU722 439.025,439.02500,431.42500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2164,RU723 439.0375,439.03750,431.43750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2165,RU724 439.05,439.05000,431.45000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2166,RU725 439.0625,439.06250,431.46250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2167,RU726 439.075,439.07500,431.47500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2168,RU727 439.0875,439.08750,431.48750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2169,RU728 439.1,439.10000,431.50000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2170,RU729 439.1125,439.11250,431.51250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2171,RU730 439.125,439.12500,431.52500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2172,RU731 439.1375,439.13750,431.53750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2173,RU732 439.15,439.15000,431.55000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2174,RU733 439.1625,439.16250,431.56250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2175,RU734 439.175,439.17500,431.57500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2176,RU735 439.1875,439.18750,431.58750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2177,RU736 439.2,439.20000,431.60000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2178,RU737 439.2125,439.21250,431.61250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2179,RU738 439.225,439.22500,431.62500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2180,RU739 439.2375,439.23750,431.63750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2181,RU740 439.25,439.25000,431.65000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2182,RU741 439.2625,439.26250,431.66250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2183,RU742 439.275,439.27500,431.67500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2184,RU743 439.2875,439.28750,431.68750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2185,RU744 439.3,439.30000,431.70000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2186,RU745 439.3125,439.31250,431.71250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2187,RU746 439.325,439.32500,431.72500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2188,RU747 439.3375,439.33750,431.73750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2189,RU748 439.35,439.35000,431.75000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2190,RU749 439.3625,439.36250,431.76250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2191,RU750 439.375,439.37500,431.77500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2192,RU751 439.3875,439.38750,431.78750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2193,RU752 439.4,439.40000,431.80000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2194,RU753 439.4125,439.41250,431.81250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2195,RU754 439.425,439.42500,431.82500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2196,RU755 439.4375,439.43750,431.83750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2197,RU756 439.45,439.45000,431.85000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2198,RU757 439.4625,439.46250,431.86250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2199,RU758 439.475,439.47500,431.87500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2200,RU759 439.4875,439.48750,431.88750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2201,RU760 439.5,439.50000,431.90000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2202,RU761 439.5125,439.51250,431.91250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2203,RU762 439.525,439.52500,431.92500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2204,RU763 439.5375,439.53750,431.93750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2205,RU764 439.55,439.55000,431.95000,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2206,RU765 439.5625,439.56250,431.96250,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2207,RU766 439.575,439.57500,431.97500,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2208,RU767 439.5875,439.58750,431.98750,,NFM,,"IARU R1 wide shift (DL, OE, HB), input 7.6 MHz below"
+EU 70cm Rpt,2209,RU002 430.025,430.02500,431.62500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2210,RU003 430.0375,430.03750,431.63750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2211,RU004 430.05,430.05000,431.65000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2212,RU005 430.0625,430.06250,431.66250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2213,RU006 430.075,430.07500,431.67500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2214,RU007 430.0875,430.08750,431.68750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2215,RU008 430.1,430.10000,431.70000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2216,RU009 430.1125,430.11250,431.71250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2217,RU010 430.125,430.12500,431.72500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2218,RU011 430.1375,430.13750,431.73750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2219,RU012 430.15,430.15000,431.75000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2220,RU013 430.1625,430.16250,431.76250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2221,RU014 430.175,430.17500,431.77500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2222,RU015 430.1875,430.18750,431.78750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2223,RU016 430.2,430.20000,431.80000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2224,RU017 430.2125,430.21250,431.81250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2225,RU018 430.225,430.22500,431.82500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2226,RU019 430.2375,430.23750,431.83750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2227,RU020 430.25,430.25000,431.85000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2228,RU021 430.2625,430.26250,431.86250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2229,RU022 430.275,430.27500,431.87500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2230,RU023 430.2875,430.28750,431.88750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2231,RU024 430.3,430.30000,431.90000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2232,RU025 430.3125,430.31250,431.91250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2233,RU026 430.325,430.32500,431.92500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2234,RU027 430.3375,430.33750,431.93750,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2235,RU028 430.35,430.35000,431.95000,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2236,RU029 430.3625,430.36250,431.96250,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+EU 70cm Rpt,2237,RU030 430.375,430.37500,431.97500,,NFM,,"France, Netherlands, Belgium; input 1.6 MHz above"
+UK 2m Rptrs,2251,2E0PEU Stoke-on-,145.57500,144.97500,103.5,NFM,,operational; IO83
+UK 2m Rptrs,2252,G3YPP Mundesley,144.56250,438.42500,94.8,NFM,,operational; JO02rv
+UK 2m Rptrs,2253,GB3AA Bristol,145.66250,145.06250,94.8,NFM,,operational; IO81ro
+UK 2m Rptrs,2254,GB3AE Ellington,145.63750,145.03750,118.8,NFM,,operational; IO95ff
+UK 2m Rptrs,2255,GB3AG Angus,145.72500,145.12500,94.8,NFM,,operational; IO86on
+UK 2m Rptrs,2256,GB3AL Amersham,145.73750,145.13750,77.0,NFM,,operational; IO91qp
+UK 2m Rptrs,2257,GB3AR Caernarfon,145.70000,145.10000,110.9,NFM,,operational; IO73vc
+UK 2m Rptrs,2258,GB3AS Langholm,145.60000,145.00000,77.0,NFM,,operational; IO85mc
+UK 2m Rptrs,2259,GB3AY Dalry,145.65000,145.05000,103.5,NFM,,operational; IO75or
+UK 2m Rptrs,2260,GB3BB Brecon,145.70000,145.10000,94.8,NFM,,operational; IO81
+UK 2m Rptrs,2261,GB3BC Pontypridd,145.75000,145.15000,94.8,NFM,,operational; IO81io
+UK 2m Rptrs,2262,GB3BF Bedford,145.78750,145.18750,77.0,NFM,,operational; IO92sd
+UK 2m Rptrs,2263,GB3BG Chulmleigh,145.75000,145.15000,118.8,NFM,,operational; IO80
+UK 2m Rptrs,2264,GB3BI Muir of Or,145.72500,145.12500,67.0,NFM,,operational; IO77rm
+UK 2m Rptrs,2265,GB3BM Rowley Reg,145.71250,145.11250,67.0,NFM,,operational; IO82
+UK 2m Rptrs,2266,GB3BT Berwick on,145.70000,145.10000,118.8,NFM,,operational; IO85wt
+UK 2m Rptrs,2267,GB3BX Cleobury N,145.67500,145.07500,103.5,NFM,,reduced output; IO82
+UK 2m Rptrs,2268,GB3CD Crook,145.68750,145.08750,118.8,NFM,,operational; IO94dr
+UK 2m Rptrs,2269,GB3CF Markfield,145.60000,145.00000,77.0,NFM,,operational; IO92iq
+UK 2m Rptrs,2270,GB3CG Gloucester,145.72500,145.12500,118.8,NFM,,operational; IO81vu
+UK 2m Rptrs,2271,GB3CO Corby,145.66250,145.06250,77.0,NFM,,operational; IO92qm
+UK 2m Rptrs,2272,GB3CP Fermanagh,145.73750,145.13750,110.9,NFM,,operational; IO64fi
+UK 2m Rptrs,2273,GB3CS Motherwell,145.75000,145.15000,103.5,NFM,,operational; IO85
+UK 2m Rptrs,2274,GB3CW Fareham,145.61250,145.01250,71.9,NFM,,operational; IO90
+UK 2m Rptrs,2275,GB3DA Danbury,145.72500,145.12500,110.9,NFM,,operational; JO01gr
+UK 2m Rptrs,2276,GB3DC Derby,145.68750,145.08750,71.9,NFM,,operational; IO92
+UK 2m Rptrs,2277,GB3DG Newton Ste,145.77500,145.17500,103.5,NFM,,operational; IO74uv
+UK 2m Rptrs,2278,GB3DN Stibb Cros,145.63750,145.03750,77.0,NFM,,operational; IO70uw
+UK 2m Rptrs,2279,GB3DR Weymouth,145.73750,145.13750,71.9,NFM,,operational; IO80sn
+UK 2m Rptrs,2280,GB3DU Duns,145.76250,145.16250,118.8,NFM,,operational; IO85
+UK 2m Rptrs,2281,GB3DY Hastings,145.61250,145.01250,103.5,NFM,,operational; JO00gu
+UK 2m Rptrs,2282,GB3EA Bury St Ed,145.68750,145.08750,110.9,NFM,,operational; JO02
+UK 2m Rptrs,2283,GB3EB Newhaven,145.78750,145.18750,88.5,NFM,,operational; JO00as
+UK 2m Rptrs,2284,GB3EH Banbury,145.68750,145.08750,67.0,NFM,,operational; IO92gc
+UK 2m Rptrs,2285,GB3EI Lochmaddy,145.61250,145.01250,88.5,NFM,,operational; IO67in
+UK 2m Rptrs,2286,GB3EM Cold Ashby,145.76250,145.16250,77.0,NFM,,operational; IO92lj
+UK 2m Rptrs,2287,GB3EV Dufton,145.70000,145.10000,77.0,NFM,,operational; IO84sq
+UK 2m Rptrs,2288,GB3EW Exeter,145.61250,145.01250,77.0,NFM,,operational; IO80
+UK 2m Rptrs,2289,GB3FA Sheffield,145.71250,145.11250,82.5,NFM,,operational; IO93hi
+UK 2m Rptrs,2290,GB3FE Stirling,145.66250,145.06250,103.5,NFM,,operational; IO86bc
+UK 2m Rptrs,2291,GB3FF Upper Larg,145.60000,145.00000,103.5,NFM,,operational; IO86
+UK 2m Rptrs,2292,GB3FG Carmarthen,145.71250,145.11250,94.8,NFM,,operational; IO71
+UK 2m Rptrs,2293,GB3FK Folkestone,145.75000,145.15000,103.5,NFM,,operational; JO01
+UK 2m Rptrs,2294,GB3FR Spilsby Li,145.77500,145.17500,71.9,NFM,,operational; JO03ae
+UK 2m Rptrs,2295,GB3FU Nottingham,145.75000,145.15000,71.9,NFM,,reduced output; IO92
+UK 2m Rptrs,2296,GB3GD Snaefell I,145.62500,145.02500,110.9,NFM,,operational; IO74sg
+UK 2m Rptrs,2297,GB3GJ St Helier,145.63750,145.03750,71.9,NFM,,operational; IN89we
+UK 2m Rptrs,2298,GB3GM Hollybush,145.62500,145.02500,67.0,NFM,,operational; IO82ta
+UK 2m Rptrs,2299,GB3HA Hexham,145.75000,145.15000,118.8,NFM,,operational; IO84
+UK 2m Rptrs,2300,GB3HG Thirsk,145.62500,145.02500,88.5,NFM,,operational; IO94jf
+UK 2m Rptrs,2301,GB3HH Buxton,145.70000,145.10000,71.9,NFM,,operational; IO93bf
+UK 2m Rptrs,2302,GB3HI Isle of Mu,145.70000,145.10000,103.5,NFM,,reduced output; IO76dk
+UK 2m Rptrs,2303,GB3HS Hull,145.65000,145.05000,88.5,NFM,,operational; IO93rs
+UK 2m Rptrs,2304,GB3HU Huddersfie,145.60000,145.00000,82.5,NFM,,operational; IO93bp
+UK 2m Rptrs,2305,GB3IG Stornoway,145.77500,145.17500,88.5,NFM,,operational; IO68qe
+UK 2m Rptrs,2306,GB3IK Rochester,145.76250,145.16250,103.5,NFM,,operational; JO01fj
+UK 2m Rptrs,2307,GB3IN Tansley nr,145.63750,145.03750,71.9,NFM,,operational; IO93gc
+UK 2m Rptrs,2308,GB3IR Richmond,145.76250,145.16250,88.5,NFM,,operational; IO94dj
+UK 2m Rptrs,2309,GB3JB Mere Wilts,145.78750,145.18750,103.5,NFM,,operational; IO81vc
+UK 2m Rptrs,2310,GB3JD Boughton A,145.60000,145.00000,103.5,NFM,,operational; JO01ke
+UK 2m Rptrs,2311,GB3JL Liskeard,145.78750,145.18750,77.0,NFM,,operational; IO70sm
+UK 2m Rptrs,2312,GB3KD Kiddermins,145.78750,145.18750,118.8,NFM,,operational; IO82
+UK 2m Rptrs,2313,GB3KE Glasgow,145.68750,145.08750,103.5,NFM,,operational; IO75uv
+UK 2m Rptrs,2314,GB3KI Herne Bay,145.66250,145.06250,103.5,NFM,,operational; JO01ni
+UK 2m Rptrs,2315,GB3KS Dover,145.62500,145.02500,103.5,NFM,,operational; JO01pa
+UK 2m Rptrs,2316,GB3KY Kings Lynn,145.71250,145.11250,94.8,NFM,,operational; JO02fs
+UK 2m Rptrs,2317,GB3LB Lauder,145.78750,145.18750,118.8,NFM,,operational; IO85
+UK 2m Rptrs,2318,GB3LD Lancaster,145.67500,145.07500,110.9,NFM,,operational; IO84oa
+UK 2m Rptrs,2319,GB3LM Lincoln,145.72500,145.12500,71.9,NFM,,operational; IO93rf
+UK 2m Rptrs,2320,GB3LU Lerwick,145.67500,145.07500,77.0,NFM,,operational; IP90jd
+UK 2m Rptrs,2321,GB3LY Limavady,145.60000,145.00000,110.9,NFM,,operational; IO65nc
+UK 2m Rptrs,2322,GB3LZ Winkleigh,145.66250,145.06250,77.0,NFM,,operational; IO80au
+UK 2m Rptrs,2323,GB3MH East Grins,145.62500,145.02500,88.5,NFM,,operational; IO91wc
+UK 2m Rptrs,2324,GB3MN Disley,145.65000,145.05000,82.5,NFM,,reduced output; IO83xh
+UK 2m Rptrs,2325,GB3MP Prestatyn,145.75000,145.15000,110.9,NFM,,operational; IO83
+UK 2m Rptrs,2326,GB3MT Magherafel,145.65000,145.05000,110.9,NFM,,operational; IO64qs
+UK 2m Rptrs,2327,GB3MX Maryport,145.63750,145.03750,77.0,NFM,,operational; IO84gq
+UK 2m Rptrs,2328,GB3NB Norwich,145.62500,145.02500,94.8,NFM,,operational; JO02pn
+UK 2m Rptrs,2329,GB3NC Roche,145.72500,145.12500,77.0,NFM,,operational; IO70oj
+UK 2m Rptrs,2330,GB3NE Newbury,145.76250,145.16250,118.8,NFM,,operational; IO91hj
+UK 2m Rptrs,2331,GB3NF Nottingham,145.62500,145.02500,77.0,NFM,,operational; IO92
+UK 2m Rptrs,2332,GB3NI Belfast N.,145.72500,145.12500,110.9,NFM,,operational; IO74co
+UK 2m Rptrs,2333,GB3NL North Lond,145.77500,145.17500,82.5,NFM,,operational; IO91xp
+UK 2m Rptrs,2334,GB3NX Near Holsw,145.73750,145.13750,77.0,NFM,,operational; IO70
+UK 2m Rptrs,2335,GB3OA Southport,145.61250,145.01250,82.5,NFM,,operational; IO83lp
+UK 2m Rptrs,2336,GB3OC Kirkwall,145.65000,145.05000,77.0,NFM,,operational; IO88lx
+UK 2m Rptrs,2337,GB3OG Nebo,145.78750,145.18750,110.9,NFM,,operational; IO83
+UK 2m Rptrs,2338,GB3PA Paisley,145.62500,145.02500,103.5,NFM,,operational; IO75
+UK 2m Rptrs,2339,GB3PB Poole,145.62500,145.02500,71.9,NFM,,operational; IO90ar
+UK 2m Rptrs,2340,GB3PE Peterborou,145.67500,145.07500,94.8,NFM,,operational; IO92tl
+UK 2m Rptrs,2341,GB3PH Aberystwyt,145.66250,145.06250,118.8,NFM,,operational; IO72xk
+UK 2m Rptrs,2342,GB3PI Royston,145.75000,145.15000,77.0,NFM,,operational; IO92xa
+UK 2m Rptrs,2343,GB3PL Plympton,145.76250,145.16250,77.0,NFM,,operational; IO70xj
+UK 2m Rptrs,2344,GB3PO Ipswich,145.65000,145.05000,110.9,NFM,,operational; JO02ob
+UK 2m Rptrs,2345,GB3PR Perth,145.67500,145.07500,94.8,NFM,,operational; IO86gi
+UK 2m Rptrs,2346,GB3PW Newtown,145.77500,145.17500,103.5,NFM,,operational; IO82hl
+UK 2m Rptrs,2347,GB3RD Reading,145.67500,145.07500,118.8,NFM,,operational; IO91jm
+UK 2m Rptrs,2348,GB3RF Accrington,145.77500,145.17500,82.5,NFM,,operational; IO83tr
+UK 2m Rptrs,2349,GB3RP Skelmersda,145.76250,145.16250,103.5,NFM,,operational; IO83
+UK 2m Rptrs,2350,GB3RT Richmond,145.73750,145.13750,118.8,NFM,,operational; IO94ck
+UK 2m Rptrs,2351,GB3RV Haslingden,145.73750,145.13750,82.5,NFM,,operational; IO83uq
+UK 2m Rptrs,2352,GB3RW Worthing,145.60000,145.00000,88.5,NFM,,operational; IO90
+UK 2m Rptrs,2353,GB3SB Selkirk,145.65000,145.05000,118.8,NFM,,operational; IO85
+UK 2m Rptrs,2354,GB3SH Southampto,145.66250,145.06250,71.9,NFM,,reduced output; IO90iv
+UK 2m Rptrs,2355,GB3SJ Northwich,145.68750,145.08750,103.5,NFM,,operational; IO83rf
+UK 2m Rptrs,2356,GB3SN Alton,145.72500,145.12500,71.9,NFM,,operational; IO91lc
+UK 2m Rptrs,2357,GB3SS Elgin Mora,145.60000,145.00000,67.0,NFM,,operational; IO87
+UK 2m Rptrs,2358,GB3SV Stafford,145.61250,145.01250,94.8,NFM,,operational; IO82ws
+UK 2m Rptrs,2359,GB3SW Sidmouth,145.71250,145.11250,77.0,NFM,,operational; IO80jr
+UK 2m Rptrs,2360,GB3TE Clacton on,145.77500,145.17500,67.0,NFM,,operational; JO01ot
+UK 2m Rptrs,2361,GB3TP Shipley,145.72500,145.12500,82.5,NFM,,operational; IO93ct
+UK 2m Rptrs,2362,GB3TR Torquay,145.65000,145.05000,94.8,NFM,,operational; IO80fm
+UK 2m Rptrs,2363,GB3TY Guildford,145.57500,144.97500,88.5,NFM,,operational; IO91qf
+UK 2m Rptrs,2364,GB3VA Brill,145.70000,145.10000,118.8,NFM,,operational; IO91lt
+UK 2m Rptrs,2365,GB3VM Tenbury We,145.61250,145.01250,103.5,NFM,,operational; IO82qj
+UK 2m Rptrs,2366,GB3VO Wrexham,145.63750,145.03750,110.9,NFM,,operational; IO83la
+UK 2m Rptrs,2367,GB3WD Ivybridge,145.70000,145.10000,77.0,NFM,,operational; IO80
+UK 2m Rptrs,2368,GB3WH Swindon,145.65000,145.05000,118.8,NFM,,operational; IO91em
+UK 2m Rptrs,2369,GB3WK Leamington,145.77500,145.17500,67.0,NFM,,operational; IO92fh
+UK 2m Rptrs,2370,GB3WR Cheddar,145.60000,145.00000,94.8,NFM,,operational; IO81ph
+UK 2m Rptrs,2371,GB3WS Horsham,145.75000,145.15000,88.5,NFM,,operational; IO91wb
+UK 2m Rptrs,2372,GB3WT Omagh,145.77500,145.17500,110.9,NFM,,operational; IO64jq
+UK 2m Rptrs,2373,GB3WW Port Talbo,145.77500,145.17500,94.8,NFM,,operational; IO81cp
+UK 2m Rptrs,2374,GB3XP Morden,145.68750,145.08750,82.5,NFM,,operational; IO91vj
+UK 2m Rptrs,2375,GB3YA Cwmbran,145.71250,145.11250,94.8,NFM,,operational; IO81lp
+UK 2m Rptrs,2376,GB3YC Driffield,145.75000,145.15000,88.5,NFM,,operational; IO94sc
+UK 2m Rptrs,2377,GB3YM Birmingham,145.73750,145.13750,67.0,NFM,,operational; IO92bl
+UK 2m Rptrs,2378,GB3YW Wakefield,145.78750,145.18750,82.5,NFM,,operational; IO93ep
+UK 2m Rptrs,2379,GB3ZA Hereford,145.73750,145.13750,118.8,NFM,,operational; IO82pb
+UK 2m Rptrs,2380,GB7CG Woburn San,145.71250,145.11250,77.0,NFM,,operational; IO92qa
+UK 2m Rptrs,2381,GB7CM Milton Abb,145.70000,145.10000,71.9,NFM,,operational; IO80ut
+UK 2m Rptrs,2382,GB7ER Exeter,145.77500,145.17500,77.0,NFM,,operational; IO80gr
+UK 2m Rptrs,2383,GB7FR Barnham,145.71250,145.11250,88.5,NFM,,operational; IO90
+UK 2m Rptrs,2384,GB7HQ Huthwaite,145.66250,145.06250,71.9,NFM,,operational; IO93
+UK 2m Rptrs,2385,GB7HV Haytor Val,145.67500,145.07500,67.0,NFM,,operational; IO80dn
+UK 2m Rptrs,2386,GB7IC-C Herne Ba,145.66250,145.06250,103.5,NFM,,operational; JO01ni
+UK 2m Rptrs,2387,GB7KB Heathfield,145.65000,145.05000,88.5,NFM,,operational; JO00cx
+UK 2m Rptrs,2388,GB7LV Broxburn,145.61250,145.01250,94.8,NFM,,operational; IO85gw
+UK 2m Rptrs,2389,GB7MX Tiverton,145.57500,144.97500,77.0,NFM,,operational; IO80
+UK 2m Rptrs,2390,GB7PP Hailsham,145.77500,145.17500,103.5,NFM,,operational; JO00du
+UK 2m Rptrs,2391,GB7RW Whitby,145.60000,145.00000,88.5,NFM,,operational; IO94so
+UK 2m Rptrs,2392,GB7TE Clacton on,145.77500,145.17500,67.0,NFM,,operational; JO01ot
+UK 2m Rptrs,2393,GB7VR Harpenden,145.61250,145.01250,82.5,NFM,,operational; IO91tu
+UK 2m Rptrs,2394,GB7YL Lowestoft,145.78750,145.18750,94.8,NFM,,operational; JO02ul
+UK 2m Rptrs,2395,M0ZAH Scole,145.60000,145.00000,94.8,NFM,,operational; JO02ni
+UK 2m Rptrs,2396,MB5TH Thainstone,145.73750,145.13750,69.3,NFM,,operational; IO87tg
+UK 2m Rptrs,2397,GB3IV Portstewar,145.68750,145.08750,110.9,NFM,,no position
+UK 70cm Rptrs 1,2401,G1YFF Haverhill,433.20000,434.80000,210.7,NFM,,operational; JO02
+UK 70cm Rptrs 1,2402,G4EBD Poole,430.83750,438.43750,71.9,NFM,,operational; IO90ar
+UK 70cm Rptrs 1,2403,G4IPE Scunthorpe,430.91250,438.51250,77.0,NFM,,operational; IO93pp
+UK 70cm Rptrs 1,2404,G4WTV Worthing,438.38750,430.78750,88.5,NFM,,operational; IO90st
+UK 70cm Rptrs 1,2405,GB3AB Sheffield,433.37500,434.97500,82.5,NFM,,operational; IO93fk
+UK 70cm Rptrs 1,2406,GB3AC Bristol,430.97500,438.57500,94.8,NFM,,operational; IO81rl
+UK 70cm Rptrs 1,2407,GB3AD Hawick,438.38750,430.78750,118.8,NFM,,operational; IO85
+UK 70cm Rptrs 1,2408,GB3AF St Ives,433.13750,438.13750,94.8,NFM,,operational; IO92wi
+UK 70cm Rptrs 1,2409,GB3AH East Dereh,433.27500,434.87500,94.8,NFM,,operational; JO02kp
+UK 70cm Rptrs 1,2410,GB3AN Amlwch,433.20000,434.80000,110.9,NFM,,operational; IO73uj
+UK 70cm Rptrs 1,2411,GB3AO Aboyne,430.97500,438.57500,67.0,NFM,,operational; IO87
+UK 70cm Rptrs 1,2412,GB3AU Amersham,433.17500,434.77500,82.5,NFM,,operational; IO91qp
+UK 70cm Rptrs 1,2413,GB3AV Aylesbury,433.05000,434.65000,118.8,NFM,,operational; IO91ot
+UK 70cm Rptrs 1,2414,GB3BA Basingstok,433.32500,438.32500,71.9,NFM,,operational; IO91
+UK 70cm Rptrs 1,2415,GB3BD Banbury,430.81250,438.41250,71.9,NFM,,operational; IO92ib
+UK 70cm Rptrs 1,2416,GB3BE Duns,430.86250,438.46250,118.8,NFM,,operational; IO85
+UK 70cm Rptrs 1,2417,GB3BK Bromley,430.90000,438.50000,103.5,NFM,,operational; JO01ak
+UK 70cm Rptrs 1,2418,GB3BL Bedford,430.87500,438.47500,77.0,NFM,,operational; IO92sd
+UK 70cm Rptrs 1,2419,GB3BN Bracknell,433.00000,434.60000,118.8,NFM,,operational; IO91oj
+UK 70cm Rptrs 1,2420,GB3BP Hemel Hemp,430.96250,438.56250,82.5,NFM,,operational; IO91sr
+UK 70cm Rptrs 1,2421,GB3BR Hove,430.81250,438.41250,88.5,NFM,,operational; IO90
+UK 70cm Rptrs 1,2422,GB3BS Bristol,430.85000,438.45000,118.8,NFM,,operational; IO81tk
+UK 70cm Rptrs 1,2423,GB3BU Bude,430.96250,438.56250,77.0,NFM,,operational; IO70rt
+UK 70cm Rptrs 1,2424,GB3BV Hemel Hemp,433.02500,434.62500,82.5,NFM,,operational; IO91sr
+UK 70cm Rptrs 1,2425,GB3BW Wakefield,430.81250,438.41250,88.5,NFM,,operational; IO93ho
+UK 70cm Rptrs 1,2426,GB3BY Preston,430.97500,438.57500,82.5,NFM,,operational; IO83
+UK 70cm Rptrs 1,2427,GB3BZ Braintree,430.85000,438.45000,110.9,NFM,,operational; JO01gw
+UK 70cm Rptrs 1,2428,GB3CA Carlisle,433.32500,434.92500,77.0,NFM,,operational; IO84ot
+UK 70cm Rptrs 1,2429,GB3CC Chichester,430.95000,438.55000,88.5,NFM,,operational; IO90
+UK 70cm Rptrs 1,2430,GB3CE Colchester,433.35000,434.95000,67.0,NFM,,operational; JO01kv
+UK 70cm Rptrs 1,2431,GB3CI Corby,430.82500,438.42500,77.0,NFM,,operational; IO92qm
+UK 70cm Rptrs 1,2432,GB3CL Clacton,433.22500,434.82500,67.0,NFM,,operational; JO01ot
+UK 70cm Rptrs 1,2433,GB3CM Carmarthen,430.86250,438.46250,94.8,NFM,,operational; IO71vw
+UK 70cm Rptrs 1,2434,GB3CR Caergwrle,433.15000,434.75000,110.9,NFM,,operational; IO83
+UK 70cm Rptrs 1,2435,GB3CU Dearham,438.38750,430.78750,77.0,NFM,,operational; IO84gq
+UK 70cm Rptrs 1,2436,GB3CV Coventry,439.36250,430.36250,67.0,NFM,,operational; IO92fj
+UK 70cm Rptrs 1,2437,GB3CY York,430.86250,438.46250,88.5,NFM,,operational; IO93kw
+UK 70cm Rptrs 1,2438,GB3DD Dundee,433.25000,434.85000,94.8,NFM,,operational; IO86mm
+UK 70cm Rptrs 1,2439,GB3DE Ipswich,433.17500,434.77500,110.9,NFM,,operational; JO02nf
+UK 70cm Rptrs 1,2440,GB3DF Upper Denb,439.62500,430.62500,82.5,NFM,,operational; IO93
+UK 70cm Rptrs 1,2441,GB3DI Didcot,433.15000,434.75000,118.8,NFM,,operational; IO91
+UK 70cm Rptrs 1,2442,GB3DJ Spondon,433.23750,438.23750,88.5,NFM,,operational; IO92hw
+UK 70cm Rptrs 1,2443,GB3DM Dumbarton,430.92500,438.52500,103.5,NFM,,operational; IO75qx
+UK 70cm Rptrs 1,2444,GB3DP Deeping St,439.42500,430.42500,88.5,NFM,,operational; IO92uq
+UK 70cm Rptrs 1,2445,GB3DQ Polperro,430.97500,438.57500,77.0,NFM,,operational; IO70ri
+UK 70cm Rptrs 1,2446,GB3DS Worksop,433.32500,434.92500,71.9,NFM,,operational; IO93kh
+UK 70cm Rptrs 1,2447,GB3DT Blandford,433.00000,434.60000,71.9,NFM,,operational; IO80wu
+UK 70cm Rptrs 1,2448,GB3DX Derry/Lond,433.30000,434.90000,110.9,NFM,,operational; IO65ha
+UK 70cm Rptrs 1,2449,GB3DZ Derby,430.98750,438.58750,71.9,NFM,,operational; IO92
+UK 70cm Rptrs 1,2450,GB3EC Warrington,433.10000,438.10000,82.5,NFM,,operational; IO83ql
+UK 70cm Rptrs 1,2451,GB3ED Edinburgh,430.88750,438.48750,94.8,NFM,,operational; IO85jw
+UK 70cm Rptrs 1,2452,GB3EE Mansfield,433.30000,434.90000,71.9,NFM,,operational; IO93
+UK 70cm Rptrs 1,2453,GB3EG Wigan,430.91250,438.51250,82.5,NFM,,operational; IO83qn
+UK 70cm Rptrs 1,2454,GB3EK Margate,430.88750,438.48750,103.5,NFM,,operational; JO01qj
+UK 70cm Rptrs 1,2455,GB3EL Ely,430.83750,438.43750,156.7,NFM,,reduced output; JO02
+UK 70cm Rptrs 1,2456,GB3ER Danbury,433.07500,434.67500,110.9,NFM,,operational; JO01gr
+UK 70cm Rptrs 1,2457,GB3EU Diss,439.42500,430.42500,110.9,NFM,,operational; JO02ni
+UK 70cm Rptrs 1,2458,GB3EX Silverton,430.95000,438.55000,77.0,NFM,,operational; IO80gt
+UK 70cm Rptrs 1,2459,GB3EZ Haverhill,430.97500,438.57500,110.9,NFM,,operational; JO02
+UK 70cm Rptrs 1,2460,GB3FC Blackpool,430.85000,438.45000,82.5,NFM,,operational; IO83lu
+UK 70cm Rptrs 1,2461,GB3FI Cheddar,430.92500,438.52500,77.0,NFM,,operational; IO81oh
+UK 70cm Rptrs 1,2462,GB3FN Farnham,433.37500,434.97500,82.5,NFM,,operational; IO91of
+UK 70cm Rptrs 1,2463,GB3FO Blackpool,430.25000,439.25000,82.5,NFM,,operational; IO83lt
+UK 70cm Rptrs 1,2464,GB3GF Guildford,433.30000,434.90000,88.5,NFM,,operational; IO91rf
+UK 70cm Rptrs 1,2465,GB3GH Gloucester,433.12500,434.72500,118.8,NFM,,operational; IO81
+UK 70cm Rptrs 1,2466,GB3GL Glasgow,430.90000,438.50000,103.5,NFM,,operational; IO75wu
+UK 70cm Rptrs 1,2467,GB3GR Grantham,430.85000,438.45000,71.9,NFM,,operational; IO92qv
+UK 70cm Rptrs 1,2468,GB3GT Grimsby,430.87500,438.47500,71.9,NFM,,operational; IO93wn
+UK 70cm Rptrs 1,2469,GB3GU Guernsey,433.32500,434.92500,71.9,NFM,,operational; IN89rk
+UK 70cm Rptrs 1,2470,GB3GY Great Yarm,430.83750,438.43750,94.8,NFM,,operational; JO02uo
+UK 70cm Rptrs 1,2471,GB3HB Roche,433.37500,434.97500,77.0,NFM,,operational; IO70oj
+UK 70cm Rptrs 1,2472,GB3HC Harlow,430.88750,438.48750,82.5,NFM,,operational; JO01bs
+UK 70cm Rptrs 1,2473,GB3HD Huddersfie,433.22500,434.82500,82.5,NFM,,operational; IO93bp
+UK 70cm Rptrs 1,2474,GB3HE Hastings,430.92500,438.52500,103.5,NFM,,operational; JO00hv
+UK 70cm Rptrs 1,2475,GB3HF Doncaster,430.97500,438.57500,77.0,NFM,,operational; IO93km
+UK 70cm Rptrs 1,2476,GB3HJ Harrogate,433.02500,434.62500,118.8,NFM,,operational; IO94eb
+UK 70cm Rptrs 1,2477,GB3HK Selkirk,433.05000,434.65000,118.8,NFM,,operational; IO85
+UK 70cm Rptrs 1,2478,GB3HN Ludlow,439.60000,430.60000,103.5,NFM,,operational; IO82
+UK 70cm Rptrs 1,2479,GB3HO Horsham,430.88750,438.48750,88.5,NFM,,operational; IO91tb
+UK 70cm Rptrs 1,2480,GB3HP Hooton Wir,439.32500,430.32500,67.0,NFM,,operational; IO83mh
+UK 70cm Rptrs 1,2481,GB3HR Harrow,433.35000,434.95000,82.5,NFM,,operational; IO91to
+UK 70cm Rptrs 1,2482,GB3HT Hinckley,433.27500,434.87500,77.0,NFM,,operational; IO92hn
+UK 70cm Rptrs 1,2483,GB3HW Gidea Park,433.32500,434.92500,110.9,NFM,,operational; JO01cn
+UK 70cm Rptrs 1,2484,GB3HY Haywards H,430.90000,438.50000,88.5,NFM,,operational; IO90wx
+UK 70cm Rptrs 1,2485,GB3IC Wolverhamp,433.12500,434.72500,67.0,NFM,,operational; IO82wn
+UK 70cm Rptrs 1,2486,GB3IE Eaton Soco,439.33750,430.33750,77.0,NFM,,operational; IO92uf
+UK 70cm Rptrs 1,2487,GB3IH Ipswich,439.72500,430.72500,110.9,NFM,,operational; JO02ob
+UK 70cm Rptrs 1,2488,GB3II Eye,439.32500,430.32500,110.9,NFM,,operational; JO02nh
+UK 70cm Rptrs 1,2489,GB3IM-C Douglas,430.82500,438.42500,110.9,NFM,,operational; IO74sd
+UK 70cm Rptrs 1,2490,GB3IM-P Peel IOM,430.87500,438.47500,110.9,NFM,,operational; IO74pf
+UK 70cm Rptrs 1,2491,GB3IM-R Ramsey I,430.82500,438.42500,71.9,NFM,,operational; IO74ti
+UK 70cm Rptrs 1,2492,GB3IM-S Douglas,433.12500,434.72500,110.9,NFM,,operational; IO74sg
+UK 70cm Rptrs 1,2493,GB3IP Long Ashto,430.87500,438.47500,118.8,NFM,,operational; IO81
+UK 70cm Rptrs 1,2494,GB3IS Isle of So,430.88750,438.48750,94.8,NFM,,operational; IO67hc
+UK 70cm Rptrs 1,2495,GB3IW Newport,433.22500,434.82500,71.9,NFM,,operational; IO90iq
+UK 70cm Rptrs 1,2496,GB3JG Weymouth,439.77500,430.77500,71.9,NFM,,operational; IO80so
+UK 70cm Rptrs 1,2497,GB3JH Tiverton,430.86250,438.46250,77.0,NFM,,operational; IO81ea
+UK 70cm Rptrs 1,2498,GB3JR Alfreton,430.97500,438.57500,71.9,NFM,,operational; IO93hb
+UK 70cm Rptrs 1,2499,GB3JZ Eastleigh,430.91250,438.51250,71.9,NFM,,operational; IO90hx
+UK 70cm Rptrs 1,2500,GB3KA Kiddermins,430.88750,438.48750,118.8,NFM,,reduced output; IO82
+UK 70cm Rptrs 1,2501,GB3KC Stourbridg,430.90000,438.50000,67.0,NFM,,operational; IO82
+UK 70cm Rptrs 1,2502,GB3KH Chatham,433.37500,438.37500,103.5,NFM,,operational; JO01gj
+UK 70cm Rptrs 1,2503,GB3KK Ballycastl,430.97500,438.57500,110.9,NFM,,operational; IO65ve
+UK 70cm Rptrs 1,2504,GB3KL Kings Lynn,433.10000,434.70000,94.8,NFM,,operational; JO02fr
+UK 70cm Rptrs 1,2505,GB3KP Helston,430.83750,438.43750,77.0,NFM,,operational; IO70jb
+UK 70cm Rptrs 1,2506,GB3KR Stourport,430.81250,438.41250,118.8,NFM,,operational; IO82ui
+UK 70cm Rptrs 1,2507,GB3KT Keighley,430.85000,438.45000,74.4,NFM,,operational; IO93au
+UK 70cm Rptrs 1,2508,GB3KV Kilsyth,430.97500,438.57500,103.5,NFM,,operational; IO75xx
+UK 70cm Rptrs 1,2509,GB3KW Glasgow,430.82500,438.42500,103.5,NFM,,operational; IO75uv
+UK 70cm Rptrs 1,2510,GB3LC Louth,430.93750,438.53750,71.9,NFM,,operational; IO93wh
+UK 70cm Rptrs 1,2511,GB3LE Markfield,433.10000,434.70000,77.0,NFM,,operational; IO92iq
+UK 70cm Rptrs 1,2512,GB3LG Stratford,430.98750,438.58750,82.5,NFM,,operational; JO01am
+UK 70cm Rptrs 1,2513,GB3LH Shrewsbury,433.37500,434.97500,103.5,NFM,,operational; IO82op
+UK 70cm Rptrs 1,2514,GB3LI Liverpool,433.25000,434.85000,82.5,NFM,,operational; IO83ll
+UK 70cm Rptrs 1,2515,GB3LL Llangollen,433.00000,434.60000,94.8,NFM,,operational; IO82
+UK 70cm Rptrs 1,2516,GB3LN Coalville,430.92500,438.52500,118.8,NFM,,operational; IO92iq
+UK 70cm Rptrs 1,2517,GB3LP Halewood,439.35000,430.35000,82.5,NFM,,operational; IO83
+UK 70cm Rptrs 1,2518,GB3LR Newhaven,430.86250,438.46250,88.5,NFM,,operational; JO00as
+UK 70cm Rptrs 1,2519,GB3LS Lincoln,433.05000,434.65000,71.9,NFM,,operational; IO93rf
+UK 70cm Rptrs 1,2520,GB3LT Luton,433.25000,434.85000,77.0,NFM,,operational; IO91sv
+UK 70cm Rptrs 1,2521,GB3LV North Lond,430.86250,438.46250,82.5,NFM,,operational; IO91xp
+UK 70cm Rptrs 1,2522,GB3LW Lancaster,439.37500,430.37500,110.9,NFM,,operational; IO84oa
+UK 70cm Rptrs 1,2523,GB3MB Merthyr,433.37500,434.97500,94.8,NFM,,operational; IO81hr
+UK 70cm Rptrs 1,2524,GB3MC Leasowe,439.33750,430.33750,110.9,NFM,,operational; IO83kj
+UK 70cm Rptrs 1,2525,GB3MD Crediton,430.85000,438.45000,77.0,NFM,,operational; IO80
+UK 70cm Rptrs 1,2526,GB3ME Rugby,433.15000,434.75000,67.0,NFM,,operational; IO92jj
+UK 70cm Rptrs 1,2527,GB3MG Pontypridd,430.90000,438.50000,94.8,NFM,,operational; IO81kp
+UK 70cm Rptrs 1,2528,GB3MK Milton Key,433.00000,434.60000,77.0,NFM,,operational; IO92ob
+UK 70cm Rptrs 1,2529,GB3ML Staines up,430.91250,438.51250,103.5,NFM,,operational; IO91rk
+UK 70cm Rptrs 1,2530,GB3MO Morecambe,438.38750,430.78750,110.9,NFM,,operational; IO84
+UK 70cm Rptrs 1,2531,GB3MR Stockport,433.35000,434.95000,82.5,NFM,,operational; IO83xh
+UK 70cm Rptrs 1,2532,GB3MS Ledbury,433.00000,434.60000,67.0,NFM,,operational; IO82ta
+UK 70cm Rptrs 1,2533,GB3MU Woburn San,439.35000,430.35000,77.0,NFM,,operational; IO92qa
+UK 70cm Rptrs 1,2534,GB3MW Leamington,433.25000,434.85000,67.0,NFM,,operational; IO92fh
+UK 70cm Rptrs 1,2535,GB3MY Atherton,433.27500,434.87500,82.5,NFM,,operational; IO83sm
+UK 70cm Rptrs 1,2536,GB3NH Northampto,430.95000,438.55000,77.0,NFM,,operational; IO92nf
+UK 70cm Rptrs 1,2537,GB3NM Nottingham,433.17500,434.77500,71.9,NFM,,operational; IO92
+UK 70cm Rptrs 1,2538,GB3NN Wells Norf,433.05000,434.65000,94.8,NFM,,operational; JO02jv
+UK 70cm Rptrs 1,2539,GB3NP Towcester,430.88750,438.48750,77.0,NFM,,operational; IO92ld
+UK 70cm Rptrs 1,2540,GB3NR Norwich,433.00000,434.60000,94.8,NFM,,operational; JO02pp
+UK 70cm Rptrs 1,2541,GB3NS Banstead,439.67500,430.67500,82.5,NFM,,operational; IO91
+UK 70cm Rptrs 1,2542,GB3NY Hull,430.83750,438.43750,67.0,NFM,,operational; IO93rs
+UK 70cm Rptrs 1,2543,GB3OF Lulworth,430.96250,438.56250,71.9,NFM,,operational; IO80vp
+UK 70cm Rptrs 1,2544,GB3OH Linlithgow,430.95000,438.55000,94.8,NFM,,operational; IO85ex
+UK 70cm Rptrs 1,2545,GB3OM Omagh,430.95000,438.55000,110.9,NFM,,operational; IO64jq
+UK 70cm Rptrs 1,2546,GB3OP Portsmouth,439.37500,430.37500,71.9,NFM,,operational; IO90
+UK 70cm Rptrs 1,2547,GB3OR Colwyn Bay,430.83750,438.43750,103.5,NFM,,operational; IO83df
+UK 70cm Rptrs 1,2548,GB3OV Graveley,439.37500,430.37500,94.8,NFM,,operational; IO92vg
+UK 70cm Rptrs 1,2549,GB3OY Buckhurst,430.95000,438.55000,82.5,NFM,,operational; JO01ao
+UK 70cm Rptrs 1,2550,GB3PC Farnboroug,430.28750,439.28750,118.8,NFM,,operational; IO81
+UK 70cm Rptrs 1,2551,GB3PD Weymouth,430.85000,438.45000,71.9,NFM,,operational; IO80sn
+UK 70cm Rptrs 2,2601,GB3PF Accrington,430.92500,438.52500,94.8,NFM,,operational; IO83tr
+UK 70cm Rptrs 2,2602,GB3PM Sheffield,430.90000,438.50000,71.9,NFM,,operational; IO93
+UK 70cm Rptrs 2,2603,GB3PN Blackpool,430.95000,438.55000,82.5,NFM,,operational; IO83mr
+UK 70cm Rptrs 2,2604,GB3PP Preston,433.37500,434.97500,82.5,NFM,,operational; IO83
+UK 70cm Rptrs 2,2605,GB3PT Prescot,430.86250,438.46250,94.8,NFM,,operational; IO83
+UK 70cm Rptrs 2,2606,GB3PU Perth,433.00000,434.60000,94.8,NFM,,operational; IO86gi
+UK 70cm Rptrs 2,2607,GB3PY Cambridge,430.90000,438.50000,77.0,NFM,,operational; JO02af
+UK 70cm Rptrs 2,2608,GB3PZ Dukinfield,430.90000,438.50000,82.5,NFM,,operational; IO83wl
+UK 70cm Rptrs 2,2609,GB3RB Bolsover,433.20000,434.80000,71.9,NFM,,operational; IO93if
+UK 70cm Rptrs 2,2610,GB3RE Maidstone,433.27500,434.87500,103.5,NFM,,operational; JO01hh
+UK 70cm Rptrs 2,2611,GB3RH Axminster,430.90000,438.50000,94.8,NFM,,operational; IO80ms
+UK 70cm Rptrs 2,2612,GB3RK Belfast,438.38750,430.78750,88.5,NFM,,operational; IO74an
+UK 70cm Rptrs 2,2613,GB3RL Rustington,430.83750,438.43750,88.5,NFM,,operational; IO90rt
+UK 70cm Rptrs 2,2614,GB3RO Haslingden,430.82500,438.42500,82.5,NFM,,operational; IO83uq
+UK 70cm Rptrs 2,2615,GB3RR Rowley Reg,430.85000,438.45000,67.0,NFM,,operational; IO82
+UK 70cm Rptrs 2,2616,GB3RU Reading,433.27500,434.87500,118.8,NFM,,operational; IO91jm
+UK 70cm Rptrs 2,2617,GB3RX Prescot,430.81250,438.41250,77.0,NFM,,operational; IO83
+UK 70cm Rptrs 2,2618,GB3RY Shipham,430.98750,438.58750,77.0,NFM,,operational; IO81
+UK 70cm Rptrs 2,2619,GB3SA Swansea,430.87500,438.47500,94.8,NFM,,operational; IO81ap
+UK 70cm Rptrs 2,2620,GB3SC Burton-upo,430.86250,438.46250,67.0,NFM,,operational; IO92es
+UK 70cm Rptrs 2,2621,GB3SD Weymouth,433.35000,434.95000,71.9,NFM,,operational; IO80sq
+UK 70cm Rptrs 2,2622,GB3SG Stroud,430.91250,438.51250,118.8,NFM,,operational; IO81
+UK 70cm Rptrs 2,2623,GB3SK Canterbury,433.15000,434.75000,103.5,NFM,,operational; JO01mh
+UK 70cm Rptrs 2,2624,GB3SM Stoke on T,433.32500,434.92500,103.5,NFM,,operational; IO93ba
+UK 70cm Rptrs 2,2625,GB3SP Pembroke,433.10000,434.70000,94.8,NFM,,operational; IO71nq
+UK 70cm Rptrs 2,2626,GB3SR Skegness,430.91250,438.51250,71.9,NFM,,operational; JO03cb
+UK 70cm Rptrs 2,2627,GB3ST Stoke on T,433.22500,434.82500,103.5,NFM,,operational; IO83
+UK 70cm Rptrs 2,2628,GB3SU Southampto,433.20000,434.80000,71.9,NFM,,operational; IO90iv
+UK 70cm Rptrs 2,2629,GB3TA Taunton,439.33750,430.33750,141.3,NFM,,operational; IO80kw
+UK 70cm Rptrs 2,2630,GB3TC Bettws,430.93750,438.53750,94.8,NFM,,operational; IO81en
+UK 70cm Rptrs 2,2631,GB3TD Swindon,438.38750,430.78750,118.8,NFM,,operational; IO91dl
+UK 70cm Rptrs 2,2632,GB3TF Telford,433.20000,438.20000,103.5,NFM,,operational; IO82rp
+UK 70cm Rptrs 2,2633,GB3TH Tamworth,433.37500,434.97500,67.0,NFM,,operational; IO92
+UK 70cm Rptrs 2,2634,GB3TJ Hexham,433.30000,434.90000,118.8,NFM,,operational; IO84
+UK 70cm Rptrs 2,2635,GB3TK Nottingham,433.07500,434.67500,71.9,NFM,,operational; IO92
+UK 70cm Rptrs 2,2636,GB3TS Sunderland,433.17500,434.77500,118.8,NFM,,operational; IO94gx
+UK 70cm Rptrs 2,2637,GB3TU Tring,433.22500,434.82500,77.0,NFM,,operational; IO91ps
+UK 70cm Rptrs 2,2638,GB3TX Wymondham,430.81250,438.41250,94.8,NFM,,operational; JO02nn
+UK 70cm Rptrs 2,2639,GB3UB Bath Avon,433.10000,434.70000,118.8,NFM,,operational; IO81uj
+UK 70cm Rptrs 2,2640,GB3UH Leicester,439.32500,430.32500,77.0,NFM,,operational; IO92kp
+UK 70cm Rptrs 2,2641,GB3UL Belfast N.,433.05000,434.65000,110.9,NFM,,operational; IO74co
+UK 70cm Rptrs 2,2642,GB3UO Wrexham,430.95000,438.55000,110.9,NFM,,operational; IO83la
+UK 70cm Rptrs 2,2643,GB3US Sheffield,433.00000,434.60000,103.5,NFM,,operational; IO93
+UK 70cm Rptrs 2,2644,GB3VE Dufton,433.10000,434.70000,77.0,NFM,,operational; IO84sq
+UK 70cm Rptrs 2,2645,GB3VH Welwyn Gar,433.32500,434.92500,82.5,NFM,,operational; IO91vt
+UK 70cm Rptrs 2,2646,GB3VN Ludlow,430.92500,438.52500,103.5,NFM,,operational; IO82qi
+UK 70cm Rptrs 2,2647,GB3VR Harpenden,430.81250,438.41250,67.0,NFM,,operational; IO91tu
+UK 70cm Rptrs 2,2648,GB3VS Taunton,430.83750,438.43750,94.8,NFM,,operational; IO80kx
+UK 70cm Rptrs 2,2649,GB3VV Stevenage,433.27500,438.27500,82.5,NFM,,operational; IO91vv
+UK 70cm Rptrs 2,2650,GB3WA Dalry,430.87500,438.47500,103.5,NFM,,operational; IO75or
+UK 70cm Rptrs 2,2651,GB3WB Weston-sup,433.30000,434.90000,94.8,NFM,,operational; IO81mh
+UK 70cm Rptrs 2,2652,GB3WF Otley,433.35000,434.95000,82.5,NFM,,operational; IO93dv
+UK 70cm Rptrs 2,2653,GB3WI Wisbech,433.37500,434.97500,94.8,NFM,,operational; JO02
+UK 70cm Rptrs 2,2654,GB3WL Wythall,430.95000,438.55000,67.0,NFM,,operational; IO92bj
+UK 70cm Rptrs 2,2655,GB3WM Longbridge,433.05000,434.65000,67.0,NFM,,operational; IO92aj
+UK 70cm Rptrs 2,2656,GB3WO Worthing,430.97500,438.57500,88.5,NFM,,operational; IO90tt
+UK 70cm Rptrs 2,2657,GB3WU Whitehaven,430.98750,438.58750,77.0,NFM,,operational; IO84en
+UK 70cm Rptrs 2,2658,GB3WZ Whittlesey,430.86250,438.46250,123.0,NFM,,operational; IO92wn
+UK 70cm Rptrs 2,2659,GB3XN Worksop,430.92500,438.52500,71.9,NFM,,operational; IO93kj
+UK 70cm Rptrs 2,2660,GB3XO Redditch,433.02500,438.02500,77.0,NFM,,operational; IO92
+UK 70cm Rptrs 2,2661,GB3XX Daventry,430.91250,438.51250,77.0,NFM,,operational; IO92kg
+UK 70cm Rptrs 2,2662,GB3YB Erdington,433.30000,438.30000,67.0,NFM,,operational; IO92
+UK 70cm Rptrs 2,2663,GB3YL Lowestoft,430.87500,438.47500,94.8,NFM,,operational; JO02ul
+UK 70cm Rptrs 2,2664,GB3YN Cleckheato,430.98750,438.58750,82.5,NFM,,operational; IO93cr
+UK 70cm Rptrs 2,2665,GB3ZB Bristol,430.82500,438.42500,77.0,NFM,,operational; IO81qj
+UK 70cm Rptrs 2,2666,GB3ZI Stafford,430.97500,438.57500,103.5,NFM,,operational; IO82
+UK 70cm Rptrs 2,2667,GB3ZN Hebburn,430.88750,438.48750,118.8,NFM,,operational; IO94gx
+UK 70cm Rptrs 2,2668,GB3ZX Eastbourne,430.82500,438.42500,88.5,NFM,,operational; JO00
+UK 70cm Rptrs 2,2669,GB7AC Largs,430.95000,438.55000,103.5,NFM,,operational; IO87
+UK 70cm Rptrs 2,2670,GB7AI Hawick,439.33750,430.33750,103.5,NFM,,operational; IO85
+UK 70cm Rptrs 2,2671,GB7AT Cauldon Lo,439.53750,430.53750,77.0,NFM,,operational; IO93
+UK 70cm Rptrs 2,2672,GB7BL Allendale,439.67500,430.67500,118.8,NFM,,operational; IO84vv
+UK 70cm Rptrs 2,2673,GB7CC Cheltenham,430.98750,438.58750,94.8,NFM,,operational; IO81
+UK 70cm Rptrs 2,2674,GB7CN Cannock,430.83750,438.43750,67.0,NFM,,reduced output; IO92
+UK 70cm Rptrs 2,2675,GB7CP Slough,430.82500,438.42500,77.0,NFM,,operational; IO91ro
+UK 70cm Rptrs 2,2676,GB7CZ Crook,439.50000,430.50000,118.8,NFM,,operational; IO94dr
+UK 70cm Rptrs 2,2677,GB7DC Derby,439.35000,430.35000,71.9,NFM,,operational; IO92
+UK 70cm Rptrs 2,2678,GB7DF Dallington,430.87500,438.47500,123.0,NFM,,operational; JO00
+UK 70cm Rptrs 2,2679,GB7DG Portpatric,430.90000,438.50000,,NFM,,operational; IO74
+UK 70cm Rptrs 2,2680,GB7DI Ipswich,439.46250,430.46250,110.9,NFM,,operational; JO02nb
+UK 70cm Rptrs 2,2681,GB7DS Bury St Ed,433.30000,438.30000,110.9,NFM,,operational; JO02ie
+UK 70cm Rptrs 2,2682,GB7DZ Congleton,433.05000,438.05000,103.5,NFM,,operational; IO83
+UK 70cm Rptrs 2,2683,GB7EF Ladybank,439.45000,430.45000,103.5,NFM,,operational; IO86
+UK 70cm Rptrs 2,2684,GB7EI Lochmaddy,430.85000,438.45000,88.5,NFM,,operational; IO67in
+UK 70cm Rptrs 2,2685,GB7EU Edinburgh,430.83750,438.43750,94.8,NFM,,operational; IO85jw
+UK 70cm Rptrs 2,2686,GB7FG Carmarthen,430.95000,438.55000,94.8,NFM,,operational; IO71ww
+UK 70cm Rptrs 2,2687,GB7GE Cardiff,430.83750,438.43750,77.0,NFM,,operational; IO81jm
+UK 70cm Rptrs 2,2688,GB7GJ St Helier,430.90000,438.50000,88.5,NFM,,operational; IN89we
+UK 70cm Rptrs 2,2689,GB7GM Dumfries,430.97500,438.57500,118.8,NFM,,operational; IO85
+UK 70cm Rptrs 2,2690,GB7GR Gourock,430.93750,438.53750,103.5,NFM,,operational; IO75
+UK 70cm Rptrs 2,2691,GB7GS Downham Ma,439.45000,430.45000,94.8,NFM,,operational; JO02eo
+UK 70cm Rptrs 2,2692,GB7GW Washington,430.81250,438.41250,103.5,NFM,,operational; IO94fv
+UK 70cm Rptrs 2,2693,GB7HN Leigh,430.87500,438.47500,82.5,NFM,,operational; IO83rl
+UK 70cm Rptrs 2,2694,GB7HQ Huthwaite,433.02500,434.62500,71.9,NFM,,operational; IO93
+UK 70cm Rptrs 2,2695,GB7IA Holyhead,430.90000,438.50000,103.5,NFM,,operational; IO73qh
+UK 70cm Rptrs 2,2696,GB7IG Stornoway,430.93750,438.53750,88.5,NFM,,operational; IO68te
+UK 70cm Rptrs 2,2697,GB7IX Westcliff,430.93750,438.53750,110.9,NFM,,operational; JO01im
+UK 70cm Rptrs 2,2698,GB7JM Alford,430.88750,438.48750,71.9,NFM,,operational; JO03bi
+UK 70cm Rptrs 2,2699,GB7KF Kingswinfo,433.25000,438.25000,123.0,NFM,,operational; IO82
+UK 70cm Rptrs 2,2700,GB7KL Kirkby Lon,430.87500,438.47500,110.9,NFM,,operational; IO84rd
+UK 70cm Rptrs 2,2701,GB7KU Bourne,430.96250,438.56250,71.9,NFM,,operational; IO92tt
+UK 70cm Rptrs 2,2702,GB7KV Kemnay,430.81250,438.41250,103.5,NFM,,operational; IO87sf
+UK 70cm Rptrs 2,2703,GB7KY Kirkcaldy,439.65000,430.65000,103.5,NFM,,operational; IO86
+UK 70cm Rptrs 2,2704,GB7LA Lancaster,439.36250,430.36250,82.5,NFM,,operational; IO84
+UK 70cm Rptrs 2,2705,GB7LC Lincoln,438.38750,430.78750,71.9,NFM,,operational; IO93re
+UK 70cm Rptrs 2,2706,GB7LL Kinross,430.91250,438.51250,94.8,NFM,,operational; IO86ge
+UK 70cm Rptrs 2,2707,GB7LP Y Ffor,430.85000,438.45000,110.9,NFM,,operational; IO72tw
+UK 70cm Rptrs 2,2708,GB7MG Pontypridd,433.27500,434.87500,77.0,NFM,,operational; IO81kp
+UK 70cm Rptrs 2,2709,GB7MN Trentham G,430.96250,438.56250,103.5,NFM,,operational; IO83hk
+UK 70cm Rptrs 2,2710,GB7NA-B Barnsley,439.45000,430.45000,71.9,NFM,,operational; IO93hn
+UK 70cm Rptrs 2,2711,GB7NI Northampto,430.98750,438.58750,77.0,NFM,,operational; IO92ng
+UK 70cm Rptrs 2,2712,GB7NT Newbury,430.92500,438.52500,118.8,NFM,,operational; IO91ij
+UK 70cm Rptrs 2,2713,GB7NX Near Holsw,438.38750,430.78750,77.0,NFM,,operational; IO70
+UK 70cm Rptrs 2,2714,GB7RG Stranraer,430.93750,438.53750,103.5,NFM,,operational; IO74lv
+UK 70cm Rptrs 2,2715,GB7RU Eastbourne,430.25000,439.25000,123.0,NFM,,operational; JO00
+UK 70cm Rptrs 2,2716,GB7SE Hastings,430.95000,438.55000,103.5,NFM,,operational; JO00gu
+UK 70cm Rptrs 2,2717,GB7SH Sheffield,430.96250,438.56250,71.9,NFM,,operational; IO93gk
+UK 70cm Rptrs 2,2718,GB7SI Bidduplh,430.93750,438.53750,82.5,NFM,,operational; IO83wa
+UK 70cm Rptrs 2,2719,GB7SJ Northwich,433.17500,434.77500,103.5,NFM,,operational; IO83rf
+UK 70cm Rptrs 2,2720,GB7SX Sidmouth,430.98750,438.58750,77.0,NFM,,operational; IO80jr
+UK 70cm Rptrs 2,2721,GB7TG Wembworthy,430.97500,438.57500,118.8,NFM,,operational; IO80
+UK 70cm Rptrs 2,2722,GB7TQ Torquay,430.88750,438.48750,94.8,NFM,,operational; IO80fm
+UK 70cm Rptrs 2,2723,GB7TV Tiverton,439.35000,430.35000,77.0,NFM,,operational; IO80fv
+UK 70cm Rptrs 2,2724,GB7VO Ludlow,439.33750,430.33750,103.5,NFM,,operational; IO82rj
+UK 70cm Rptrs 2,2725,GB7VX Dunstable,439.32500,430.32500,77.0,NFM,,operational; IO91rv
+UK 70cm Rptrs 2,2726,GB7WH Wrexham,439.37500,430.37500,110.9,NFM,,operational; IO83
+UK 70cm Rptrs 2,2727,GB7WV Market Har,439.68750,430.68750,77.0,NFM,,operational; IO92ml
+UK 70cm Rptrs 2,2728,GB7WY Dewsbury,439.51250,430.51250,82.5,NFM,,operational; IO93eq
+UK 70cm Rptrs 2,2729,GB7XF Ashton-und,430.25000,439.25000,110.9,NFM,,operational; IO83xm
+UK 70cm Rptrs 2,2730,GB7XX Felling,439.46250,430.46250,118.8,NFM,,operational; IO94
+UK 70cm Rptrs 2,2731,GB7YO Milton Key,439.51250,430.51250,77.0,NFM,,operational; IO92oa
+UK 70cm Rptrs 2,2732,GB7ZE Hastings,433.05000,434.65000,103.5,NFM,,operational; JO00gu
+UK 70cm Rptrs 2,2733,GB7ZP Chelmsford,439.48750,430.48750,110.9,NFM,,operational; JO01fs
+UK 70cm Rptrs 2,2734,GC0CDF Cardiff,430.81250,438.41250,94.8,NFM,,operational; IO81jl
+UK 70cm Rptrs 2,2735,GW8IOA Newport,430.96250,438.56250,88.5,NFM,,operational; IO81mn
+UK 70cm Rptrs 2,2736,M0OFF Huntingdon,439.15000,430.15000,94.8,NFM,,operational; IO92vi
+UK 70cm Rptrs 2,2737,M0RQD Sandown,430.98750,438.58750,71.9,NFM,,operational; IO90jp
+UK 70cm Rptrs 2,2738,M9SPE Herne Bay,430.96250,438.56250,103.5,NFM,,operational; JO01ni
+UK 70cm Rptrs 2,2739,MB5CR Roughton,430.82500,438.42500,94.8,NFM,,operational; JO02pv
+UK 70cm Rptrs 2,2740,MB5HF Hull,433.15000,434.75000,82.5,NFM,,operational; IO93xq
+UK 70cm Rptrs 2,2741,MB5HM Belper,430.87500,438.47500,71.9,NFM,,operational; IO93
+UK 70cm Rptrs 2,2742,MB5HQ Haytor Val,430.82500,438.42500,67.0,NFM,,operational; IO80dn
+UK 70cm Rptrs 2,2743,MB5HR Holywell,430.88750,438.48750,110.9,NFM,,operational; IO83jf
+UK 70cm Rptrs 2,2744,MB5HT Ashington,430.90000,438.50000,118.8,NFM,,operational; IO95fe
+UK 70cm Rptrs 2,2745,MB5KY King's Lyn,433.02500,438.02500,94.8,NFM,,operational; JO02fs
+UK 70cm Rptrs 2,2746,MB5MG St Helens,433.30000,438.30000,103.5,NFM,,operational; IO83pl
+UK 70cm Rptrs 2,2747,MB5NN Frettenham,432.80000,144.53750,94.8,NFM,,operational; JO02
+UK 70cm Rptrs 2,2748,MB5NT Wallsend,430.95000,438.55000,118.8,NFM,,operational; IO95ga
+UK 70cm Rptrs 2,2749,MB5WY Wakefield,433.25000,434.85000,88.5,NFM,,operational; IO93go
+UK 70cm Rptrs 2,2750,MB5YN Cleckheato,433.12500,438.12500,82.5,NFM,,operational; IO93cr
+UK 70cm Rptrs 2,2751,GB3JM Portstewar,430.83750,438.43750,110.9,NFM,,no position
+UK Gateways,2801,G0FGX Axminster,145.26250,145.26250,67.0,NFM,,operational; IO80ms
+UK Gateways,2802,G0TPZ Halesowen,145.21250,145.21250,67.0,NFM,,operational; IO82
+UK Gateways,2803,G4FZP Bury,430.02500,430.02500,88.5,NFM,,operational; IO83un
+UK Gateways,2804,G4MUV Redditch,430.05000,430.05000,103.5,NFM,,operational; IO92
+UK Gateways,2805,G4TGB Mansfield,430.05000,430.05000,94.8,NFM,,operational; IO93jd
+UK Gateways,2806,G7NZR Brampton,145.33750,145.33750,94.8,NFM,,operational; IO84ov
+UK Gateways,2807,G7WBX Bridgnorth,430.07500,430.07500,136.5,NFM,,operational; IO82
+UK Gateways,2808,G8CZE Droylsden,430.05000,430.05000,82.5,NFM,,operational; IO83
+UK Gateways,2809,G8TPX Ickenham,430.05000,430.05000,82.5,NFM,,operational; IO91
+UK Gateways,2810,GM6KWU Newcastle,430.01250,430.01250,77.0,NFM,,operational; IO85
+UK Gateways,2811,M0EUY Bordon,145.23750,145.23750,71.9,NFM,,operational; IO91nc
+UK Gateways,2812,M0JNP Paignton,144.96250,144.96250,,NFM,,operational; IO80fk
+UK Gateways,2813,M0JSX Wallingfor,145.33750,145.33750,141.3,NFM,,operational; IO91
+UK Gateways,2814,M0TEC Harlow,430.10000,430.10000,110.9,NFM,,operational; JO01as
+UK Gateways,2815,M1CNX Boston,145.28750,145.28750,71.9,NFM,,operational; IO92vw
+UK Gateways,2816,M7HQU Bournemout,145.28750,145.28750,71.9,NFM,,operational; IO90as
+UK Gateways,2817,M8CUB Huntingdon,145.23750,145.23750,94.8,NFM,,operational; IO92wi
+UK Gateways,2818,M8SJA Ashford,144.96250,144.96250,118.8,NFM,,operational; JO01kd
+UK Gateways,2819,MB6KD Wigan,431.11250,431.11250,,NFM,,operational; IO83pm
+UK Gateways,2820,MB7IAB Jarrow,145.28750,145.28750,118.8,NFM,,operational; IO94gx
+UK Gateways,2821,MB7IAE Allendale,144.96250,144.96250,118.8,NFM,,operational; IO84vv
+UK Gateways,2822,MB7IAG Forfar,145.21250,145.21250,94.8,NFM,,operational; IO86nr
+UK Gateways,2823,MB7IAH Wewlyn Ga,430.01250,430.01250,82.5,NFM,,operational; IO91
+UK Gateways,2824,MB7IAS Framlingh,430.03750,430.03750,110.9,NFM,,operational; JO02qf
+UK Gateways,2825,MB7IAS Framlingh,144.96250,144.96250,110.9,NFM,,operational; JO02qf
+UK Gateways,2826,MB7IAT Alfreton,145.26250,145.26250,77.0,NFM,,operational; IO93hc
+UK Gateways,2827,MB7IAV Bradford,145.33750,145.33750,82.5,NFM,,operational; IO93dt
+UK Gateways,2828,MB7IAY Maybole,145.26250,145.26250,103.5,NFM,,operational; IO75pi
+UK Gateways,2829,MB7IBB Banbury,430.02500,430.02500,67.0,NFM,,operational; IO92hb
+UK Gateways,2830,MB7IBC Bury,145.33750,145.33750,82.5,NFM,,operational; IO83
+UK Gateways,2831,MB7IBC Bury,430.10000,430.10000,82.5,NFM,,operational; IO83
+UK Gateways,2832,MB7IBD Cranfield,145.23750,145.23750,77.0,NFM,,operational; IO92qb
+UK Gateways,2833,MB7IBH Alexandri,145.33750,145.33750,103.5,NFM,,operational; IO75rx
+UK Gateways,2834,MB7IBK Bracknell,145.23750,145.23750,118.8,NFM,,operational; IO91
+UK Gateways,2835,MB7IBL Burnley,145.26250,145.26250,103.5,NFM,,operational; IO83vs
+UK Gateways,2836,MB7IBM Belfast,145.28750,145.28750,110.9,NFM,,operational; IO74ao
+UK Gateways,2837,MB7IBO Eyemouth,430.01250,430.01250,,NFM,,operational; IO85wu
+UK Gateways,2838,MB7IBP London,145.28750,145.28750,77.0,NFM,,operational; IO91wl
+UK Gateways,2839,MB7IBR Bromley,144.96250,144.96250,103.5,NFM,,operational; JO01ak
+UK Gateways,2840,MB7IBS Basingsto,430.01250,430.01250,88.5,NFM,,operational; IO91lg
+UK Gateways,2841,MB7IBU Burscough,430.08750,430.08750,82.5,NFM,,operational; IO83no
+UK Gateways,2842,MB7IBX Bexhill-o,145.26250,145.26250,103.5,NFM,,operational; JO00fu
+UK Gateways,2843,MB7IBY Barnsley,145.31250,145.31250,114.8,NFM,,operational; IO93fo
+UK Gateways,2844,MB7IBZ Worksop,145.23750,145.23750,77.0,NFM,,operational; IO93kh
+UK Gateways,2845,MB7ICA Crathorne,430.01250,430.01250,110.9,NFM,,operational; IO94il
+UK Gateways,2846,MB7ICC Stockton-,145.21250,145.21250,118.8,NFM,,operational; IO94
+UK Gateways,2847,MB7ICF Cambridge,145.33750,145.33750,82.5,NFM,,operational; JO02ak
+UK Gateways,2848,MB7ICH Andover,145.28750,145.28750,103.5,NFM,,operational; IO91ff
+UK Gateways,2849,MB7ICM Enniskill,144.96250,144.96250,110.9,NFM,,operational; IO64ei
+UK Gateways,2850,MB7ICP Chippenha,145.26250,145.26250,97.4,NFM,,operational; IO81wk
+UK Gateways,2851,MB7ICR Bridlingt,430.06250,430.06250,118.8,NFM,,operational; IO94vb
+UK Gateways,2852,MB7ICS Caister o,145.28750,145.28750,77.0,NFM,,operational; JO02up
+UK Gateways,2853,MB7ICT Canning T,145.31250,145.31250,77.0,NFM,,operational; JO01am
+UK Gateways,2854,MB7ICW West Dray,145.21250,145.21250,77.0,NFM,,operational; IO91sm
+UK Gateways,2855,MB7IDA Basildon,145.33750,145.33750,110.9,NFM,,operational; JO01fn
+UK Gateways,2856,MB7IDB Bradford,145.28750,145.28750,88.0,NFM,,operational; IO93ds
+UK Gateways,2857,MB7IDC Mold,145.23750,145.23750,110.9,NFM,,operational; IO83je
+UK Gateways,2858,MB7IDD Dundee,145.23750,145.23750,103.5,NFM,,operational; IO86
+UK Gateways,2859,MB7IDD Dundee,430.06250,430.06250,103.5,NFM,,operational; IO86
+UK Gateways,2860,MB7IDG Alexandri,144.96250,144.96250,103.5,NFM,,operational; IO75
+UK Gateways,2861,MB7IDN Hooton Pa,430.08750,430.08750,114.8,NFM,,operational; IO93hr
+UK Gateways,2862,MB7IDQ Alexandri,430.01250,430.01250,103.5,NFM,,operational; IO75rx
+UK Gateways,2863,MB7IDT Ampthill,145.33750,145.33750,77.0,NFM,,operational; IO92sa
+UK Gateways,2864,MB7IDU Durringto,430.07500,430.07500,85.4,NFM,,operational; IO91
+UK Gateways,2865,MB7IDW Sutton-in,430.10000,430.10000,203.5,NFM,,operational; IO93id
+UK Gateways,2866,MB7IDX Spondon,145.21250,145.21250,88.5,NFM,,operational; IO92hw
+UK Gateways,2867,MB7IDY Swadlinco,145.31250,145.31250,67.0,NFM,,operational; IO92fs
+UK Gateways,2868,MB7IEC Cardiff,145.31250,145.31250,110.9,NFM,,operational; IO81jm
+UK Gateways,2869,MB7IEG Sunningda,430.01250,430.01250,77.0,NFM,,operational; IO91
+UK Gateways,2870,MB7IEM Exmouth,430.02500,430.02500,77.0,NFM,,operational; IO80
+UK Gateways,2871,MB7IES Eaton Soc,145.21250,145.21250,67.0,NFM,,operational; IO92uf
+UK Gateways,2872,MB7IEY Eye,145.28750,145.28750,94.8,NFM,,operational; JO02nh
+UK Gateways,2873,MB7IEY Eye,430.05000,430.05000,110.9,NFM,,operational; JO02nh
+UK Gateways,2874,MB7IFA Fareham,145.26250,145.26250,71.9,NFM,,operational; IO90iu
+UK Gateways,2875,MB7IFC Sutton in,430.01250,430.01250,77.0,NFM,,operational; IO93jc
+UK Gateways,2876,MB7IFL Scunthorp,145.26250,145.26250,88.5,NFM,,operational; IO93
+UK Gateways,2877,MB7IFN Newport,145.23750,145.23750,94.8,NFM,,operational; IO81mn
+UK Gateways,2878,MB7IFS Grange Vi,430.02500,430.02500,118.8,NFM,,operational; IO94eu
+UK Gateways,2879,MB7IFZ Frizingto,145.28750,145.28750,77.0,NFM,,operational; IO84fm
+UK Gateways,2880,MB7IGA Galashiel,145.23750,145.23750,118.8,NFM,,operational; IO85
+UK Gateways,2881,MB7IGB Washingto,145.26250,145.26250,118.8,NFM,,operational; IO94fv
+UK Gateways,2882,MB7IGC Sheffield,145.21250,145.21250,71.9,NFM,,operational; IO93fi
+UK Gateways,2883,MB7IGF Oldham,430.01250,430.01250,82.5,NFM,,operational; IO83xm
+UK Gateways,2884,MB7IGG Swansea,145.23750,145.23750,77.0,NFM,,operational; IO71xp
+UK Gateways,2885,MB7IGI Lisburn,145.26250,145.26250,110.9,NFM,,operational; IO64xn
+UK Gateways,2886,MB7IGN Gnosall,430.02500,430.02500,71.9,NFM,,operational; IO82vt
+UK Gateways,2887,MB7IGS Abergele,430.02500,430.02500,110.9,NFM,,operational; IO83
+UK Gateways,2888,MB7IGV Glen Vine,145.31250,145.31250,110.9,NFM,,operational; IO74re
+UK Gateways,2889,MB7IGW Washingto,430.07500,430.07500,118.8,NFM,,operational; IO94fv
+UK Gateways,2890,MB7IGX Aldridge,144.96250,144.96250,103.5,NFM,,operational; IO92an
+UK Gateways,2891,MB7IHA Harrogate,145.26250,145.26250,67.0,NFM,,operational; IO93gx
+UK Gateways,2892,MB7IHE Hertford,145.21250,145.21250,82.5,NFM,,operational; IO91wt
+UK Gateways,2893,MB7IHF Warringto,145.31250,145.31250,82.5,NFM,,operational; IO83
+UK Gateways,2894,MB7IHH Hemel Hem,430.08750,430.08750,77.0,NFM,,operational; IO91sr
+UK Gateways,2895,MB7IHI Hitchin,145.31250,145.31250,82.5,NFM,,operational; IO91ux
+UK Gateways,2896,MB7IHU Heacham K,430.07500,430.07500,94.8,NFM,,operational; JO02fv
+UK Gateways,2897,MB7IHU Heacham K,145.23750,145.23750,94.8,NFM,,operational; JO02fv
+UK Gateways,2898,MB7IJB Leighton,430.02500,430.02500,67.0,NFM,,operational; IO91
+UK Gateways,2899,MB7IJF Stoke-on-,430.08750,430.08750,67.0,NFM,,operational; IO82
+UK Gateways,2900,MB7IJL Wigan,430.01250,430.01250,88.5,NFM,,operational; IO83rl
+UK Gateways,2901,MB7IJP Plymouth,145.33750,145.33750,127.3,NFM,,operational; IO70wj
+UK Gateways,2902,MB7IJS Burntwood,430.07500,430.07500,103.5,NFM,,operational; IO92
+UK Gateways,2903,MB7IJT Leighton,144.96250,144.96250,67.0,NFM,,operational; IO91
+UK Gateways,2904,MB7IJY Jurby,145.21250,145.21250,103.5,NFM,,operational; IO74
+UK Gateways,2905,MB7IKB East Kilb,430.02500,430.02500,103.5,NFM,,operational; IO75vr
+UK Gateways,2906,MB7IKK Epsom,430.07500,430.07500,77.0,NFM,,operational; IO91ui
+UK Gateways,2907,MB7IKL Kington L,145.21250,145.21250,77.0,NFM,,operational; IO81wl
+UK Gateways,2908,MB7IKM Liverpool,430.07500,430.07500,103.5,NFM,,operational; IO83
+UK Gateways,2909,MB7IKN St Helens,430.10000,430.10000,136.5,NFM,,operational; IO83pl
+UK Gateways,2910,MB7IKP Comber,144.96250,144.96250,71.9,NFM,,operational; IO74
+UK Gateways,2911,MB7IKX Knighton,430.01250,430.01250,103.5,NFM,,operational; IO82li
+UK Gateways,2912,MB7IKY King's Ly,430.06250,430.06250,94.8,NFM,,operational; JO02fs
+UK Gateways,2913,MB7ILA Keith,144.96250,144.96250,77.0,NFM,,operational; IO87mm
+UK Gateways,2914,MB7ILB Rotherham,430.06250,430.06250,71.9,NFM,,operational; IO93hk
+UK Gateways,2915,MB7ILC Mexboroug,430.03750,430.03750,71.9,NFM,,operational; IO93il
+UK Gateways,2916,MB7ILD Lavendon,430.01250,430.01250,77.0,NFM,,operational; IO92qe
+UK Gateways,2917,MB7ILE Leeds,430.01250,430.01250,82.5,NFM,,operational; IO93
+UK Gateways,2918,MB7ILG Lancaster,144.96250,144.96250,103.5,NFM,,operational; IO84
+UK Gateways,2919,MB7ILH Leamingto,144.96250,144.96250,67.0,NFM,,operational; IO92ge
+UK Gateways,2920,MB7ILM Lytham,145.23750,145.23750,82.5,NFM,,operational; IO83mr
+UK Gateways,2921,MB7ILN Longton,430.10000,430.10000,103.5,NFM,,operational; IO82wx
+UK Gateways,2922,MB7ILO Lincoln,145.33750,145.33750,71.9,NFM,,operational; IO93re
+UK Gateways,2923,MB7ILP Pwllheli,144.96250,144.96250,110.9,NFM,,operational; IO72tw
+UK Gateways,2924,MB7ILU Lerwick,430.02500,430.02500,77.0,NFM,,operational; IP90jd
+UK Gateways,2925,MB7ILV Liverpool,145.21250,145.21250,94.8,NFM,,operational; IO83ll
+UK Gateways,2926,MB7ILV Liverpool,430.06250,430.06250,94.8,NFM,,operational; IO83ll
+UK Gateways,2927,MB7ILW Lerwick,145.28750,145.28750,77.0,NFM,,operational; IP90kd
+UK Gateways,2928,MB7ILX Reading,430.06250,430.06250,118.8,NFM,,operational; IO91mk
+UK Gateways,2929,MB7ILZ Helston,145.26250,145.26250,77.0,NFM,,operational; IO70kb
+UK Gateways,2930,MB7IMA Mablethor,145.31250,145.31250,71.9,NFM,,operational; JO03di
+UK Gateways,2931,MB7IMB Middlesbr,145.23750,145.23750,118.8,NFM,,operational; IO94
+UK Gateways,2932,MB7IME Merthyr T,430.02500,430.02500,88.5,NFM,,operational; IO81hs
+UK Gateways,2933,MB7IMF Whitton,145.31250,145.31250,67.0,NFM,,operational; IO91tk
+UK Gateways,2934,MB7IMG Magherafe,430.03750,430.03750,110.9,NFM,,operational; IO64qs
+UK Gateways,2935,MB7IMH Melksham,430.02500,430.02500,71.9,NFM,,operational; IO81
+UK Gateways,2936,MB7IMM Doncaster,145.28750,145.28750,77.0,NFM,,operational; IO93km
+UK Gateways,2937,MB7IMN Newton Ab,145.21250,145.21250,103.5,NFM,,operational; IO80fm
+UK Gateways,2938,MB7IMS Loughton,145.23750,145.23750,110.9,NFM,,operational; JO01
+UK Gateways,2939,MB7IMS Loughton,430.02500,430.02500,110.9,NFM,,operational; JO01
+UK Gateways,2940,MB7IMT Market Ha,145.31250,145.31250,103.5,NFM,,operational; IO92ml
+UK Gateways,2941,MB7IMT Market Ha,430.03750,430.03750,103.5,NFM,,operational; IO92ml
+UK Gateways,2942,MB7IMW Dumfries,144.96250,144.96250,118.8,NFM,,operational; IO85
+UK Gateways,2943,MB7INH Northampt,145.26250,145.26250,67.0,NFM,,operational; IO92ng
+UK Gateways,2944,MB7INI Carrickfe,145.33750,145.33750,77.0,NFM,,operational; IO74
+UK Gateways,2945,MB7INL Newcastle,430.06250,430.06250,77.0,NFM,,operational; IO82
+UK Gateways,2946,MB7INM Oswaldtwi,145.28750,145.28750,82.5,NFM,,operational; IO83tr
+UK Gateways,2947,MB7INO Norwich,145.21250,145.21250,94.8,NFM,,operational; JO02
+UK Gateways,2948,MB7INP Fishguard,145.33750,145.33750,94.8,NFM,,operational; IO71lw
+UK Gateways,2949,MB7INR Horsham S,145.31250,145.31250,94.8,NFM,,operational; JO02
+UK Gateways,2950,MB7INS Alsager,430.03750,430.03750,77.0,NFM,,operational; IO83
+UK Gateways,2951,MB7INT Eastbourn,430.05000,430.05000,103.5,NFM,,operational; JO00ct
+UK Gateways,2952,MB7INW Warringto,430.02500,430.02500,82.5,NFM,,operational; IO83qj
+UK Gateways,2953,MB7IOB Rothesay,145.23750,145.23750,103.5,NFM,,operational; IO75lt
+UK Gateways,2954,MB7IOH Houston,430.02500,430.02500,103.5,NFM,,operational; IO75ru
+UK Gateways,2955,MB7IOM Douglas,144.96250,144.96250,88.5,NFM,,operational; IO74
+UK Gateways,2956,MB7IOP Milton Ke,145.28750,145.28750,103.5,NFM,,operational; IO92oa
+UK Gateways,2957,MB7IOR Aboyne,145.31250,145.31250,67.0,NFM,,operational; IO87
+UK Gateways,2958,MB7IOU Upper Bee,145.28750,145.28750,88.5,NFM,,operational; IO90
+UK Gateways,2959,MB7IPA Harworth,430.03750,430.03750,110.9,NFM,,operational; IO93lk
+UK Gateways,2960,MB7IPB Chandlers,430.03750,430.03750,77.0,NFM,,operational; IO91ha
+UK Gateways,2961,MB7IPF Oswestry,145.33750,145.33750,94.8,NFM,,operational; IO82ju
+UK Gateways,2962,MB7IPG Port Glas,145.28750,145.28750,103.5,NFM,,operational; IO75pw
+UK Gateways,2963,MB7IPL Atherton,430.03750,430.03750,82.5,NFM,,operational; IO83
+UK Gateways,2964,MB7IPN Caernarfo,430.03750,430.03750,110.9,NFM,,operational; IO73ub
+UK Gateways,2965,MB7IPN Caernarfo,145.33750,145.33750,110.9,NFM,,operational; IO73ub
+UK Gateways,2966,MB7IPR Swanage,145.31250,145.31250,77.0,NFM,,operational; IO90
+UK Gateways,2967,MB7IPS Prestonpa,145.31250,145.31250,103.5,NFM,,operational; IO85mw
+UK Gateways,2968,MB7IPT Prescot,145.26250,145.26250,103.5,NFM,,operational; IO83
+UK Gateways,2969,MB7IPU Llangorse,145.21250,145.21250,77.0,NFM,,operational; IO81
+UK Gateways,2970,MB7IPW Wolverham,430.06250,430.06250,82.5,NFM,,operational; IO82wn
+UK Gateways,2971,MB7IQW Uxbridge,430.06250,430.06250,136.5,NFM,,operational; IO91sm
+UK Gateways,2972,MB7IRB Redbrook,145.21250,145.21250,94.8,NFM,,operational; IO81ps
+UK Gateways,2973,MB7IRC Bletchley,430.10000,430.10000,77.0,NFM,,operational; IO91px
+UK Gateways,2974,MB7IRH Rainham,145.31250,145.31250,136.5,NFM,,operational; JO01
+UK Gateways,2975,MB7IRT Preston,430.07500,430.07500,103.5,NFM,,operational; IO83qr
+UK Gateways,2976,MB7IRY Barnsley,430.05000,430.05000,71.9,NFM,,operational; IO93go
+UK Gateways,2977,MB7ISA Salisbury,430.06250,430.06250,103.5,NFM,,operational; IO91
+UK Gateways,2978,MB7ISC Kemnay,145.28750,145.28750,103.5,NFM,,operational; IO87sf
+UK Gateways,2979,MB7ISF Saintfiel,145.23750,145.23750,110.9,NFM,,operational; IO74
+UK Gateways,2980,MB7ISG Stotfold,145.28750,145.28750,67.0,NFM,,operational; IO92va
+UK Gateways,2981,MB7ISI Scalloway,145.33750,145.33750,67.0,NFM,,operational; IP90ib
+UK Gateways,2982,MB7ISK Newport,144.96250,144.96250,103.5,NFM,,operational; IO81lo
+UK Gateways,2983,MB7ISL Sleaford,430.06250,430.06250,77.0,NFM,,operational; IO93
+UK Gateways,2984,MB7ISP Sidcup,145.26250,145.26250,77.0,NFM,,operational; JO01bk
+UK Gateways,2985,MB7ISQ Peterlee,145.31250,145.31250,67.0,NFM,,operational; IO94is
+UK Gateways,2986,MB7ISS Street,145.33750,145.33750,94.8,NFM,,operational; IO81pd
+UK Gateways,2987,MB7IST Newcastle,145.28750,145.28750,103.5,NFM,,operational; IO83ua
+UK Gateways,2988,MB7ISU Sunderlan,430.03750,430.03750,118.8,NFM,,operational; IO94gv
+UK Gateways,2989,MB7ISX Westcliff,145.28750,145.28750,110.9,NFM,,operational; JO01im
+UK Gateways,2990,MB7ISY Shrewsbur,430.03750,430.03750,103.5,NFM,,operational; IO82
+UK Gateways,2991,MB7ITA Edinburgh,145.33750,145.33750,94.8,NFM,,operational; IO85
+UK Gateways,2992,MB7ITC Earby,145.33750,145.33750,103.5,NFM,,operational; IO83ww
+UK Gateways,2993,MB7ITG Telford,144.96250,144.96250,94.8,NFM,,operational; IO82sp
+UK Gateways,2994,MB7ITH Chepstow,430.05000,430.05000,77.0,NFM,,operational; IO81qp
+UK Gateways,2995,MB7ITN Luton,145.26250,145.26250,110.9,NFM,,operational; IO91sv
+UK Gateways,2996,MB7ITN Luton,430.07500,430.07500,110.9,NFM,,operational; IO91sv
+UK Gateways,2997,MB7ITT Tangmere,145.23750,145.23750,88.5,NFM,,operational; IO90pu
+UK Gateways,2998,MB7ITU Witney,145.26250,145.26250,77.0,NFM,,operational; IO91
+UK Gateways,2999,MB7IUD Luton,430.03750,430.03750,67.0,NFM,,operational; IO91sv
+UK Gateways,3000,MB7IUE Corsham,430.03750,430.03750,118.8,NFM,,operational; IO81
+UK Gateways,3001,MB7IUK Ashton-un,144.96250,144.96250,77.0,NFM,,operational; IO83xm
+UK Gateways,3002,MB7IUN London Co,144.96250,144.96250,77.0,NFM,,operational; IO91ur
+UK Gateways,3003,MB7IUR Loughboro,430.02500,430.02500,77.0,NFM,,operational; IO92kt
+UK Gateways,3004,MB7IVA Carmarthe,144.96250,144.96250,94.8,NFM,,operational; IO71uu
+UK Gateways,3005,MB7IVT Newcastle,430.05000,430.05000,103.5,NFM,,operational; IO82vx
+UK Gateways,3006,MB7IVX Bury,145.23750,145.23750,77.0,NFM,,operational; IO83uo
+UK Gateways,3007,MB7IVZ Rotherham,430.02500,430.02500,71.9,NFM,,operational; IO93
+UK Gateways,3008,MB7IWD Weymouth,145.23750,145.23750,71.9,NFM,,operational; IO80sp
+UK Gateways,3009,MB7IWE Wendling,430.02500,430.02500,94.8,NFM,,operational; JO02
+UK Gateways,3010,MB7IWG Welwyn Ga,430.06250,430.06250,82.5,NFM,,operational; IO91vt
+UK Gateways,3011,MB7IWK West Kirb,145.33750,145.33750,82.5,NFM,,operational; IO83ki
+UK Gateways,3012,MB7IWM Colliers,430.10000,430.10000,94.8,NFM,,operational; IO91vj
+UK Gateways,3013,MB7IWO Witney,145.28750,145.28750,118.8,NFM,,operational; IO91gs
+UK Gateways,3014,MB7IWW Bridlingt,145.33750,145.33750,88.5,NFM,,operational; IO94vc
+UK Gateways,3015,MB7IWY Bradford,430.10000,430.10000,77.0,NFM,,operational; IO93
+UK Gateways,3016,MB7IXO Redditch,430.10000,430.10000,67.0,NFM,,operational; IO92
+UK Gateways,3017,MB7IXY Wakefield,430.07500,430.07500,88.5,NFM,,operational; IO93fr
+UK Gateways,3018,MB7IYA Yate,145.28750,145.28750,94.8,NFM,,operational; IO81tn
+UK Gateways,3019,MB7IYT Leighton,430.05000,430.05000,67.0,NFM,,operational; IO91qw
+UK Gateways,3020,MB7IZB Abbots La,430.02500,430.02500,82.5,NFM,,operational; IO91sq
+UK Gateways,3021,MB7IZE Bixter,145.31250,145.31250,77.0,NFM,,operational; IP90gg
+UK Gateways,3022,MB7IZR Peterlee,144.96250,144.96250,118.8,NFM,,operational; IO94hs
+UK Gateways,3023,MM7ONH Roybridge,430.05000,430.05000,88.5,NFM,,operational; IO76
+UK Gateways,3024,MB7IDP Wolverham,145.33750,145.33750,103.5,NFM,,no position
+UK 10m 6m 4m,3051,MB7ICD Stanley C,29.27000,29.27000,118.8,NFM,,operational; IO94dr
+UK 10m 6m 4m,3052,MB7ILO Lincoln,29.27000,29.27000,71.9,NFM,,operational; IO93re
+UK 10m 6m 4m,3053,MB7IPE Peterhead,29.27000,29.27000,67.0,NFM,,operational; IO97
+UK 10m 6m 4m,3054,MB7IVR Harpenden,29.27000,29.27000,82.5,NFM,,operational; IO91tu
+UK 10m 6m 4m,3055,MB7IES Eaton Soc,29.28000,29.28000,67.0,NFM,,operational; IO92uf
+UK 10m 6m 4m,3056,MB7IOU Upper Bee,29.28000,29.28000,88.5,NFM,,operational; IO90uv
+UK 10m 6m 4m,3057,MB0TEN Harpenden,29.63000,,82.5,NFM,yes,listen only: input 29.530 MHz; Ferrite stores no shift below 64 MHz. operational; IO91tu
+UK 10m 6m 4m,3058,GB3WP Leeds,29.66000,,82.5,NFM,yes,listen only: input 29.560 MHz; Ferrite stores no shift below 64 MHz. operational; IO93hs
+UK 10m 6m 4m,3059,GB3UK Rowley Reg,29.69000,,67.0,NFM,yes,listen only: input 29.590 MHz; Ferrite stores no shift below 64 MHz. reduced output; IO82
+UK 10m 6m 4m,3060,MB7IBR Bromley,50.52000,50.52000,103.5,NFM,,operational; JO01ak
+UK 10m 6m 4m,3061,MB7IES Eaton Soc,50.52000,50.52000,67.0,NFM,,operational; IO92uf
+UK 10m 6m 4m,3062,MB7IKY King's Ly,50.52000,50.52000,77.0,NFM,,operational; JO02fs
+UK 10m 6m 4m,3063,MB7INK Bolton,50.52000,50.52000,82.5,NFM,,operational; IO83so
+UK 10m 6m 4m,3064,MB7ISR Bridlingt,50.52000,50.52000,88.5,NFM,,operational; IO94vc
+UK 10m 6m 4m,3065,MB7ITS Stocksbri,50.52000,50.52000,71.9,NFM,,operational; IO93
+UK 10m 6m 4m,3066,MB0DBF Scole,50.53000,50.53000,162.2,NFM,,operational; JO02ni
+UK 10m 6m 4m,3067,MB7IMS Loughton,50.53000,50.53000,110.9,NFM,,operational; JO01
+UK 10m 6m 4m,3068,MB7IUE Corsham,50.53000,50.53000,118.8,NFM,,operational; IO81
+UK 10m 6m 4m,3069,MB7ILO Lincoln,50.54000,50.54000,71.9,NFM,,operational; IO93re
+UK 10m 6m 4m,3070,MB7IVR Harpenden,50.54000,50.54000,82.5,NFM,,operational; IO91tu
+UK 10m 6m 4m,3071,MX0WVV Wymondham,50.54000,50.54000,94.8,NFM,,operational; JO02nn
+UK 10m 6m 4m,3072,GB3SL Kilsyth,50.73000,,103.5,NFM,yes,listen only: input 51.230 MHz; Ferrite stores no shift below 64 MHz. operational; IO75xx
+UK 10m 6m 4m,3073,GB3XD Louth,50.73000,,71.9,NFM,yes,listen only: input 51.230 MHz; Ferrite stores no shift below 64 MHz. operational; IO93wh
+UK 10m 6m 4m,3074,GB3UM Markfield,50.74000,,77.0,NFM,yes,listen only: input 51.240 MHz; Ferrite stores no shift below 64 MHz. operational; IO92iq
+UK 10m 6m 4m,3075,MB5WP Wakefield,50.76000,,82.5,NFM,yes,listen only: input 51.260 MHz; Ferrite stores no shift below 64 MHz. operational; IO93hp
+UK 10m 6m 4m,3076,GB3DB Danbury,50.77000,,110.9,NFM,yes,listen only: input 51.270 MHz; Ferrite stores no shift below 64 MHz. operational; JO01hr
+UK 10m 6m 4m,3077,GB3PX Barkway,50.78000,,77.0,NFM,yes,listen only: input 51.780 MHz; Ferrite stores no shift below 64 MHz. operational; IO92xa
+UK 10m 6m 4m,3078,GB3SX Stoke on T,50.79000,,103.5,NFM,yes,listen only: input 51.290 MHz; Ferrite stores no shift below 64 MHz. operational; IO93ba
+UK 10m 6m 4m,3079,GB3WY Wakefield,50.80000,,82.5,NFM,yes,listen only: input 51.300 MHz; Ferrite stores no shift below 64 MHz. operational; IO93ep
+UK 10m 6m 4m,3080,GB3ZY Bristol,50.80000,,77.0,NFM,yes,listen only: input 51.300 MHz; Ferrite stores no shift below 64 MHz. operational; IO81qj
+UK 10m 6m 4m,3081,GB3FX Farnham,50.81000,,82.5,NFM,yes,listen only: input 51.310 MHz; Ferrite stores no shift below 64 MHz. operational; IO91of
+UK 10m 6m 4m,3082,GB3ZW Newtown Po,50.81000,,103.5,NFM,yes,listen only: input 51.310 MHz; Ferrite stores no shift below 64 MHz. operational; IO82hl
+UK 10m 6m 4m,3083,GB3HM Belper,50.82000,,71.9,NFM,yes,listen only: input 51.320 MHz; Ferrite stores no shift below 64 MHz. operational; IO93ga
+UK 10m 6m 4m,3084,GB3AM Amersham,50.84000,,77.0,NFM,yes,listen only: input 51.340 MHz; Ferrite stores no shift below 64 MHz. operational; IO91qp
+UK 10m 6m 4m,3085,GB3XS Northampto,50.85000,,77.0,NFM,yes,listen only: input 51.350 MHz; Ferrite stores no shift below 64 MHz. reduced output; IO92mg
+UK 10m 6m 4m,3086,GB3VI Rowley Reg,50.86000,,67.0,NFM,yes,listen only: input 51.360 MHz; Ferrite stores no shift below 64 MHz. operational; IO82
+UK 10m 6m 4m,3087,MB7IDR Alexandri,70.35000,70.35000,103.5,NFM,,operational; IO75qx
+UK 10m 6m 4m,3088,MB7IRX Prescot,70.35000,70.35000,82.5,NFM,,operational; IO83
+UK 10m 6m 4m,3089,MB7ISV Hitchin,70.35000,70.35000,82.5,NFM,,operational; IO91
+UK 10m 6m 4m,3090,MB7IYB Erdington,70.35000,70.35000,67.0,NFM,,operational; IO92
+UK 10m 6m 4m,3091,MB7IBM Belfast,70.36250,70.36250,110.9,NFM,,operational; IO74ao
+UK 10m 6m 4m,3092,MB7ISB Selkirk,70.36250,70.36250,118.8,NFM,,operational; IO85
+UK 10m 6m 4m,3093,MB7IVR Harpenden,70.36250,70.36250,82.5,NFM,,operational; IO91tu
+UK 10m 6m 4m,3094,MB7IZX Swansea,70.36250,70.36250,94.8,NFM,,operational; IO81
+UK 10m 6m 4m,3095,MB7IDL Dalry,70.38750,70.38750,77.0,NFM,,operational; IO75or
+UK 10m 6m 4m,3096,MB7IEY Nr Eye,70.38750,70.38750,67.0,NFM,,operational; JO02nh
+UK 10m 6m 4m,3097,MB7IMS Loughton,70.38750,70.38750,110.9,NFM,,operational; JO01
+UK 10m 6m 4m,3098,MB7INM Oswaldtwi,70.38750,70.38750,82.5,NFM,,operational; IO83tr
+UK 10m 6m 4m,3099,MB7IPS Prestonpa,70.38750,70.38750,103.5,NFM,,operational; IO85mw
+UK 10m 6m 4m,3100,MB7ISW Portstewa,70.38750,70.38750,110.9,NFM,,operational; IO65pe
+UK 10m 6m 4m,3101,MB7IBA Duns,70.41250,70.41250,118.8,NFM,,operational; IO85
+UK 10m 6m 4m,3102,MB7IBR Bromley,70.41250,70.41250,103.5,NFM,,operational; JO01ak
+UK 10m 6m 4m,3103,MB7IDX Spondon,70.41250,70.41250,88.5,NFM,,operational; IO92hw
+UK 10m 6m 4m,3104,MB7IFN Newport,70.41250,70.41250,94.8,NFM,,operational; IO81mn
+UK 10m 6m 4m,3105,MB7IJL Wigan,70.41250,70.41250,82.5,NFM,,operational; IO83rl
+UK 10m 6m 4m,3106,MB7IKE Glasgow,70.41250,70.41250,103.5,NFM,,operational; IO75
+UK 10m 6m 4m,3107,MB7PV Graveley,70.41250,70.41250,94.8,NFM,,operational; IO92vg
+UK 10m 6m 4m,3108,MB7FM Tring,70.43750,70.43750,77.0,NFM,,operational; IO91ps
+UK 10m 6m 4m,3109,MB7AM Amersham,70.26000,70.26000,,NFM,,no position
