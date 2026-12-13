@@ -1,7 +1,7 @@
 {
  "format": "ferrite-console-waypoints",
  "version": 1,
- "saved": "2026-12-12T12:26:02Z",
+ "saved": "2026-12-13T18:02:03Z",
  "radio": {},
  "waypoints": [
   {
@@ -9698,6 +9698,54 @@
    "name": "GI/SW-009 Mullag",
    "lat": 54.68324,
    "lon": -7.48959,
+   "source": "link"
+  },
+  {
+   "name": "GD/GD-001 Snaefe",
+   "lat": 54.26329,
+   "lon": -4.46163,
+   "source": "link"
+  },
+  {
+   "name": "GD/GD-002 Slieau",
+   "lat": 54.26394,
+   "lon": -4.54903,
+   "source": "link"
+  },
+  {
+   "name": "GD/GD-003 South",
+   "lat": 54.14948,
+   "lon": -4.66929,
+   "source": "link"
+  },
+  {
+   "name": "GD/GD-004 Bradda",
+   "lat": 54.10438,
+   "lon": -4.76354,
+   "source": "link"
+  },
+  {
+   "name": "GD/GD-005 Mull H",
+   "lat": 54.07313,
+   "lon": -4.76811,
+   "source": "link"
+  },
+  {
+   "name": "GJ/JE-001 Les Pl",
+   "lat": 49.2479,
+   "lon": -2.1055,
+   "source": "link"
+  },
+  {
+   "name": "GU/GU-001 Le Mou",
+   "lat": 49.4312,
+   "lon": -2.3624,
+   "source": "link"
+  },
+  {
+   "name": "GU/GU-002 Guerns",
+   "lat": 49.4309,
+   "lon": -2.5977,
    "source": "link"
   }
  ]

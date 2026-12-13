@@ -17,6 +17,7 @@ HF 60m
 HF Ham
 HF Aero
 HF Oddities
+HF Marine
 Decoders
 Paging
 BR Simple UK
@@ -27,6 +28,8 @@ Search Rescue
 FRS GMRS
 SRD 868
 CB
+EU Licence Free
+EU 70cm Rpt
 UK 2m Rptrs
 UK 70cm Rptrs 1
 UK 70cm Rptrs 2
