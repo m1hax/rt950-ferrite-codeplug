@@ -1,43 +1,43 @@
 Zone,Location,Name,RX MHz,TX MHz,Tone,Mode,RX only,Note
-2m Simplex,1,S20 V40 Call,145.50000,145.50000,,NFM,,FM calling
-2m Simplex,2,S8 V16 ISS Up,145.20000,145.20000,,NFM,,"ISS uplink and emergency comms, not general simplex"
-2m Simplex,3,V17 Gateway,145.21250,145.21250,,NFM,,internet voice gateway channel
-2m Simplex,4,S9 V18 Gateways,145.22500,145.22500,,NFM,,internet gateways and emergency comms
-2m Simplex,5,V19 Gateway,145.23750,145.23750,,NFM,,internet voice gateway channel
-2m Simplex,6,S10 V20 Morse,145.25000,145.25000,,NFM,,used for slow Morse transmissions
-2m Simplex,7,V21 Gateway,145.26250,145.26250,,NFM,,internet voice gateway channel
-2m Simplex,8,S11 V22,145.27500,145.27500,,NFM,,
-2m Simplex,9,V23 Gateway,145.28750,145.28750,,NFM,,internet voice gateway channel
-2m Simplex,10,S12 V24,145.30000,145.30000,,NFM,,
-2m Simplex,11,V25 Gateway,145.31250,145.31250,,NFM,,internet voice gateway channel
-2m Simplex,12,S13 V26,145.32500,145.32500,,NFM,,
-2m Simplex,13,V27 Gateway,145.33750,145.33750,,NFM,,internet voice gateway channel
-2m Simplex,14,S14 V28,145.35000,145.35000,,NFM,,
-2m Simplex,15,V29,145.36250,145.36250,,NFM,,
-2m Simplex,16,S15 V30,145.37500,145.37500,,NFM,,IARU DV calling abroad
-2m Simplex,17,V31,145.38750,145.38750,,NFM,,
-2m Simplex,18,S16 V32,145.40000,145.40000,,NFM,,
-2m Simplex,19,V33,145.41250,145.41250,,NFM,,
-2m Simplex,20,S17 V34,145.42500,145.42500,,NFM,,
-2m Simplex,21,V35,145.43750,145.43750,,NFM,,
-2m Simplex,22,S18 V36,145.45000,145.45000,,NFM,,
-2m Simplex,23,V37,145.46250,145.46250,,NFM,,
-2m Simplex,24,S19 V38,145.47500,145.47500,,NFM,,
-2m Simplex,25,V39,145.48750,145.48750,,NFM,,
+2m Simplex,1,V16 S8 ISS Up,145.20000,145.20000,,NFM,,"ISS uplink and emergency comms, not general simplex"
+2m Simplex,2,V17 Gateway,145.21250,145.21250,,NFM,,internet voice gateway channel
+2m Simplex,3,V18 S9 Gateways,145.22500,145.22500,,NFM,,internet gateways and emergency comms
+2m Simplex,4,V19 Gateway,145.23750,145.23750,,NFM,,internet voice gateway channel
+2m Simplex,5,V20 S10 Morse,145.25000,145.25000,,NFM,,used for slow Morse transmissions
+2m Simplex,6,V21 Gateway,145.26250,145.26250,,NFM,,internet voice gateway channel
+2m Simplex,7,V22 S11,145.27500,145.27500,,NFM,,
+2m Simplex,8,V23 Gateway,145.28750,145.28750,,NFM,,internet voice gateway channel
+2m Simplex,9,V24 S12,145.30000,145.30000,,NFM,,
+2m Simplex,10,V25 Gateway,145.31250,145.31250,,NFM,,internet voice gateway channel
+2m Simplex,11,V26 S13,145.32500,145.32500,,NFM,,
+2m Simplex,12,V27 Gateway,145.33750,145.33750,,NFM,,internet voice gateway channel
+2m Simplex,13,V28 S14,145.35000,145.35000,,NFM,,
+2m Simplex,14,V29,145.36250,145.36250,,NFM,,
+2m Simplex,15,V30 S15,145.37500,145.37500,,NFM,,IARU DV calling abroad
+2m Simplex,16,V31,145.38750,145.38750,,NFM,,
+2m Simplex,17,V32 S16,145.40000,145.40000,,NFM,,
+2m Simplex,18,V33,145.41250,145.41250,,NFM,,
+2m Simplex,19,V34 S17,145.42500,145.42500,,NFM,,
+2m Simplex,20,V35,145.43750,145.43750,,NFM,,
+2m Simplex,21,V36 S18,145.45000,145.45000,,NFM,,
+2m Simplex,22,V37,145.46250,145.46250,,NFM,,
+2m Simplex,23,V38 S19,145.47500,145.47500,,NFM,,
+2m Simplex,24,V39,145.48750,145.48750,,NFM,,
+2m Simplex,25,V40 S20 Call,145.50000,145.50000,,NFM,,FM calling
 2m Simplex,26,V41,145.51250,145.51250,,NFM,,
-2m Simplex,27,S21 V42 GB2RS,145.52500,145.52500,,NFM,,used for GB2RS news
+2m Simplex,27,V42 S21 GB2RS,145.52500,145.52500,,NFM,,used for GB2RS news
 2m Simplex,28,V43,145.53750,145.53750,,NFM,,
-2m Simplex,29,S22 V44 Rally,145.55000,145.55000,,NFM,,rally and exhibition talk-in
+2m Simplex,29,V44 S22 Rally,145.55000,145.55000,,NFM,,rally and exhibition talk-in
 2m Simplex,30,V45,145.56250,145.56250,,NFM,,
-70cm Simplex,51,SU20 U280 Call,433.50000,433.50000,,NFM,,FM calling
-70cm Simplex,52,SU16 U272 SSTV,433.40000,433.40000,,NFM,,IARU Region 1 SSTV
-70cm Simplex,53,SU17 U274,433.42500,433.42500,,NFM,,
-70cm Simplex,54,SU18 U276,433.45000,433.45000,,NFM,,
-70cm Simplex,55,SU19 U278,433.47500,433.47500,,NFM,,
-70cm Simplex,56,SU21 U282,433.52500,433.52500,,NFM,,
-70cm Simplex,57,SU22 U284 Rally,433.55000,433.55000,,NFM,,rally and exhibition talk-in
-70cm Simplex,58,SU23 U286,433.57500,433.57500,,NFM,,
-70cm Simplex,59,SU28 U296 Emcomm,433.70000,433.70000,,NFM,,433.700-433.775 shared for emergency comms and events
+70cm Simplex,51,U272 SU16 SSTV,433.40000,433.40000,,NFM,,IARU Region 1 SSTV
+70cm Simplex,52,U274 SU17,433.42500,433.42500,,NFM,,
+70cm Simplex,53,U276 SU18,433.45000,433.45000,,NFM,,
+70cm Simplex,54,U278 SU19,433.47500,433.47500,,NFM,,
+70cm Simplex,55,U280 SU20 Call,433.50000,433.50000,,NFM,,FM calling
+70cm Simplex,56,U282 SU21,433.52500,433.52500,,NFM,,
+70cm Simplex,57,U284 SU22 Rally,433.55000,433.55000,,NFM,,rally and exhibition talk-in
+70cm Simplex,58,U286 SU23,433.57500,433.57500,,NFM,,
+70cm Simplex,59,U296 SU28 Emcomm,433.70000,433.70000,,NFM,,433.700-433.775 shared for emergency comms and events
 APRS,101,APRS 144.800,144.80000,144.80000,,NFM,,tick the APRS flag in Console
 APRS,102,APRS 433.800,433.80000,433.80000,,NFM,,70 cm alternative
 APRS,103,APRS 432.500,432.50000,432.50000,,NFM,,IARU Region 1 70 cm APRS; not used in the UK
@@ -577,23 +577,23 @@ Licence Exempt,1323,Soc Alarm 169.48,169.48125,,,NFM,yes,"social alarms, 169.475
 Licence Exempt,1324,Soc Alarm 169.59,169.59375,,,NFM,yes,"social alarms, 169.5875-169.600"
 Licence Exempt,1325,Veh Pager 47.400,47.40000,,,NFM,yes,vehicle paging alarms
 Licence Exempt,1326,Marine Alarm,161.27500,,,NFM,yes,marine general alarms
-Marine VHF,1351,Ch16 Distress,156.80000,156.80000,,FM,,"distress, safety and calling"
-Marine VHF,1352,Ch00 Coastguard,156.00000,156.00000,,FM,,"UK SAR: HM Coastguard and lifeboats, not general use"
-Marine VHF,1353,Ch01,160.65000,156.05000,,FM,,"duplex: coast station heard, ship side sent"
-Marine VHF,1354,Ch02,160.70000,156.10000,,FM,,"duplex: coast station heard, ship side sent"
-Marine VHF,1355,Ch03,160.75000,156.15000,,FM,,"duplex: coast station heard, ship side sent"
-Marine VHF,1356,Ch04,160.80000,156.20000,,FM,,"duplex: coast station heard, ship side sent"
-Marine VHF,1357,Ch05,160.85000,156.25000,,FM,,"duplex: coast station heard, ship side sent"
-Marine VHF,1358,Ch06 Ship-Ship,156.30000,156.30000,,FM,,intership; also SAR on scene
-Marine VHF,1359,Ch07,160.95000,156.35000,,FM,,"duplex: coast station heard, ship side sent"
-Marine VHF,1360,Ch08 Ship-Ship,156.40000,156.40000,,FM,,intership
-Marine VHF,1361,Ch09,156.45000,156.45000,,FM,,single frequency
-Marine VHF,1362,Ch10 Pollution,156.50000,156.50000,,FM,,HM Coastguard MSI and pollution backup
-Marine VHF,1363,Ch11,156.55000,156.55000,,FM,,single frequency
-Marine VHF,1364,Ch12 Port Ops,156.60000,156.60000,,FM,,port operations and VTS
-Marine VHF,1365,Ch13 Bridge,156.65000,156.65000,,FM,,bridge to bridge navigation safety; locks and bridges
-Marine VHF,1366,Ch14 Port Ops,156.70000,156.70000,,FM,,port operations and VTS
-Marine VHF,1367,Ch15 On-board 1W,156.75000,156.75000,,FM,,"on-board communications, 1 W"
+Marine VHF,1351,Ch00 Coastguard,156.00000,156.00000,,FM,,"UK SAR: HM Coastguard and lifeboats, not general use"
+Marine VHF,1352,Ch01,160.65000,156.05000,,FM,,"duplex: coast station heard, ship side sent"
+Marine VHF,1353,Ch02,160.70000,156.10000,,FM,,"duplex: coast station heard, ship side sent"
+Marine VHF,1354,Ch03,160.75000,156.15000,,FM,,"duplex: coast station heard, ship side sent"
+Marine VHF,1355,Ch04,160.80000,156.20000,,FM,,"duplex: coast station heard, ship side sent"
+Marine VHF,1356,Ch05,160.85000,156.25000,,FM,,"duplex: coast station heard, ship side sent"
+Marine VHF,1357,Ch06 Ship-Ship,156.30000,156.30000,,FM,,intership; also SAR on scene
+Marine VHF,1358,Ch07,160.95000,156.35000,,FM,,"duplex: coast station heard, ship side sent"
+Marine VHF,1359,Ch08 Ship-Ship,156.40000,156.40000,,FM,,intership
+Marine VHF,1360,Ch09,156.45000,156.45000,,FM,,single frequency
+Marine VHF,1361,Ch10 Pollution,156.50000,156.50000,,FM,,HM Coastguard MSI and pollution backup
+Marine VHF,1362,Ch11,156.55000,156.55000,,FM,,single frequency
+Marine VHF,1363,Ch12 Port Ops,156.60000,156.60000,,FM,,port operations and VTS
+Marine VHF,1364,Ch13 Bridge,156.65000,156.65000,,FM,,bridge to bridge navigation safety; locks and bridges
+Marine VHF,1365,Ch14 Port Ops,156.70000,156.70000,,FM,,port operations and VTS
+Marine VHF,1366,Ch15 On-board 1W,156.75000,156.75000,,FM,,"on-board communications, 1 W"
+Marine VHF,1367,Ch16 Distress,156.80000,156.80000,,FM,,"distress, safety and calling"
 Marine VHF,1368,Ch17 On-board 1W,156.85000,156.85000,,FM,,"on-board communications, 1 W"
 Marine VHF,1369,Ch18,161.50000,156.90000,,FM,,"duplex: coast station heard, ship side sent"
 Marine VHF,1370,Ch19,161.55000,156.95000,,FM,,"duplex: coast station heard, ship side sent"

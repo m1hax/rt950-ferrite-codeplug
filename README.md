@@ -33,8 +33,8 @@ distance wherever you are in the UK.
 | UK 70cm Rptrs 1 and 2 | 151 + 151 | The same for 70 cm (a zone holds 256 at most) |
 | UK Gateways | 224 | Simplex internet gateways on 2 m and 70 cm |
 | UK 10m 6m 4m | 59 | Repeaters and gateways on the low bands, to listen to |
-| 2m Simplex | 30 | V16 to V45, with the old S names; V40 calling first |
-| 70cm Simplex | 9 | The 25 kHz U channels with the old SU names; U280 calling first |
+| 2m Simplex | 30 | V16 to V45 in order, with the old S names after; calling is V40 |
+| 70cm Simplex | 9 | The 25 kHz U channels in order, with the old SU names after; calling is U280 |
 | Emcomm | 22 | Emergency comms and community event channels |
 | Ham Activity | 10 | SSTV, ATV talkback, packet and ad-hoc repeater channels |
 | APRS | 5 | 144.800, 433.800, the IARU Region 1 432.500 and the two ISS frequencies |
@@ -65,7 +65,7 @@ distance wherever you are in the UK.
 | BR Simple UK | 19 | The Business Radio Simple UK channels used at events, farms and venues |
 | BR Suppliers | 54 | Business Radio Suppliers Light: dealer and hire repeater pairs and single frequencies |
 | Licence Exempt | 26 | Baby monitors and toys, push to talk, telemetry, VHF radio mics, social alarms |
-| Marine VHF | 57 | The international maritime VHF plan plus the UK M1 and M2 channels, Ch16 first |
+| Marine VHF | 57 | The international maritime VHF plan plus the UK M1 and M2 channels, in channel order |
 | Search Rescue | 25 | Mountain rescue, coastguard land teams, Scottish land SAR, RNLI shore and air SAR |
 | Fireground | 8 | The national fire service incident-ground channels, receive only |
 | Swanwick Mil | 14 | Military radar service outside controlled airspace, every sector on VHF and UHF |
