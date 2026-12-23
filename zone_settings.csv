@@ -1,6 +1,6 @@
 Zone,Channels,Shown on home,By distance,Scan,Priority 1,Priority 2,Why
-2m Simplex,30,yes,no,yes,S20 V40 Call,,calling channel as priority
-70cm Simplex,9,yes,no,yes,SU20 U280 Call,,calling channel as priority
+2m Simplex,30,yes,no,yes,V40 S20 Call,,calling channel as priority
+70cm Simplex,9,yes,no,yes,U280 SU20 Call,,calling channel as priority
 APRS,5,no,no,no,,,data channels; APRS mode uses its own frequency
 Satellites,10,no,no,no,,,use the satellite screen for passes
 Emcomm,22,no,no,yes,,,scan at events where RAYNET is working
